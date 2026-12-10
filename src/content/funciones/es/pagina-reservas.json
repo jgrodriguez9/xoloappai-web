@@ -1,0 +1,48 @@
+{
+  "id": "pagina-reservas",
+  "orden": 6,
+  "grupo": "atiende",
+  "slug": "pagina-de-reservas",
+  "icono": "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18",
+  "nombre": "Página de reservas",
+  "corto": "Tu enlace para reservar en línea",
+  "largo": "Tu enlace para Instagram, Google Maps o tu local: el cliente elige servicio, día y hora, y confirma con un mensaje de WhatsApp. Sin crear cuentas.",
+  "seo": {
+    "metaTitle": "Página de reservas | Xolo App",
+    "metaDescription": "Tu enlace para Instagram, Google Maps o tu local: el cliente elige servicio, día y hora, y confirma con un mensaje de WhatsApp. Sin crear cuentas. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Tu página para reservar en línea, que termina en tu WhatsApp.",
+  "beneficios": [
+    {
+      "titulo": "Un enlace para todos lados",
+      "texto": "Lo pegas en tu biografía de Instagram, en tu perfil de Google Maps o lo imprimes como QR en tu mostrador. Lleva el logo y el color de tu negocio."
+    },
+    {
+      "titulo": "El cliente reserva solo",
+      "texto": "Elige servicio, día y hora entre los horarios que de verdad tienes libres. Se le aparta el lugar 15 minutos mientras confirma."
+    },
+    {
+      "titulo": "Confirma por WhatsApp, sin cuentas",
+      "texto": "Un toque abre WhatsApp con su código; al mandarlo, la cita queda en tu agenda. Si no usa WhatsApp, confirma por correo."
+    }
+  ],
+  "incluye": [
+    "Funciona con todos los giros: citas, clases con cupo, mesas, noches de hotel y servicios a domicilio",
+    "Mostrar u ocultar precios, como prefieras",
+    "QR para imprimir y vista previa con tu logo al compartir el enlace",
+    "Si tienes varias sucursales, el cliente elige primero la suya",
+    "Las reservas de tu página se cuentan aparte en Estadísticas",
+    "Confirmar no gasta respuestas de tu asistente"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/pagina-reservas.svg",
+    "alt": "Pantalla de Xolo App: Página de reservas"
+  },
+  "giros": [
+    "salones",
+    "consultorio",
+    "clases",
+    "restaurante",
+    "hotel"
+  ]
+}

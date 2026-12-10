@@ -1,6 +1,6 @@
 {
   "id": "resenas",
-  "orden": 4,
+  "orden": 5,
   "grupo": "atiende",
   "slug": "resenas-en-google",
   "icono": "M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z",
@@ -8,7 +8,7 @@
   "corto": "Las pide después de la visita",
   "largo": "Después de la visita, el asistente le pide la reseña al cliente con el enlace directo a tu negocio.",
   "seo": {
-    "metaTitle": "Reseñas en Google | Argoz",
+    "metaTitle": "Reseñas en Google | Xolo App",
     "metaDescription": "Después de la visita, el asistente le pide la reseña al cliente con el enlace directo a tu negocio. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Más reseñas en Google, sin tener que pedirlas tú.",
@@ -34,7 +34,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/resenas.svg",
-    "alt": "Pantalla de Argoz: Reseñas en Google"
+    "alt": "Pantalla de Xolo App: Reseñas en Google"
   },
   "giros": [
     "restaurante",

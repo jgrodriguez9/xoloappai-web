@@ -1,6 +1,6 @@
 {
   "id": "por-atender",
-  "orden": 11,
+  "orden": 13,
   "grupo": "crece",
   "slug": "clientes-por-atender",
   "icono": "M12 11a4 4 0 1 0 0-8a4 4 0 0 0 0 8zM4 21a8 8 0 0 1 12-6.9M16 19l2 2 4-4",
@@ -10,14 +10,14 @@
   "anclaInicio": "a-quien-escribir",
   "anclaTexto": "Ver la lista",
   "seo": {
-    "metaTitle": "Clientes por atender | Argoz",
+    "metaTitle": "Clientes por atender | Xolo App",
     "metaDescription": "Cada mañana, la lista de a quién escribirle: quién no llegó, quién hace tiempo no viene y quién preguntó sin agendar. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Cada mañana, la lista de a quién escribirle.",
   "beneficios": [
     {
       "titulo": "Se arma sola",
-      "texto": "Argoz revisa tus chats y tu agenda y junta a quién conviene escribirle hoy, por grupo."
+      "texto": "Xolo App revisa tus chats y tu agenda y junta a quién conviene escribirle hoy, por grupo."
     },
     {
       "titulo": "Un clic para escribirle",
@@ -37,7 +37,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/por-atender.svg",
-    "alt": "Pantalla de Argoz: Clientes por atender"
+    "alt": "Pantalla de Xolo App: Clientes por atender"
   },
   "giros": [
     "salones",

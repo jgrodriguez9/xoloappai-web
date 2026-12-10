@@ -1,6 +1,6 @@
 {
   "id": "por-atender",
-  "orden": 11,
+  "orden": 13,
   "grupo": "crece",
   "slug": "follow-ups",
   "icono": "M12 11a4 4 0 1 0 0-8a4 4 0 0 0 0 8zM4 21a8 8 0 0 1 12-6.9M16 19l2 2 4-4",
@@ -10,14 +10,14 @@
   "anclaInicio": "a-quien-escribir",
   "anclaTexto": "See the list",
   "seo": {
-    "metaTitle": "Clients to follow up | Argoz",
+    "metaTitle": "Clients to follow up | Xolo App",
     "metaDescription": "Every morning, the list of who to message: who didn’t show up, who hasn’t come in a while and who asked without booking. Start your free 14-day trial, no card needed."
   },
   "titular": "Every morning, the list of who to message.",
   "beneficios": [
     {
       "titulo": "It builds itself",
-      "texto": "Argoz checks your chats and your calendar and gathers who is worth messaging today, by group."
+      "texto": "Xolo App checks your chats and your calendar and gathers who is worth messaging today, by group."
     },
     {
       "titulo": "One click to message them",
@@ -37,7 +37,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/por-atender.svg",
-    "alt": "Argoz screen: Clients to follow up"
+    "alt": "Xolo App screen: Clients to follow up"
   },
   "giros": [
     "salones",

@@ -2,7 +2,7 @@
   "clave": "tours",
   "listo": {
     "titulo": "Your tour company comes already set up.",
-    "intro": "When you sign up you choose “Tours and activities” and Argoz sets everything up with what is most common. You only review and change what is yours.",
+    "intro": "When you sign up you choose “Tours and activities” and Xolo App sets everything up with what is most common. You only review and change what is yours.",
     "viene": [
       "Your departures Monday to Sunday, with 12 spots per guide",
       "Tours with a price per adult, a child price and a minimum group size",
@@ -21,10 +21,10 @@
   },
   "guia": {
     "seo": {
-      "metaTitle": "Getting started with Argoz for tours",
-      "metaDescription": "What comes already set up for your tour company, what you do after signing up and what to keep in mind with WhatsApp: a step-by-step Argoz guide."
+      "metaTitle": "Getting started with Xolo App for tours",
+      "metaDescription": "What comes already set up for your tour company, what you do after signing up and what to keep in mind with WhatsApp: a step-by-step Xolo App guide."
     },
-    "titulo": "Your tours on Argoz, step by step.",
+    "titulo": "Your tours on Xolo App, step by step.",
     "intro": "Almost everything comes ready. These are the steps to make it yours and start booking spots on WhatsApp.",
     "pasos": [
       {
@@ -36,7 +36,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/tours-alta.svg",
-          "alt": "Signing up a tour company in Argoz: guides and how departures are set up"
+          "alt": "Signing up a tour company in Xolo App: guides and how departures are set up"
         }
       },
       {
@@ -49,7 +49,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/tours-negocio.svg",
-          "alt": "My business in Argoz: a tour company’s tours with length and price"
+          "alt": "My business in Xolo App: a tour company’s tours with length and price"
         }
       },
       {
@@ -69,24 +69,24 @@
         ],
         "captura": {
           "src": "/placeholders/giros/tours-whatsapp.svg",
-          "alt": "Screen to connect the tour company’s WhatsApp in Argoz"
+          "alt": "Screen to connect the tour company’s WhatsApp in Xolo App"
         }
       },
       {
         "titulo": "Review your automated messages",
         "texto": "Under Messages you will find the confirmation, “You leave tomorrow”, the review request and “We miss you” (the confirmation, reminder and review request also go out in English). Read each one, edit the text if you want and turn on the ones you will use.",
         "puntos": [
-          "When you connect WhatsApp, Argoz sends them for approval on its own",
+          "When you connect WhatsApp, Xolo App sends them for approval on its own",
           "You can also create your own by traveler stage"
         ],
         "captura": {
           "src": "/placeholders/giros/tours-mensajes.svg",
-          "alt": "Automatic “You leave tomorrow” message in Argoz"
+          "alt": "Automatic “You leave tomorrow” message in Xolo App"
         }
       },
       {
         "titulo": "Block what you sell elsewhere",
-        "texto": "Argoz handles the direct bookings from your WhatsApp; it doesn’t connect to Viator, GetYourGuide or agencies. Whatever you sell there, add it on the calendar so capacity adds up."
+        "texto": "Xolo App handles the direct bookings from your WhatsApp; it doesn’t connect to Viator, GetYourGuide or agencies. Whatever you sell there, add it on the calendar so capacity adds up."
       },
       {
         "titulo": "Invite your team and try it as a traveler",
@@ -99,12 +99,12 @@
         "texto": "When you connect your WhatsApp, Meta asks for a card on your WhatsApp Business account. Without it, reminders and updates don’t go out, and your assistant’s replies stop once the month’s 1,000 free messages are used."
       },
       {
-        "titulo": "Messages are charged by Meta, separately from Argoz",
+        "titulo": "Messages are charged by Meta, separately from Xolo App",
         "texto": "Anything you send to people who wrote to you in the last 24 hours (assistant and team replies, and automated messages) is covered by 1,000 free messages a month per number; after that, about $0.16 MXN each. Reminders and updates to people who haven’t written to you cost about $0.16 MXN, and promotions about $0.73 MXN. You see the monthly estimate under Subscription."
       },
       {
         "titulo": "WhatsApp reviews automated texts",
-        "texto": "Automated messages to people who haven’t written to you in the last 24 hours go out with a text WhatsApp reviews first. Argoz handles that for you and it can take from minutes to a day; if you edit a text, the previous one keeps going out until the new one is approved. People who wrote to you in the last 24 hours get them right away, with their buttons."
+        "texto": "Automated messages to people who haven’t written to you in the last 24 hours go out with a text WhatsApp reviews first. Xolo App handles that for you and it can take from minutes to a day; if you edit a text, the previous one keeps going out until the new one is approved. People who wrote to you in the last 24 hours get them right away, with their buttons."
       },
       {
         "titulo": "Your same number",

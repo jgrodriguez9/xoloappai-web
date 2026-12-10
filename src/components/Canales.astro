@@ -1,0 +1,109 @@
+---
+/**
+ * WhatsApp, Instagram y Messenger: una de las fortalezas principales de Xolo App.
+ *  - variante «grande»: sección propia del inicio, justo después del hero.
+ *  - variante «franja»: banda corta debajo del hero de cada página de giro.
+ * Los textos salen de src/content/sitio/<idioma>.json (campo `canales`).
+ * Logotipos oficiales en public/marca/ (de los recursos de marca de Meta). Mientras
+ * no haya archivo para un canal, se usa su ícono genérico (burbuja, cámara, mensaje).
+ * Para agregar uno: guardar el SVG en public/marca/<canal>.svg y anotarlo en LOGO.
+ */
+import type { Locale } from '@/lib/tipos';
+import { getFuncion, getSitio } from '@/lib/contenido';
+import { rutaFuncion } from '@/lib/i18n';
+
+interface Props {
+  locale: Locale;
+  variante?: 'grande' | 'franja';
+}
+const { locale, variante = 'grande' } = Astro.props;
+const [sitio, funcion] = await Promise.all([getSitio(locale), getFuncion('instagram', locale)]);
+const c = sitio.canales;
+const enlace = rutaFuncion(funcion.slug, locale);
+
+const ICONO: Record<string, string> = {
+  whatsapp: 'M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12zM9 10.5h.01M12 10.5h.01M15 10.5h.01',
+  instagram: 'M5 8h3l1.5-2.5h5L16 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1zM12 10.5a3 3 0 1 0 0 6a3 3 0 0 0 0-6z',
+  messenger: 'M4 5h16v11H9l-5 4zM8 10h8M8 13h5',
+};
+/** Canales con su logotipo oficial en public/marca/. */
+const LOGO: Record<string, string> = { whatsapp: '/marca/whatsapp.svg' };
+const COLOR: Record<string, string> = { whatsapp: '#1f9d55', instagram: '#c13584', messenger: '#1877f2' };
+const svg = (id: string, n: number) =>
+  LOGO[id]
+    ? `<img src="${LOGO[id]}" alt="" width="${n}" height="${n}" style="display:block;width:${n}px;height:${n}px" />`
+    : `<svg width="${n}" height="${n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ICONO[id]}"/></svg>`;
+---
+
+{
+  variante === 'grande' ? (
+    <section id="canales" class="xa-sec xc">
+      <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 48px">
+        <div class="xa-head-c">
+          <p class="xa-pill xa-pill--navy">{c.pill}</p>
+          <h2 class="xa-display">{c.titulo}</h2>
+          <p class="xa-lead">{c.lead}</p>
+        </div>
+        <ul class="xc-lista">
+          {c.lista.map((x) => (
+            <li class="xc-canal" style={`--c: ${COLOR[x.id]}`}>
+              <span class="xc-icono" set:html={svg(x.id, LOGO[x.id] ? 40 : 34)} />
+              <h3>{x.nombre}</h3>
+              <p>{x.texto}</p>
+            </li>
+          ))}
+        </ul>
+        <div class="xc-pie">
+          <ul class="xa-checks xc-puntos">
+            {c.puntos.map((p) => <li>{p}</li>)}
+          </ul>
+          <a href={enlace} class="xa-btn xa-btn--navy">{c.cta}</a>
+        </div>
+      </div>
+    </section>
+  ) : (
+    <section class="xc-franja" aria-label={c.pill}>
+      <div class="xa-wrap xc-franja-caja">
+        <ul class="xc-chips">
+          {c.lista.map((x) => (
+            <li style={`--c: ${COLOR[x.id]}`}>
+              <span set:html={svg(x.id, 20)} />
+              {x.nombre}
+            </li>
+          ))}
+        </ul>
+        <p>{c.franja}</p>
+        <a href={enlace}>{c.cta}</a>
+      </div>
+    </section>
+  )
+}
+
+<style is:global>
+  .xc .xc-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .xc .xc-canal { position: relative; background: #ffffff; border-radius: 32px; padding: 36px 32px 40px; box-shadow: 0 0 0 1px #cee8ef; display: flex; flex-direction: column; gap: 16px; overflow: hidden; }
+  .xc .xc-canal::before { content: ''; position: absolute; inset: 0 0 auto; height: 6px; background: var(--c); }
+  .xc .xc-icono { width: 72px; height: 72px; border-radius: 22px; display: flex; align-items: center; justify-content: center; color: var(--c); background: color-mix(in srgb, var(--c) 12%, #ffffff); }
+  .xc .xc-canal h3 { font-size: 40px; font-weight: 500; line-height: 1; letter-spacing: -0.025em; }
+  .xc .xc-canal p { font-size: 16px; line-height: 1.55; }
+  .xc .xc-pie { display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; justify-content: space-between; background: #cee8ef; border-radius: 28px; padding: 28px 36px; }
+  .xc .xc-puntos { flex: 1 1 520px; display: grid !important; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px 28px !important; }
+
+  .xc-franja { background: #18354f; color: #ffffff; padding: 20px 32px; }
+  .xc-franja-caja { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; font-size: 15px; }
+  .xc-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .xc-chips li { display: inline-flex; align-items: center; gap: 8px; background: #ffffff; color: #13263a; border-radius: 999px; padding: 7px 16px 7px 10px; font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 15px; }
+  .xc-chips li span { display: inline-flex; color: var(--c); }
+  .xc-franja p { flex: 1 1 280px; }
+  .xc-franja a { color: #a0e2f9; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+
+  @media (max-width: 900px) {
+    .xc .xc-lista { grid-template-columns: 1fr; }
+    .xc .xc-canal { padding: 28px 24px 32px; border-radius: 28px; }
+    .xc .xc-canal h3 { font-size: 32px; }
+    .xc .xc-pie { padding: 24px; }
+  }
+  @media (max-width: 760px) {
+    .xc-franja { padding: 18px 20px; }
+  }
+</style>

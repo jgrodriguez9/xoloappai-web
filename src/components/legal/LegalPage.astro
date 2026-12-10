@@ -1,7 +1,7 @@
 ---
 /**
  * Página legal (aviso de privacidad, términos, eliminación de datos). El texto está
- * en Markdown en src/content/legal/<idioma>/. Por ahora solo existe en español.
+ * en Markdown en src/content/legal/<idioma>/, en español y en inglés.
  */
 import { getEntry, render } from 'astro:content';
 import type { Locale } from '@/lib/tipos';
@@ -22,7 +22,7 @@ const d = entrada.data;
 const actualizado = locale === 'es' ? 'Última actualización' : 'Last updated';
 ---
 
-<Base locale={locale} sitio={sitio} seo={{ metaTitle: d.titulo, metaDescription: d.intro.slice(0, 300) }} alternates={{ [locale]: LEGAL[clave] }}>
+<Base locale={locale} sitio={sitio} seo={{ metaTitle: `${d.titulo} | Xolo App`, metaDescription: d.intro.slice(0, 300) }} alternates={LEGAL[clave]}>
   <article class="legal wrap">
     <h1 class="display">{d.titulo}</h1>
     <p class="fecha">{actualizado}: {formatDate(d.actualizado, locale)}</p>
@@ -31,7 +31,7 @@ const actualizado = locale === 'es' ? 'Última actualización' : 'Last updated';
       <Content />
     </div>
     <nav class="otras" aria-label="Legal">
-      {sitio.footer.enlacesLegal.filter((l) => l.href !== LEGAL[clave]).map((l) => <a href={l.href}>{l.label}</a>)}
+      {sitio.footer.enlacesLegal.filter((l) => l.href !== LEGAL[clave][locale]).map((l) => <a href={l.href}>{l.label}</a>)}
     </nav>
   </article>
 </Base>

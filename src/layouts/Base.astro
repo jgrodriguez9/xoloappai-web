@@ -17,7 +17,7 @@ interface Props {
   enInicio?: boolean;
 }
 const { locale, sitio, seo, alternates, enInicio = false } = Astro.props;
-const site = Astro.site ?? new URL('https://argoz.app');
+const site = Astro.site ?? new URL('https://xoloapp.ai');
 const canonical = new URL(alternates[locale] ?? Astro.url.pathname, site).href;
 const altLocales = LOCALES.filter((l) => alternates[l]);
 const ogImage = seo.ogImage ? new URL(seo.ogImage, site).href : undefined;

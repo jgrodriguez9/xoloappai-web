@@ -52,7 +52,7 @@ const t = es
       cierre: 'Pruébalo con tu propio WhatsApp.',
       cierreTexto: '14 días gratis, sin tarjeta. Si no te sirve, no continúas y no pagas nada.',
       crear: 'Crear mi cuenta',
-      textoWhatsapp: `Hola, quiero saber más de «${f.nombre}» en Argoz.`,
+      textoWhatsapp: `Hola, quiero saber más de «${f.nombre}» en Xolo App.`,
       provisional: 'Imagen provisional.',
     }
   : {
@@ -76,7 +76,7 @@ const t = es
       cierre: 'Try it with your own WhatsApp.',
       cierreTexto: '14 days free, no card. If it doesn’t work for you, you don’t continue and you pay nothing.',
       crear: 'Create my account',
-      textoWhatsapp: `Hi, I’d like to know more about “${f.nombre}” in Argoz.`,
+      textoWhatsapp: `Hi, I’d like to know more about “${f.nombre}” in Xolo App.`,
       provisional: 'Placeholder image.',
     };
 const registro = sitio.enlaces.registro;
@@ -208,7 +208,6 @@ const icono = (d: string, n = 24) =>
                     <span class="xf-otra-txt">
                       <span class="xf-otra-nombre">
                         {o.nombre}
-                        {o.estado === 'pronto' && <span class="xa-fn-estado xg-pronto">{sitio.estados.pronto}</span>}
                       </span>
                       <span class="xf-otra-corto">{o.corto}</span>
                     </span>

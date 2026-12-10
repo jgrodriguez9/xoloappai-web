@@ -1,0 +1,71 @@
+---
+/**
+ * Índice del blog (/blog/ y /en/blog/): el artículo más nuevo destacado y los demás
+ * en tarjetas. Los artículos están en src/content/blog/<idioma>/.
+ */
+import type { Locale } from '@/lib/tipos';
+import { getArticulos, getSitio } from '@/lib/contenido';
+import { BLOG, formatDate, rutaArticulo } from '@/lib/i18n';
+import Base from '@/layouts/Base.astro';
+import '@/styles/landing.css';
+import '@/styles/blog.css';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const [sitio, articulos] = await Promise.all([getSitio(locale), getArticulos(locale)]);
+const t = sitio.blog;
+const [primero, ...resto] = articulos;
+---
+
+<Base locale={locale} sitio={sitio} seo={{ metaTitle: t.seoTitulo, metaDescription: t.seoDescripcion }} alternates={BLOG}>
+  <div class="xl xb" style="width: 100%">
+    <section class="xa-hero xb-hero" style="background: #2e5076; color: #ffffff">
+      <div class="xa-head-l" style="max-width: 1200px; margin: 0 auto">
+        <p class="xa-pill xa-pill--sky">{t.pill}</p>
+        <h1 class="xb-h1">{t.h1}</h1>
+        <p class="xa-lead" style="max-width: 720px">{t.intro}</p>
+      </div>
+    </section>
+
+    <section class="xa-sec">
+      <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 40px">
+        {
+          primero && (
+            <a href={rutaArticulo(primero.data.slug, locale)} class="xb-destacado">
+              <img src={primero.data.imagen.src} alt={primero.data.imagen.alt} width="1600" height="900" decoding="async" />
+              <div class="xb-destacado-txt">
+                <p class="xb-meta">
+                  <span class="xb-cat">{primero.data.categoria}</span> · {primero.data.lugar} · <time datetime={primero.data.fecha.toISOString()}>{formatDate(primero.data.fecha, locale)}</time>
+                </p>
+                <h2>{primero.data.titulo}</h2>
+                <p>{primero.data.descripcion}</p>
+                <span class="xa-ver-mas">{t.leer}</span>
+              </div>
+            </a>
+          )
+        }
+        <ul class="xb-grid">
+          {
+            resto.map((a) => (
+              <li>
+                <a href={rutaArticulo(a.data.slug, locale)} class="xb-tarjeta">
+                  <img src={a.data.imagen.src} alt={a.data.imagen.alt} width="1600" height="900" loading="lazy" decoding="async" />
+                  <div class="xb-tarjeta-txt">
+                    <p class="xb-meta">
+                      <span class="xb-cat">{a.data.categoria}</span> · {a.data.lugar}
+                    </p>
+                    <h2>{a.data.titulo}</h2>
+                    <p>{a.data.descripcion}</p>
+                    <time class="xb-fecha" datetime={a.data.fecha.toISOString()}>{formatDate(a.data.fecha, locale)}</time>
+                  </div>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+  </div>
+</Base>

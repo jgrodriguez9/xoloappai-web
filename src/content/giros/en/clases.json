@@ -4,14 +4,14 @@
   "slug": "classes-and-gyms",
   "nombreMenu": "Classes & gyms",
   "seo": {
-    "metaTitle": "Class and Gym Bookings on WhatsApp with AI | Argoz",
-    "metaDescription": "Argoz books spots in your classes on WhatsApp, keeps each class within capacity, reminds them 3 hours before and follows up on trial classes. 14 days free."
+    "metaTitle": "Class and Gym Bookings on WhatsApp with AI | Xolo App",
+    "metaDescription": "Xolo App books spots in your classes on WhatsApp, Instagram and Messenger, keeps each class within capacity, reminds them 3 hours before and follows up on trial classes. 14 days free."
   },
   "nombre": "Classes and gyms",
   "singular": "studio or gym",
-  "titulo": "Your students book their spot on WhatsApp and nobody shows up to a full class.",
-  "intro": "Argoz books spots in each class up to its capacity, reminds them 3 hours before so whoever can’t make it frees their spot and follows up on trial classes.",
-  "whatsapp": "Hi, I have a studio or gym and I want to learn about Argoz.",
+  "titulo": "Your students book their spot on WhatsApp, Instagram or Messenger, and nobody shows up to a full class.",
+  "intro": "Xolo App books spots in each class up to its capacity, reminds them 3 hours before so whoever can’t make it frees their spot and follows up on trial classes.",
+  "whatsapp": "Hi, I have a studio or gym and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Estudio Raíz",
     "iniciales": "ER",
@@ -80,7 +80,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/clases-agenda.svg",
-        "alt": "Argoz calendar for a yoga studio: the day’s classes with how many spots are taken"
+        "alt": "Xolo App calendar for a yoga studio: the day’s classes with how many spots are taken"
       }
     },
     {
@@ -89,18 +89,12 @@
       "texto": "Three hours before, the reminder arrives with “Confirm”. After their trial class it asks how it went, and your team takes the conversation from there to sign them up.",
       "puntos": [
         "Free trial class, paid, or no trial: you decide",
-        {
-          "texto": "“Sessions left” after each class paid with a package",
-          "pronto": true
-        },
-        {
-          "texto": "A heads-up before their package expires, if they have classes left",
-          "pronto": true
-        }
+        "“Sessions left” after each class paid with a package",
+        "A heads-up before their package expires, if they have classes left"
       ],
       "captura": {
         "src": "/placeholders/giros/clases-mensajes.svg",
-        "alt": "Automatic “How was your trial class?” message for a studio in Argoz"
+        "alt": "Automatic “How was your trial class?” message for a studio in Xolo App"
       }
     },
     {
@@ -109,21 +103,18 @@
       "texto": "New, trial class, student or didn’t continue: you know where each one stands and who to write to. Their classes, on the same card.",
       "puntos": [
         "If they want to sign up or pay their membership, it hands you the conversation",
-        {
-          "texto": "If they have a package and don’t show, the class can still count (if you decide so)",
-          "pronto": true
-        },
+        "If they have a package and don’t show, the class can still count (if you decide so)",
         "Internal notes only your team sees"
       ],
       "captura": {
         "src": "/placeholders/giros/clases-ficha.svg",
-        "alt": "A student’s card in Argoz at the “Trial class” stage with her booked spot"
+        "alt": "A student’s card in Xolo App at the “Trial class” stage with her booked spot"
       }
     }
   ],
   "automaticos": {
     "titulo": "What your student receives, without you lifting a finger.",
-    "intro": "Real Argoz texts for classes (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "intro": "Real Xolo App texts for classes (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Xolo App handles that for you.",
     "lista": [
       {
         "cuando": "3 hours before",
@@ -145,7 +136,6 @@
       {
         "cuando": "When their visit is logged",
         "titulo": "Sessions left",
-        "pronto": true,
         "texto": "Hi Elena, we logged your session on Thursday, November 26 at Estudio Raíz. Your 10-class package: you have 4 sessions left.",
         "botones": [
           "Book the next one"
@@ -154,7 +144,6 @@
       {
         "cuando": "Before it expires",
         "titulo": "Your package expires",
-        "pronto": true,
         "texto": "Hi Fabiola, your 10-class package at Estudio Raíz expires on Monday, November 30 and you have 2 sessions left. If you want to book, reply to this message.",
         "botones": [
           "Book"
@@ -169,7 +158,7 @@
     },
     {
       "p": "Does it collect sign-up fees or memberships?",
-      "r": "It doesn’t charge: when someone wants to sign up or pay, the assistant hands you the conversation. Soon you’ll be able to log packages on the student’s card so the app keeps count of the classes."
+      "r": "It doesn’t charge: when someone wants to sign up or pay, the assistant hands you the conversation. Class packages are logged on the student’s card and the app keeps count: each class uses one and tells them how many are left."
     },
     {
       "p": "Can I change each class’s capacity?",

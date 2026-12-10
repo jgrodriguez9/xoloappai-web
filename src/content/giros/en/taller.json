@@ -4,14 +4,14 @@
   "slug": "auto-shops",
   "nombreMenu": "Auto shops",
   "seo": {
-    "metaTitle": "Auto Shop and Car Wash Appointments on WhatsApp with AI | Argoz",
-    "metaDescription": "Argoz books car drop-offs on WhatsApp, keeps each vehicle’s profile, sends quotes and progress updates, and lets the client know when their car is ready. 14 days free."
+    "metaTitle": "Auto Shop and Car Wash Appointments on WhatsApp with AI | Xolo App",
+    "metaDescription": "Xolo App books car drop-offs on WhatsApp, Instagram and Messenger, keeps each vehicle’s profile, sends quotes and progress updates, and lets the client know when their car is ready. 14 days free."
   },
   "nombre": "Auto shops",
   "singular": "shop",
   "titulo": "Your shop works without interruptions: clients see how their car is doing on WhatsApp.",
-  "intro": "Argoz books when they drop off the car, keeps each vehicle’s profile, sends the client the quote and the updates your team writes, and lets them know when they can pick it up.",
-  "whatsapp": "Hi, I have an auto shop and I want to learn about Argoz.",
+  "intro": "Xolo App handles WhatsApp, Instagram and Messenger: it books when they drop off the car, keeps each vehicle’s profile, sends the client the quote and the updates your team writes, and lets them know when they can pick it up.",
+  "whatsapp": "Hi, I have an auto shop and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Taller Ruedas",
     "iniciales": "TR",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/taller-agenda.svg",
-        "alt": "Argoz calendar for an auto shop: the day’s cars with their service and technician"
+        "alt": "Xolo App calendar for an auto shop: the day’s cars with their service and technician"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/taller-mensajes.svg",
-        "alt": "Automatic progress update message for an auto shop in Argoz"
+        "alt": "Automatic progress update message for an auto shop in Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/taller-ficha.svg",
-        "alt": "A car’s appointment in Argoz with its vehicle, plates, note and the updates box"
+        "alt": "A car’s appointment in Xolo App with its vehicle, plates, note and the updates box"
       }
     }
   ],
   "automaticos": {
     "titulo": "What your client receives, without you lifting a finger.",
-    "intro": "Real Argoz texts for auto shops (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "intro": "Real Xolo App texts for auto shops (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Xolo App handles that for you.",
     "lista": [
       {
         "cuando": "When you send the quote",

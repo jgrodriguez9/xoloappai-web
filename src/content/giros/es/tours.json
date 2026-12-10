@@ -4,14 +4,14 @@
   "slug": "tours",
   "nombreMenu": "Tours",
   "seo": {
-    "metaTitle": "Reservas de tours por WhatsApp con IA, en español e inglés | Argoz",
-    "metaDescription": "Argoz reserva lugares en tus salidas por WhatsApp, respeta el cupo de cada tour, contesta en inglés y la tarde anterior le manda al viajero el punto de encuentro y qué traer. 14 días gratis."
+    "metaTitle": "Reservas de tours por WhatsApp con IA, en español e inglés | Xolo App",
+    "metaDescription": "Xolo App reserva lugares en tus salidas por WhatsApp, Instagram y Messenger, respeta el cupo de cada tour, contesta en inglés y la tarde anterior le manda al viajero el punto de encuentro y qué traer. 14 días gratis."
   },
   "nombre": "Tours",
   "singular": "operadora de tours",
-  "titulo": "Tus viajeros reservan su lugar por WhatsApp, en español o en inglés.",
-  "intro": "Argoz contesta a cualquier hora, reserva lugares en cada salida hasta su cupo y la tarde anterior le manda a cada viajero el punto de encuentro y qué traer, para que tus salidas empiecen a tiempo.",
-  "whatsapp": "Hola, tengo una operadora de tours y quiero conocer Argoz.",
+  "titulo": "Tus viajeros reservan su lugar por WhatsApp, Instagram o Messenger, en español o en inglés.",
+  "intro": "Xolo App contesta a cualquier hora, reserva lugares en cada salida hasta su cupo y la tarde anterior le manda a cada viajero el punto de encuentro y qué traer, para que tus salidas empiecen a tiempo.",
+  "whatsapp": "Hola, tengo una operadora de tours y quiero conocer Xolo App.",
   "chat": {
     "negocio": "Ruta Maya Tours",
     "iniciales": "RM",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tours-agenda.svg",
-        "alt": "Agenda de Argoz de una operadora de tours: las salidas del día con sus lugares ocupados"
+        "alt": "Agenda de Xolo App de una operadora de tours: las salidas del día con sus lugares ocupados"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tours-mensajes.svg",
-        "alt": "Mensaje automático «Mañana sales» de una operadora de tours en Argoz"
+        "alt": "Mensaje automático «Mañana sales» de una operadora de tours en Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tours-ficha.svg",
-        "alt": "Ficha de una viajera en Argoz con su reserva para 2 y los avisos en inglés"
+        "alt": "Ficha de una viajera en Xolo App con su reserva para 2 y los avisos en inglés"
       }
     }
   ],
   "automaticos": {
     "titulo": "Lo que le llega a tu viajero, sin que muevas un dedo.",
-    "intro": "Textos reales de Argoz para tours. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "intro": "Textos reales de Xolo App para tours. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Xolo App hace ese trámite por ti.",
     "lista": [
       {
         "cuando": "Al reservar desde la app",
@@ -150,7 +150,7 @@
     },
     {
       "p": "¿Se conecta con plataformas como Viator o GetYourGuide?",
-      "r": "No. Argoz maneja las reservas directas que llegan por tu WhatsApp. Lo que vendas en otras plataformas lo apartas en la Agenda para que el cupo cuadre."
+      "r": "No. Xolo App maneja las reservas directas que llegan por tu WhatsApp. Lo que vendas en otras plataformas lo apartas en la Agenda para que el cupo cuadre."
     },
     {
       "p": "¿Sigo usando mi mismo número de WhatsApp?",

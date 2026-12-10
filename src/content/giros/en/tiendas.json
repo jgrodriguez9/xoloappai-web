@@ -4,14 +4,14 @@
   "slug": "stores-and-real-estate",
   "nombreMenu": "Retail & real estate",
   "seo": {
-    "metaTitle": "Orders and Property Viewings on WhatsApp with AI for Stores and Real Estate | Argoz",
-    "metaDescription": "Argoz answers on WhatsApp with your catalog: in your store it takes orders and says when they’re ready; in your real estate office it recommends properties, books viewings and asks how they went. 14 days free."
+    "metaTitle": "Orders and Property Viewings on WhatsApp with AI for Stores and Real Estate | Xolo App",
+    "metaDescription": "Xolo App answers on WhatsApp, Instagram and Messenger with your catalog: in your store it takes orders and says when they’re ready; in your real estate office it recommends properties, books viewings and asks how they went. 14 days free."
   },
   "nombre": "Stores and real estate",
   "singular": "business",
-  "titulo": "Your catalog answers on WhatsApp, at any hour.",
-  "intro": "Argoz answers with what you have: in your store it holds orders and says when they’re ready or on the way; in your real estate office it asks what each prospect is looking for, recommends properties and books the viewing.",
-  "whatsapp": "Hi, I run a store or real estate office and I want to learn about Argoz.",
+  "titulo": "Your catalog answers on WhatsApp, Instagram and Messenger, at any hour.",
+  "intro": "Xolo App answers with what you have: in your store it holds orders and says when they’re ready or on the way; in your real estate office it asks what each prospect is looking for, recommends properties and books the viewing.",
+  "whatsapp": "Hi, I run a store or real estate office and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Lino & Barro",
     "iniciales": "LB",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tiendas-agenda.svg",
-        "alt": "Argoz calendar for a store: the day’s order pickups"
+        "alt": "Xolo App calendar for a store: the day’s order pickups"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tiendas-mensajes.svg",
-        "alt": "Automatic “Your viewing is today” message for a real estate office in Argoz"
+        "alt": "Automatic “Your viewing is today” message for a real estate office in Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tiendas-ficha.svg",
-        "alt": "A property viewing in Argoz with the agent, the property and the prospect’s notes"
+        "alt": "A property viewing in Xolo App with the agent, the property and the prospect’s notes"
       }
     }
   ],
   "automaticos": {
     "titulo": "What your client receives, without you lifting a finger.",
-    "intro": "Real Argoz texts for stores and real estate (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "intro": "Real Xolo App texts for stores and real estate (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Xolo App handles that for you.",
     "lista": [
       {
         "cuando": "When you mark it paid",

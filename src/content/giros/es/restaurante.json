@@ -4,13 +4,13 @@
   "slug": "restaurante",
   "nombreMenu": "Restaurantes",
   "seo": {
-    "metaTitle": "Reservas de restaurante por WhatsApp con IA | Argoz",
-    "metaDescription": "Argoz toma reservas por WhatsApp aun en hora pico, asigna la mesa según cuántas personas son, confirma el mismo día y libera las mesas de quien ya no llega. 14 días gratis."
+    "metaTitle": "Reservas de restaurante por WhatsApp con IA | Xolo App",
+    "metaDescription": "Xolo App toma reservas por WhatsApp, Instagram y Messenger aun en hora pico, asigna la mesa según cuántas personas son, confirma el mismo día y libera las mesas de quien ya no llega. 14 días gratis."
   },
   "nombre": "Restaurantes",
-  "titulo": "Tu restaurante toma reservas por WhatsApp, aun en plena hora pico.",
-  "intro": "Mientras tu equipo atiende el piso, Argoz contesta cada mensaje, aparta la mesa que le queda a cada grupo, confirma el mismo día y te avisa a tiempo de quién ya no va a llegar.",
-  "whatsapp": "Hola, tengo un restaurante y quiero conocer Argoz.",
+  "titulo": "Tu restaurante toma reservas por WhatsApp, Instagram y Messenger, aun en plena hora pico.",
+  "intro": "Mientras tu equipo atiende el piso, Xolo App contesta cada mensaje, aparta la mesa que le queda a cada grupo, confirma el mismo día y te avisa a tiempo de quién ya no va a llegar.",
+  "whatsapp": "Hola, tengo un restaurante y quiero conocer Xolo App.",
   "chat": {
     "negocio": "Casa Laurel",
     "iniciales": "CL",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-agenda.svg",
-        "alt": "Agenda de Argoz de un restaurante: las reservas del día, cada una en su mesa"
+        "alt": "Agenda de Xolo App de un restaurante: las reservas del día, cada una en su mesa"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-mensajes.svg",
-        "alt": "Mensajes automáticos de un restaurante en Argoz: el recordatorio con los botones «Confirmo» y «Necesito cambiarla»"
+        "alt": "Mensajes automáticos de un restaurante en Xolo App: el recordatorio con los botones «Confirmo» y «Necesito cambiarla»"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-ficha.svg",
-        "alt": "Ficha de un grupo en Argoz con su reserva para 6, alergias y una nota del equipo"
+        "alt": "Ficha de un grupo en Xolo App con su reserva para 6, alergias y una nota del equipo"
       }
     }
   ],
   "automaticos": {
     "titulo": "Lo que le llega a tu comensal, sin que muevas un dedo.",
-    "intro": "Textos reales de Argoz para restaurantes. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "intro": "Textos reales de Xolo App para restaurantes. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Xolo App hace ese trámite por ti.",
     "lista": [
       {
         "cuando": "Al apartar desde la app",

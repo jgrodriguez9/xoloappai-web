@@ -1,15 +1,14 @@
 {
   "id": "anuncios",
-  "orden": 12,
+  "orden": 14,
   "grupo": "crece",
   "slug": "de-donde-llegan",
   "icono": "M3 11v2a2 2 0 0 0 2 2h2l6 4V5L7 9H5a2 2 0 0 0-2 2zM17 9a4 4 0 0 1 0 6",
-  "estado": "pronto",
   "nombre": "De dónde llegan",
   "corto": "Qué anuncio te trae clientes",
   "largo": "Sabes qué anuncio de Facebook o Instagram te trajo a cada cliente, cuántos agendaron y cuánto dejaron.",
   "seo": {
-    "metaTitle": "De dónde llegan | Argoz",
+    "metaTitle": "De dónde llegan | Xolo App",
     "metaDescription": "Sabes qué anuncio de Facebook o Instagram te trajo a cada cliente, cuántos agendaron y cuánto dejaron. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Sabe qué anuncio te trae clientes que sí agendan.",
@@ -31,11 +30,11 @@
     "Filtro por anuncio en Clientes",
     "Una fila por anuncio en Estadísticas",
     "El asistente sabe de qué promoción le hablan",
-    "Se suma a tu plan sin costo extra"
+    "Incluido en tu plan, sin costo extra"
   ],
   "captura": {
     "src": "/placeholders/funciones/anuncios.svg",
-    "alt": "Pantalla de Argoz: De dónde llegan"
+    "alt": "Pantalla de Xolo App: De dónde llegan"
   },
   "giros": [
     "salones",

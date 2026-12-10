@@ -1,20 +1,20 @@
 {
-  "nombre": "Argoz",
-  "lema": "Your WhatsApp replies, books and reminds for you",
-  "descripcion": "Argoz is the AI assistant for WhatsApp that answers, books and follows up for your business, at any hour.",
+  "nombre": "Xolo App",
+  "lema": "Answers and books on WhatsApp, Instagram and Messenger",
+  "descripcion": "Xolo App is the AI assistant for WhatsApp, Instagram and Messenger that answers, books and follows up for your business, at any hour.",
   "seoInicio": {
-    "metaTitle": "AI WhatsApp Assistant That Answers and Books for You | Argoz",
-    "metaDescription": "Argoz replies instantly, books appointments, sends reminders and follows up on your WhatsApp. Start your free 14-day trial, no card needed."
+    "metaTitle": "AI Assistant for WhatsApp, Instagram and Messenger | Xolo App",
+    "metaDescription": "Xolo App replies instantly on WhatsApp, Instagram and Messenger, books appointments, sends reminders and follows up. Start your free 14-day trial, no card needed."
   },
   "enlaces": {
-    "app": "https://app.argoz.app/",
-    "registro": "https://app.argoz.app/registro",
-    "entrar": "https://app.argoz.app/entrar",
-    "whatsapp": "https://wa.me/520000000000"
+    "app": "https://app.xolomarketing.com/",
+    "registro": "https://app.xolomarketing.com/registro",
+    "entrar": "https://app.xolomarketing.com/entrar",
+    "whatsapp": "https://wa.me/529991363411"
   },
   "contacto": {
-    "email": "hola@argoz.app",
-    "whatsapp": "+52 000 000 0000"
+    "email": "contact@xoloapp.ai",
+    "whatsapp": "+52 999 136 3411"
   },
   "plan": {
     "costoMesConIva": 3480
@@ -41,9 +41,9 @@
     "funciones": "Features",
     "entrar": "Log in",
     "pruebaCorta": "Free trial",
-    "verFunciones": "See Argoz features",
+    "verFunciones": "See Xolo App features",
     "menu": "Menu",
-    "lema": "Your WhatsApp replies, books and reminds for you",
+    "lema": "Answers and books on WhatsApp, Instagram and Messenger",
     "porGiro": "By industry",
     "porGiroSub": "Already set up for your business",
     "plan": "One plan:",
@@ -54,10 +54,10 @@
   },
   "todoIncluido": {
     "pill": "All included",
-    "titulo": "Everything Argoz does,<br>in a single plan.",
+    "titulo": "Everything Xolo App does,<br>in a single plan.",
     "lead": "No add-ons and no per-feature fees. It comes set up for your industry: you just use it.",
     "ctaTitulo": "All of this, from $3,000 MXN + VAT a month.",
-    "ctaTexto": "Anything marked “Coming soon” joins your plan at no extra cost. 14-day free trial, no card needed.",
+    "ctaTexto": "Everything included in the same plan, with no add-ons. 14-day free trial, no card needed.",
     "ctaPrueba": "Start free trial",
     "verPrecios": "See pricing",
     "desliza": "Swipe →",
@@ -66,7 +66,6 @@
     "conocer": "Learn more"
   },
   "estados": {
-    "pronto": "Coming soon",
     "personalizado": "Custom plan"
   },
   "footer": {
@@ -76,7 +75,7 @@
     "contacto": "Contact",
     "cuenta": "Your account",
     "legal": "Legal",
-    "copy": "© 2026 Argoz. All rights reserved.",
+    "copy": "© 2026 Xolo App. All rights reserved.",
     "enlacesProducto": [
       {
         "label": "How it works",
@@ -97,16 +96,16 @@
     ],
     "enlacesLegal": [
       {
-        "label": "Privacy notice (Spanish)",
-        "href": "/aviso-de-privacidad/"
+        "label": "Privacy notice",
+        "href": "/en/privacy-notice/"
       },
       {
-        "label": "Terms and conditions (Spanish)",
-        "href": "/terminos/"
+        "label": "Terms and conditions",
+        "href": "/en/terms/"
       },
       {
-        "label": "Data deletion (Spanish)",
-        "href": "/eliminar-datos/"
+        "label": "Data deletion",
+        "href": "/en/data-deletion/"
       }
     ]
   },
@@ -116,7 +115,7 @@
     "rechazar": "Decline",
     "mas": {
       "label": "Privacy notice",
-      "href": "/aviso-de-privacidad/"
+      "href": "/en/privacy-notice/"
     }
   },
   "a11y": {
@@ -126,5 +125,56 @@
     "navPrincipal": "Main navigation",
     "cambiarIdioma": "Change language"
   },
-  "gtmId": null
+  "gtmId": null,
+  "blog": {
+    "titulo": "Blog",
+    "pill": "Xolo App blog",
+    "h1": "Ideas to answer, book and grow on WhatsApp, Instagram and Messenger.",
+    "intro": "Practical guides for businesses in Mexico and the United States that serve customers on WhatsApp, Instagram and Messenger: costs, reminders, bookings and how to use AI without losing the human touch.",
+    "seoTitulo": "Xolo App blog: WhatsApp, appointments and bookings for businesses",
+    "seoDescripcion": "Guides on WhatsApp, Instagram and Messenger for businesses: AI assistants, reminders and bookings in Mexico, Cancún, Mérida and the United States.",
+    "leer": "Read article",
+    "minutos": "min read",
+    "actualizado": "Updated",
+    "relacionadas": "Xolo App features in this article",
+    "sigue": "Keep reading",
+    "preguntas": "Frequently asked questions",
+    "fuentes": "Sources",
+    "ctaTitulo": "Try it with your own WhatsApp.",
+    "ctaTexto": "14 days free, no card. Your assistant answers, books and reminds for you from day one.",
+    "ctaPrueba": "Start your free 14-day trial",
+    "ctaWhatsapp": "Message us on WhatsApp",
+    "todos": "All articles",
+    "en": "in",
+    "textoWhatsapp": "Hi, I read your blog and I’d like to know Xolo App."
+  },
+  "canales": {
+    "pill": "Three channels, one inbox",
+    "titulo": "Your customers message you on WhatsApp, Instagram and Messenger. Your assistant replies on all three.",
+    "lead": "Wherever the message comes from, the same assistant answers, books and follows up, and your team sees everything in a single inbox.",
+    "lista": [
+      {
+        "id": "whatsapp",
+        "nombre": "WhatsApp",
+        "texto": "Where almost everyone in Mexico writes to you. It answers, books and sends confirmations and reminders with buttons to confirm or reschedule."
+      },
+      {
+        "id": "instagram",
+        "nombre": "Instagram",
+        "texto": "Direct messages and comments on your posts. When someone comments your keyword, you reply privately and, if you want, publicly too."
+      },
+      {
+        "id": "messenger",
+        "nombre": "Messenger",
+        "texto": "Messages from your Facebook page, with the same answers, the same rules and the same calendar."
+      }
+    ],
+    "puntos": [
+      "One card per customer, even if they write on several channels",
+      "You know which channel and which ad brought each customer",
+      "Your team replies on all three from the same place"
+    ],
+    "cta": "See how it works",
+    "franja": "Your assistant serves customers on WhatsApp, Instagram and Messenger, in a single inbox."
+  }
 }

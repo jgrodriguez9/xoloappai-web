@@ -1,15 +1,14 @@
 {
   "id": "paquetes",
-  "orden": 8,
+  "orden": 9,
   "grupo": "organiza",
   "slug": "session-packages",
   "icono": "M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10",
-  "estado": "pronto",
   "nombre": "Session packages",
   "corto": "Keeps count of the sessions left",
   "largo": "Sell packages of 5 or 10 sessions. Each visit uses one and the client knows how many are left.",
   "seo": {
-    "metaTitle": "Session packages | Argoz",
+    "metaTitle": "Session packages | Xolo App",
     "metaDescription": "Sell packages of 5 or 10 sessions. Each visit uses one and the client knows how many are left. Start your free 14-day trial, no card needed."
   },
   "titular": "Session packages that keep count on their own.",
@@ -31,11 +30,11 @@
     "The assistant offers the package when the client asks",
     "List of packages to be paid and about to end",
     "Sold for the client or for someone else",
-    "Joins your plan at no extra cost"
+    "Included in your plan, at no extra cost"
   ],
   "captura": {
     "src": "/placeholders/funciones/paquetes.svg",
-    "alt": "Argoz screen: Session packages"
+    "alt": "Xolo App screen: Session packages"
   },
   "giros": [
     "salones",

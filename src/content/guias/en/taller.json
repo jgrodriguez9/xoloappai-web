@@ -2,7 +2,7 @@
   "clave": "taller",
   "listo": {
     "titulo": "Your shop comes already set up.",
-    "intro": "When you sign up you choose your type of shop and Argoz sets everything up with what is most common. You only review and change what is yours.",
+    "intro": "When you sign up you choose your type of shop and Xolo App sets everything up with what is most common. You only review and change what is yours.",
     "viene": [
       "The services for your type: diagnosis, oil change, tune-up, brakes, suspension and more",
       "Car intake from 8:00 to 10:00 am and hours from 8:00 am to 6:00 pm, Saturdays until 2:00 pm",
@@ -21,10 +21,10 @@
   },
   "guia": {
     "seo": {
-      "metaTitle": "Getting started with Argoz for auto shops",
-      "metaDescription": "What comes already set up for your auto shop or car wash, what you do after signing up and what to keep in mind with WhatsApp: a step-by-step Argoz guide."
+      "metaTitle": "Getting started with Xolo App for auto shops",
+      "metaDescription": "What comes already set up for your auto shop or car wash, what you do after signing up and what to keep in mind with WhatsApp: a step-by-step Xolo App guide."
     },
-    "titulo": "Your shop on Argoz, step by step.",
+    "titulo": "Your shop on Xolo App, step by step.",
     "intro": "Almost everything comes ready. These are the steps to make it yours and start taking cars by appointment on WhatsApp.",
     "pasos": [
       {
@@ -37,7 +37,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/taller-alta.svg",
-          "alt": "Signing up a shop in Argoz: type of shop and how many technicians"
+          "alt": "Signing up a shop in Xolo App: type of shop and how many technicians"
         }
       },
       {
@@ -50,7 +50,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/taller-negocio.svg",
-          "alt": "My business in Argoz: an auto shop’s services"
+          "alt": "My business in Xolo App: an auto shop’s services"
         }
       },
       {
@@ -70,19 +70,19 @@
         ],
         "captura": {
           "src": "/placeholders/giros/taller-whatsapp.svg",
-          "alt": "Screen to connect the shop’s WhatsApp in Argoz"
+          "alt": "Screen to connect the shop’s WhatsApp in Xolo App"
         }
       },
       {
         "titulo": "Review your automated messages",
         "texto": "Under Messages you will find the confirmation, reminder, quote and its follow-up, progress updates, “Ready for pick-up” and “Almost time”. Read each one, edit the text if you want and turn on the ones you will use.",
         "puntos": [
-          "When you connect WhatsApp, Argoz sends them for approval on its own",
+          "When you connect WhatsApp, Xolo App sends them for approval on its own",
           "You can also create your own by client stage"
         ],
         "captura": {
           "src": "/placeholders/giros/taller-mensajes.svg",
-          "alt": "Automatic progress update message in Argoz"
+          "alt": "Automatic progress update message in Xolo App"
         }
       },
       {
@@ -100,12 +100,12 @@
         "texto": "When you connect your WhatsApp, Meta asks for a card on your WhatsApp Business account. Without it, reminders and updates don’t go out, and your assistant’s replies stop once the month’s 1,000 free messages are used."
       },
       {
-        "titulo": "Messages are charged by Meta, separately from Argoz",
+        "titulo": "Messages are charged by Meta, separately from Xolo App",
         "texto": "Anything you send to people who wrote to you in the last 24 hours (assistant and team replies, and automated messages) is covered by 1,000 free messages a month per number; after that, about $0.16 MXN each. Reminders and updates to people who haven’t written to you cost about $0.16 MXN, and promotions about $0.73 MXN. You see the monthly estimate under Subscription."
       },
       {
         "titulo": "WhatsApp reviews automated texts",
-        "texto": "Automated messages to people who haven’t written to you in the last 24 hours go out with a text WhatsApp reviews first. Argoz handles that for you and it can take from minutes to a day; if you edit a text, the previous one keeps going out until the new one is approved. People who wrote to you in the last 24 hours get them right away, with their buttons."
+        "texto": "Automated messages to people who haven’t written to you in the last 24 hours go out with a text WhatsApp reviews first. Xolo App handles that for you and it can take from minutes to a day; if you edit a text, the previous one keeps going out until the new one is approved. People who wrote to you in the last 24 hours get them right away, with their buttons."
       },
       {
         "titulo": "Your same number",

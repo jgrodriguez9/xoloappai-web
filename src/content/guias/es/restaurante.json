@@ -2,14 +2,14 @@
   "clave": "restaurante",
   "listo": {
     "titulo": "Tu restaurante ya viene configurado.",
-    "intro": "Al darte de alta eliges «restaurante» y Argoz arma todo con lo más común del giro. Tú solo revisas y cambias lo tuyo.",
+    "intro": "Al darte de alta eliges «restaurante» y Xolo App arma todo con lo más común del giro. Tú solo revisas y cambias lo tuyo.",
     "viene": [
       "Tus mesas, con lugares de 2, 4 y 6",
       "Horario de 1:00 pm a 11:00 pm, todos los días",
       "Tiempo en la mesa: 90 minutos para dos, 105 hasta seis, 120 para grupos",
       "Reglas: tolerancia de 15 minutos y cancelar hasta 2 horas antes",
       "Un asistente que aparta, mueve y cancela reservas solo, y pregunta si celebran algo o tienen alergias",
-      "Los mensajes automáticos ya escritos, y Argoz los manda a aprobar a WhatsApp por ti"
+      "Los mensajes automáticos ya escritos, y Xolo App los manda a aprobar a WhatsApp por ti"
     ],
     "haces": [
       "Ajustar tus mesas y tu horario",
@@ -21,10 +21,10 @@
   },
   "guia": {
     "seo": {
-      "metaTitle": "Primeros pasos con Argoz para restaurantes",
-      "metaDescription": "Qué ya viene configurado para tu restaurante, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+      "metaTitle": "Primeros pasos con Xolo App para restaurantes",
+      "metaDescription": "Qué ya viene configurado para tu restaurante, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Xolo App."
     },
-    "titulo": "Tu restaurante en Argoz, paso a paso.",
+    "titulo": "Tu restaurante en Xolo App, paso a paso.",
     "intro": "Casi todo ya viene listo para un restaurante. Estos son los pasos para dejarlo a tu medida y empezar a recibir reservas por WhatsApp.",
     "pasos": [
       {
@@ -37,7 +37,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/restaurante-alta.svg",
-          "alt": "Alta de un restaurante en Argoz: por mesa o por cupo y cuántas mesas tiene"
+          "alt": "Alta de un restaurante en Xolo App: por mesa o por cupo y cuántas mesas tiene"
         }
       },
       {
@@ -50,7 +50,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/restaurante-negocio.svg",
-          "alt": "Mi negocio en Argoz: las mesas de un restaurante y cuántas personas caben en cada una"
+          "alt": "Mi negocio en Xolo App: las mesas de un restaurante y cuántas personas caben en cada una"
         }
       },
       {
@@ -70,19 +70,19 @@
         ],
         "captura": {
           "src": "/placeholders/giros/restaurante-whatsapp.svg",
-          "alt": "Pantalla para conectar el WhatsApp del negocio en Argoz"
+          "alt": "Pantalla para conectar el WhatsApp del negocio en Xolo App"
         }
       },
       {
         "titulo": "Revisa tus mensajes automáticos",
         "texto": "En Mensajes están la confirmación, el recordatorio 3 horas antes, «¿vienes en camino?», «no llegó» y la reseña. Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
         "puntos": [
-          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "Al conectar tu WhatsApp, Xolo App los manda a aprobar solo",
           "También puedes crear los tuyos: «cuando un comensal pase a esta etapa, mándale esto»"
         ],
         "captura": {
           "src": "/placeholders/giros/restaurante-mensajes.svg",
-          "alt": "Mensajes automáticos de un restaurante en Argoz: el recordatorio con los botones «Confirmo» y «Necesito cambiarla»"
+          "alt": "Mensajes automáticos de un restaurante en Xolo App: el recordatorio con los botones «Confirmo» y «Necesito cambiarla»"
         }
       },
       {
@@ -100,12 +100,12 @@
         "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
       },
       {
-        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "titulo": "Los mensajes los cobra Meta, aparte de Xolo App",
         "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
       },
       {
         "titulo": "WhatsApp revisa los textos automáticos",
-        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Xolo App hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
       },
       {
         "titulo": "Tu mismo número",

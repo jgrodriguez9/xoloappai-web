@@ -4,14 +4,14 @@
   "slug": "clases-y-gimnasios",
   "nombreMenu": "Clases y gimnasios",
   "seo": {
-    "metaTitle": "Reservas de clases y gimnasio por WhatsApp con IA | Argoz",
-    "metaDescription": "Argoz aparta lugares en tus clases por WhatsApp, controla el cupo de cada horario, recuerda la clase 3 horas antes y da seguimiento a la clase de prueba. 14 días gratis."
+    "metaTitle": "Reservas de clases y gimnasio por WhatsApp con IA | Xolo App",
+    "metaDescription": "Xolo App aparta lugares en tus clases por WhatsApp, Instagram y Messenger, controla el cupo de cada horario, recuerda la clase 3 horas antes y da seguimiento a la clase de prueba. 14 días gratis."
   },
   "nombre": "Clases y gimnasios",
   "singular": "estudio o gimnasio",
-  "titulo": "Tus alumnos apartan su lugar por WhatsApp y nadie llega a una clase llena.",
-  "intro": "Argoz aparta lugares en cada clase hasta su cupo, recuerda la clase 3 horas antes para que quien no va libere su lugar y da seguimiento a la clase de prueba.",
-  "whatsapp": "Hola, tengo un estudio o gimnasio y quiero conocer Argoz.",
+  "titulo": "Tus alumnos apartan su lugar por WhatsApp, Instagram o Messenger, y nadie llega a una clase llena.",
+  "intro": "Xolo App aparta lugares en cada clase hasta su cupo, recuerda la clase 3 horas antes para que quien no va libere su lugar y da seguimiento a la clase de prueba.",
+  "whatsapp": "Hola, tengo un estudio o gimnasio y quiero conocer Xolo App.",
   "chat": {
     "negocio": "Estudio Raíz",
     "iniciales": "ER",
@@ -80,7 +80,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/clases-agenda.svg",
-        "alt": "Agenda de Argoz de un estudio de yoga: las clases del día con cuántos lugares van ocupados"
+        "alt": "Agenda de Xolo App de un estudio de yoga: las clases del día con cuántos lugares van ocupados"
       }
     },
     {
@@ -89,18 +89,12 @@
       "texto": "Tres horas antes le llega el recordatorio con «Confirmo». Después de su clase de prueba le pregunta cómo le fue, y tu equipo continúa la plática para inscribirlo.",
       "puntos": [
         "Clase de prueba gratis, con costo o sin prueba: tú decides",
-        {
-          "texto": "Aviso de sesiones restantes después de cada clase pagada con paquete",
-          "pronto": true
-        },
-        {
-          "texto": "Aviso antes de que venza su paquete, si le quedan clases",
-          "pronto": true
-        }
+        "Aviso de sesiones restantes después de cada clase pagada con paquete",
+        "Aviso antes de que venza su paquete, si le quedan clases"
       ],
       "captura": {
         "src": "/placeholders/giros/clases-mensajes.svg",
-        "alt": "Mensaje automático «¿Qué tal tu clase de prueba?» de un estudio en Argoz"
+        "alt": "Mensaje automático «¿Qué tal tu clase de prueba?» de un estudio en Xolo App"
       }
     },
     {
@@ -109,21 +103,18 @@
       "texto": "Nuevo, en clase de prueba, alumno o no siguió: sabes en qué va cada uno y a quién escribirle. Sus clases, en la misma ficha.",
       "puntos": [
         "Si quiere inscribirse o pagar su mensualidad, te pasa la conversación",
-        {
-          "texto": "Si tiene paquete y no llega, la clase se descuenta igual (si así lo decides)",
-          "pronto": true
-        },
+        "Si tiene paquete y no llega, la clase se descuenta igual (si así lo decides)",
         "Notas internas que solo ve tu equipo"
       ],
       "captura": {
         "src": "/placeholders/giros/clases-ficha.svg",
-        "alt": "Ficha de una alumna en Argoz en la etapa «Clase de prueba» con su lugar apartado"
+        "alt": "Ficha de una alumna en Xolo App en la etapa «Clase de prueba» con su lugar apartado"
       }
     }
   ],
   "automaticos": {
     "titulo": "Lo que le llega a tu alumno, sin que muevas un dedo.",
-    "intro": "Textos reales de Argoz para clases. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "intro": "Textos reales de Xolo App para clases. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Xolo App hace ese trámite por ti.",
     "lista": [
       {
         "cuando": "3 horas antes",
@@ -145,7 +136,6 @@
       {
         "cuando": "Al registrar su visita",
         "titulo": "Te quedan 4 sesiones",
-        "pronto": true,
         "texto": "Hola Elena, registramos tu sesión del jueves 26 de noviembre en Estudio Raíz. Tu paquete de 10 clases: te quedan 4 sesiones.",
         "botones": [
           "Agendar la siguiente"
@@ -154,7 +144,6 @@
       {
         "cuando": "Antes de que venza",
         "titulo": "Tu paquete vence",
-        "pronto": true,
         "texto": "Hola Fabiola, te avisamos que tu paquete de 10 clases en Estudio Raíz vence el lunes 30 de noviembre y te quedan 2 sesiones. Si quieres agendar, contesta este mensaje.",
         "botones": [
           "Agendar"
@@ -169,7 +158,7 @@
     },
     {
       "p": "¿Cobra inscripciones o mensualidades?",
-      "r": "No cobra: cuando alguien quiere inscribirse o pagar, el asistente te pasa la conversación. Pronto vas a poder registrar los paquetes en la ficha del alumno para que la app lleve la cuenta de las clases."
+      "r": "No cobra: cuando alguien quiere inscribirse o pagar, el asistente te pasa la conversación. Los paquetes de clases se registran en la ficha del alumno y la app lleva la cuenta: cada clase descuenta una y le avisa cuántas le quedan."
     },
     {
       "p": "¿Puedo cambiar el cupo de cada clase?",

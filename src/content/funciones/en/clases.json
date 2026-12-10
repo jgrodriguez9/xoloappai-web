@@ -1,6 +1,6 @@
 {
   "id": "clases",
-  "orden": 7,
+  "orden": 8,
   "grupo": "organiza",
   "slug": "classes-and-tours",
   "icono": "M9 11a3 3 0 1 0 0-6a3 3 0 0 0 0 6zM3 20a6 6 0 0 1 12 0M17 11a3 3 0 1 0 0-6M21 20a6 6 0 0 0-4-5.6",
@@ -8,7 +8,7 @@
   "corto": "Everyone saves their own spot",
   "largo": "Your fixed schedule with limited spots: each client saves a spot on WhatsApp and you see the list for every class or departure.",
   "seo": {
-    "metaTitle": "Classes and tours with spots | Argoz",
+    "metaTitle": "Classes and tours with spots | Xolo App",
     "metaDescription": "Your fixed schedule with limited spots: each client saves a spot on WhatsApp and you see the list for every class or departure. Start your free 14-day trial, no card needed."
   },
   "titular": "Classes and departures with limited spots: everyone saves their own.",
@@ -34,7 +34,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/clases.svg",
-    "alt": "Argoz screen: Classes and tours with spots"
+    "alt": "Xolo App screen: Classes and tours with spots"
   },
   "giros": [
     "clases",

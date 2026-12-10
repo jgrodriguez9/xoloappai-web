@@ -67,6 +67,19 @@ def main():
                     recorre(v)
 
         recorre(json.loads(archivo.read_text()))
+    # Portadas del blog: el frontmatter de cada artículo en español (imagen.src / imagen.alt).
+    import re
+    for md in sorted((RAIZ / 'src' / 'content' / 'blog' / 'es').glob('*.md')):
+        cab = md.read_text().split('---')[1]
+        m_src = re.search(r'^\s+src:\s*(\S+)', cab, re.M)
+        m_alt = re.search(r'^\s+alt:\s*(.+)$', cab, re.M)
+        m_tit = re.search(r'^titulo:\s*"?(.+?)"?$', cab, re.M)
+        if m_src and m_src.group(1).startswith('/placeholders/'):
+            destino = RAIZ / 'public' / m_src.group(1).lstrip('/')
+            destino.parent.mkdir(parents=True, exist_ok=True)
+            titulo = m_tit.group(1).split(':')[0] if m_tit else 'Artículo'
+            destino.write_text(svg(titulo, m_alt.group(1) if m_alt else titulo, 1600, 900))
+            n += 1
     for src, alt in vistos.items():
         destino = RAIZ / 'public' / src.lstrip('/')
         nombre = destino.stem.replace('-', ' · ', 1) if '/giros/' in src else alt.split(': ', 1)[-1]

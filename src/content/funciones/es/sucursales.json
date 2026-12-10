@@ -1,6 +1,6 @@
 {
   "id": "sucursales",
-  "orden": 14,
+  "orden": 16,
   "grupo": "crece",
   "slug": "varias-sucursales",
   "icono": "M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18M9 20v-6h6v6",
@@ -9,7 +9,7 @@
   "corto": "Cada sucursal con su agenda",
   "largo": "Cada sucursal ve su agenda y sus chats; tú ves todo el negocio desde un solo lugar.",
   "seo": {
-    "metaTitle": "Varias sucursales | Argoz",
+    "metaTitle": "Varias sucursales | Xolo App",
     "metaDescription": "Cada sucursal ve su agenda y sus chats; tú ves todo el negocio desde un solo lugar. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Varias sucursales, un solo lugar para verlas.",
@@ -35,7 +35,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/sucursales.svg",
-    "alt": "Pantalla de Argoz: Varias sucursales"
+    "alt": "Pantalla de Xolo App: Varias sucursales"
   },
   "giros": [
     "restaurante",

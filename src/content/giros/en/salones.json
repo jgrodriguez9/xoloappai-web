@@ -4,14 +4,14 @@
   "slug": "salons-and-spas",
   "nombreMenu": "Salons, barbershops & spas",
   "seo": {
-    "metaTitle": "Salon, Barbershop and Spa Bookings on WhatsApp with AI | Argoz",
-    "metaDescription": "Argoz books haircuts, color, nails and massages on WhatsApp, picks the professional your client wants, confirms the day before and lets the waitlist know when a spot opens. 14 days free."
+    "metaTitle": "Salon, Barbershop and Spa Bookings on WhatsApp with AI | Xolo App",
+    "metaDescription": "Xolo App books haircuts, color, nails and massages on WhatsApp, Instagram and Messenger, picks the professional your client wants, confirms the day before and lets the waitlist know when a spot opens. 14 days free."
   },
   "nombre": "Salons and spas",
   "singular": "salon, barbershop or spa",
-  "titulo": "Your salon, barbershop or spa books on WhatsApp while you take care of the client in the chair.",
-  "intro": "Argoz answers every message, offers only the times each professional really has, confirms the day before and, if someone cancels, lets the next person on the waitlist know.",
-  "whatsapp": "Hi, I have a salon, barbershop or spa and I want to learn about Argoz.",
+  "titulo": "Your salon, barbershop or spa books on WhatsApp, Instagram and Messenger while you take care of the client in the chair.",
+  "intro": "Xolo App answers every message, offers only the times each professional really has, confirms the day before and, if someone cancels, lets the next person on the waitlist know.",
+  "whatsapp": "Hi, I have a salon, barbershop or spa and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Aluna Spa",
     "iniciales": "AS",
@@ -78,7 +78,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/salones-agenda.svg",
-        "alt": "Argoz calendar for a spa: the day’s appointments, each with its therapist"
+        "alt": "Xolo App calendar for a spa: the day’s appointments, each with its therapist"
       }
     },
     {
@@ -88,14 +88,11 @@
       "puntos": [
         "Reminder 24 hours before, with your instructions (“Arrive 10 minutes early”)",
         "“Almost time” by service: haircut every 4 weeks, roots every 5",
-        {
-          "texto": "Session packages: tells them how many are left and before they expire",
-          "pronto": true
-        }
+        "Session packages: tells them how many are left and before they expire"
       ],
       "captura": {
         "src": "/placeholders/giros/salones-mensajes.svg",
-        "alt": "Automatic reminder for a spa in Argoz with “Confirm” and “I need to change it” buttons"
+        "alt": "Automatic reminder for a spa in Xolo App with “Confirm” and “I need to change it” buttons"
       }
     },
     {
@@ -109,13 +106,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/salones-ficha.svg",
-        "alt": "A couple’s card in Argoz with their couples massage, both therapists and their stage"
+        "alt": "A couple’s card in Xolo App with their couples massage, both therapists and their stage"
       }
     }
   ],
   "automaticos": {
     "titulo": "What your client receives, without you lifting a finger.",
-    "intro": "Real Argoz texts for salons and spas. You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "intro": "Real Xolo App texts for salons and spas. You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Xolo App handles that for you.",
     "lista": [
       {
         "cuando": "24 hours before",
@@ -138,7 +135,6 @@
       {
         "cuando": "When their visit is logged",
         "titulo": "Sessions left",
-        "pronto": true,
         "texto": "Hi Gabriela, we logged your session on Thursday, November 26 at Aluna Spa. Your 5-massage package: you have 3 sessions left.",
         "botones": [
           "Book the next one"
@@ -169,7 +165,7 @@
     },
     {
       "p": "Can I take deposits or sell packages?",
-      "r": "Yes. You can ask for a deposit per service (the appointment stays pending until you mark the payment as received). Session packages are coming soon: you’ll sell them from the client’s card and each “Arrived” will use one."
+      "r": "Yes. You can ask for a deposit per service (the appointment stays pending until you mark the payment as received) and sell session packages from the client’s card: each “Arrived” uses one."
     },
     {
       "p": "How much does it cost?",

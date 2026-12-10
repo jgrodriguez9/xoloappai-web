@@ -1,6 +1,6 @@
 {
   "id": "tablet",
-  "orden": 10,
+  "orden": 11,
   "grupo": "organiza",
   "slug": "front-desk-tablet",
   "icono": "M6 3h12v18H6zM11 18h2",
@@ -8,7 +8,7 @@
   "corto": "Today’s calendar, with a PIN",
   "largo": "The day’s calendar at the front desk, with a PIN and no client phone numbers on screen: your team marks who arrived.",
   "seo": {
-    "metaTitle": "Front-desk tablet | Argoz",
+    "metaTitle": "Front-desk tablet | Xolo App",
     "metaDescription": "The day’s calendar at the front desk, with a PIN and no client phone numbers on screen: your team marks who arrived. Start your free 14-day trial, no card needed."
   },
   "titular": "Today’s calendar at the front desk, with a PIN.",
@@ -34,7 +34,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/tablet.svg",
-    "alt": "Argoz screen: Front-desk tablet"
+    "alt": "Xolo App screen: Front-desk tablet"
   },
   "giros": [
     "restaurante",

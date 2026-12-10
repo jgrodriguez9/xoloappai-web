@@ -4,14 +4,14 @@
   "slug": "eventos",
   "nombreMenu": "Eventos",
   "seo": {
-    "metaTitle": "Fechas, paquetes y anticipos por WhatsApp con IA para salones de eventos | Argoz",
-    "metaDescription": "Argoz contesta por WhatsApp a quien pregunta por una fecha en tu salón o jardín, cotiza paquetes por invitado, pide el anticipo, recuerda el saldo y confirma los detalles un mes antes. 14 días gratis."
+    "metaTitle": "Fechas, paquetes y anticipos por WhatsApp con IA para salones de eventos | Xolo App",
+    "metaDescription": "Xolo App contesta por WhatsApp, Instagram y Messenger a quien pregunta por una fecha en tu salón o jardín, cotiza paquetes por invitado, pide el anticipo, recuerda el saldo y confirma los detalles un mes antes. 14 días gratis."
   },
   "nombre": "Eventos",
   "singular": "salón",
   "titulo": "Cada fecha, apartada con su anticipo y sin dobles reservas.",
-  "intro": "Argoz contesta a quien pregunta por una fecha, revisa qué salón está libre, cotiza tus paquetes por invitado, pide el anticipo, recuerda el saldo y un mes antes confirma invitados, menú y horario.",
-  "whatsapp": "Hola, tengo un salón de eventos y quiero conocer Argoz.",
+  "intro": "Xolo App contesta por WhatsApp, Instagram o Messenger a quien pregunta por una fecha, revisa qué salón está libre, cotiza tus paquetes por invitado, pide el anticipo, recuerda el saldo y un mes antes confirma invitados, menú y horario.",
+  "whatsapp": "Hola, tengo un salón de eventos y quiero conocer Xolo App.",
   "chat": {
     "negocio": "Jardín Los Almendros",
     "iniciales": "JA",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/eventos-agenda.svg",
-        "alt": "Clientes de un jardín de eventos en Argoz, cada uno con la fecha de su evento"
+        "alt": "Clientes de un jardín de eventos en Xolo App, cada uno con la fecha de su evento"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/eventos-mensajes.svg",
-        "alt": "Mensaje automático «Falta un mes» de un jardín de eventos en Argoz"
+        "alt": "Mensaje automático «Falta un mes» de un jardín de eventos en Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/eventos-ficha.svg",
-        "alt": "Detalle de un evento en Argoz con el salón, los invitados y las notas"
+        "alt": "Detalle de un evento en Xolo App con el salón, los invitados y las notas"
       }
     }
   ],
   "automaticos": {
     "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
-    "intro": "Textos reales de Argoz para salones y jardines de eventos. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "intro": "Textos reales de Xolo App para salones y jardines de eventos. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Xolo App hace ese trámite por ti.",
     "lista": [
       {
         "cuando": "Al apartar la fecha",

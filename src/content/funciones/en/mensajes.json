@@ -1,6 +1,6 @@
 {
   "id": "mensajes",
-  "orden": 3,
+  "orden": 4,
   "grupo": "atiende",
   "slug": "automated-messages",
   "icono": "M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4",
@@ -10,7 +10,7 @@
   "anclaInicio": "antes-y-despues",
   "anclaTexto": "See the messages",
   "seo": {
-    "metaTitle": "Automated messages | Argoz",
+    "metaTitle": "Automated messages | Xolo App",
     "metaDescription": "The confirmation, the reminder and the “thanks for coming” go out on their own, at the right time and never at night. Start your free 14-day trial, no card needed."
   },
   "titular": "Confirmations and reminders that go out on their own.",
@@ -34,11 +34,11 @@
     "No-show message, with the option of another time",
     "Thanks for coming",
     "“We miss you” for people who haven’t come in a while",
-    "Argoz handles the WhatsApp approval of the texts for you"
+    "Xolo App handles the WhatsApp approval of the texts for you"
   ],
   "captura": {
     "src": "/placeholders/funciones/mensajes.svg",
-    "alt": "Argoz screen: Automated messages"
+    "alt": "Xolo App screen: Automated messages"
   },
   "giros": [
     "consultorio",

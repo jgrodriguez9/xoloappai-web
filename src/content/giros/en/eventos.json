@@ -4,14 +4,14 @@
   "slug": "events",
   "nombreMenu": "Events",
   "seo": {
-    "metaTitle": "Dates, Packages and Deposits on WhatsApp with AI for Event Venues | Argoz",
-    "metaDescription": "Argoz answers on WhatsApp when someone asks for a date at your venue, quotes per-guest packages, asks for the deposit, reminds about the balance and confirms the details a month before. 14 days free."
+    "metaTitle": "Dates, Packages and Deposits on WhatsApp with AI for Event Venues | Xolo App",
+    "metaDescription": "Xolo App answers on WhatsApp, Instagram and Messenger when someone asks for a date at your venue, quotes per-guest packages, asks for the deposit, reminds about the balance and confirms the details a month before. 14 days free."
   },
   "nombre": "Events",
   "singular": "venue",
   "titulo": "Every date, held with its deposit and never double-booked.",
-  "intro": "Argoz answers whoever asks for a date, checks which room is free, quotes your per-guest packages, asks for the deposit, reminds about the balance and a month before confirms guests, menu and schedule.",
-  "whatsapp": "Hi, I run an event venue and I want to learn about Argoz.",
+  "intro": "Xolo App answers whoever asks for a date on WhatsApp, Instagram or Messenger, checks which room is free, quotes your per-guest packages, asks for the deposit, reminds about the balance and a month before confirms guests, menu and schedule.",
+  "whatsapp": "Hi, I run an event venue and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Jardín Los Almendros",
     "iniciales": "JA",
@@ -72,7 +72,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/eventos-agenda.svg",
-        "alt": "An event garden’s clients in Argoz, each with the date of their event"
+        "alt": "An event garden’s clients in Xolo App, each with the date of their event"
       }
     },
     {
@@ -86,7 +86,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/eventos-mensajes.svg",
-        "alt": "Automatic “One month to go” message for an event garden in Argoz"
+        "alt": "Automatic “One month to go” message for an event garden in Xolo App"
       }
     },
     {
@@ -100,13 +100,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/eventos-ficha.svg",
-        "alt": "An event’s detail in Argoz with the room, guests and notes"
+        "alt": "An event’s detail in Xolo App with the room, guests and notes"
       }
     }
   ],
   "automaticos": {
     "titulo": "What your client receives, without you lifting a finger.",
-    "intro": "Real Argoz texts for event venues. To clients who write in English, the confirmation, reminder and review request go out in English; the rest go out in Spanish. You can edit them, turn them off or leave them as they are, and Argoz handles WhatsApp’s approval for you.",
+    "intro": "Real Xolo App texts for event venues. To clients who write in English, the confirmation, reminder and review request go out in English; the rest go out in Spanish. You can edit them, turn them off or leave them as they are, and Xolo App handles WhatsApp’s approval for you.",
     "lista": [
       {
         "cuando": "When the date is set",

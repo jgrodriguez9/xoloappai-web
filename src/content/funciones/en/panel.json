@@ -1,6 +1,6 @@
 {
   "id": "panel",
-  "orden": 13,
+  "orden": 15,
   "grupo": "crece",
   "slug": "insights",
   "icono": "M4 20V10M10 20V4M16 20v-8M22 20H2",
@@ -10,7 +10,7 @@
   "anclaInicio": "estadisticas",
   "anclaTexto": "See the dashboard",
   "seo": {
-    "metaTitle": "Insights | Argoz",
+    "metaTitle": "Insights | Xolo App",
     "metaDescription": "Revenue by service and appointments in a single dashboard. On the 1st you get the month’s summary by email. Start your free 14-day trial, no card needed."
   },
   "titular": "How your business is doing, in a single dashboard.",
@@ -36,7 +36,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/panel.svg",
-    "alt": "Argoz screen: Insights"
+    "alt": "Xolo App screen: Insights"
   },
   "giros": [
     "salones",

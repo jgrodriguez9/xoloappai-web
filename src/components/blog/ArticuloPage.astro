@@ -1,0 +1,167 @@
+---
+/**
+ * Un artículo del blog (/blog/<slug>/ y /en/blog/<slug>/). El texto es Markdown en
+ * src/content/blog/<idioma>/<clave>.md; aquí se arma la página: encabezado, cuerpo,
+ * preguntas frecuentes, fuentes, funciones relacionadas, invitación a probar y más
+ * artículos. Lleva JSON-LD de BlogPosting y, si hay preguntas, de FAQPage.
+ */
+import { render } from 'astro:content';
+import type { Locale } from '@/lib/tipos';
+import { alternatesArticulo, getArticulos, getFunciones, getSitio, type Articulo } from '@/lib/contenido';
+import { BLOG, formatDate, rutaArticulo, rutaFuncion } from '@/lib/i18n';
+import Base from '@/layouts/Base.astro';
+import '@/styles/landing.css';
+import '@/styles/blog.css';
+
+interface Props {
+  articulo: Articulo;
+  locale: Locale;
+}
+const { articulo, locale } = Astro.props;
+const a = articulo.data;
+const [sitio, todos, funciones, alternates] = await Promise.all([getSitio(locale), getArticulos(locale), getFunciones(locale), alternatesArticulo(a.clave)]);
+const { Content } = await render(articulo);
+const t = sitio.blog;
+const palabras = (articulo.body ?? '').split(/\s+/).filter(Boolean).length;
+const minutos = Math.max(1, Math.round(palabras / 220));
+const relacionadas = a.funciones.map((id) => funciones.find((f) => f.id === id)).filter((f) => !!f);
+const otros = todos.filter((x) => x.data.clave !== a.clave).slice(0, 3);
+const whatsapp = `${sitio.enlaces.whatsapp}?text=${encodeURIComponent(t.textoWhatsapp)}`;
+const site = Astro.site ?? new URL('https://xoloapp.ai');
+const url = new URL(rutaArticulo(a.slug, locale), site).href;
+const ld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: a.titulo,
+    description: a.descripcion,
+    datePublished: a.fecha.toISOString().slice(0, 10),
+    dateModified: (a.actualizado ?? a.fecha).toISOString().slice(0, 10),
+    inLanguage: locale === 'es' ? 'es-MX' : 'en-US',
+    mainEntityOfPage: url,
+    image: new URL(a.imagen.src, site).href,
+    author: { '@type': 'Organization', name: 'Xolo App', url: site.href },
+    publisher: { '@type': 'Organization', name: 'Xolo App', logo: { '@type': 'ImageObject', url: new URL('/apple-touch-icon.png', site).href } },
+  },
+  ...(a.preguntas.length
+    ? [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: a.preguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })),
+        },
+      ]
+    : []),
+];
+---
+
+<Base locale={locale} sitio={sitio} seo={{ metaTitle: `${a.titulo} | Xolo App`, metaDescription: a.descripcion, ogImage: a.imagen.src }} alternates={alternates}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <div class="xl xb" style="width: 100%">
+    <section class="xa-hero xb-hero" style="background: #2e5076; color: #ffffff">
+      <div class="xb-col" style="display: flex; flex-direction: column; gap: 22px">
+        <p class="xb-miga"><a href={BLOG[locale]}>{t.titulo}</a> <span aria-hidden="true">/</span> {a.categoria}</p>
+        <h1 class="xb-h1">{a.titulo}</h1>
+        <p class="xa-lead">{a.descripcion}</p>
+        <p class="xb-meta xb-meta--hero">
+          <time datetime={a.fecha.toISOString()}>{formatDate(a.fecha, locale)}</time> · {minutos} {t.minutos} · {a.lugar}
+          {a.actualizado && <span> · {t.actualizado}: {formatDate(a.actualizado, locale)}</span>}
+        </p>
+      </div>
+    </section>
+
+    <article class="xb-col xb-cuerpo">
+      <img class="xb-portada" src={a.imagen.src} alt={a.imagen.alt} width="1600" height="900" decoding="async" />
+      <div class="xb-prosa">
+        <Content />
+      </div>
+
+      {
+        a.preguntas.length > 0 && (
+          <section class="xb-preguntas" aria-labelledby="preguntas">
+            <h2 id="preguntas">{t.preguntas}</h2>
+            {a.preguntas.map((q) => (
+              <details class="xb-pregunta">
+                <summary>{q.p}</summary>
+                <p>{q.r}</p>
+              </details>
+            ))}
+          </section>
+        )
+      }
+
+      {
+        relacionadas.length > 0 && (
+          <section class="xb-rel" aria-labelledby="relacionadas">
+            <h2 id="relacionadas">{t.relacionadas}</h2>
+            <ul>
+              {relacionadas.map((f) => (
+                <li>
+                  <a href={rutaFuncion(f.slug, locale)}>
+                    <span class="xb-rel-icono" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d={f.icono} /></svg>
+                    </span>
+                    <span>
+                      <strong>{f.nombre}</strong>
+                      <span>{f.corto}</span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      <aside class="xb-cta">
+        <h2>{t.ctaTitulo}</h2>
+        <p>{t.ctaTexto}</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px">
+          <a href={sitio.enlaces.registro} class="xa-btn">{t.ctaPrueba}</a>
+          <a href={whatsapp} target="_blank" rel="noopener" class="xa-btn xa-btn--light">{t.ctaWhatsapp}</a>
+        </div>
+      </aside>
+
+      {
+        a.fuentes.length > 0 && (
+          <section class="xb-fuentes" aria-labelledby="fuentes">
+            <h2 id="fuentes">{t.fuentes}</h2>
+            <ol>
+              {a.fuentes.map((f) => (
+                <li>
+                  <a href={f.url} target="_blank" rel="noopener nofollow">{f.titulo}</a>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )
+      }
+    </article>
+
+    {
+      otros.length > 0 && (
+        <section class="xa-sec" style="background: #cee8ef">
+          <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 32px">
+            <div class="xa-head-l">
+              <h2 class="xa-display">{t.sigue}</h2>
+            </div>
+            <ul class="xb-grid">
+              {otros.map((o) => (
+                <li>
+                  <a href={rutaArticulo(o.data.slug, locale)} class="xb-tarjeta">
+                    <img src={o.data.imagen.src} alt={o.data.imagen.alt} width="1600" height="900" loading="lazy" decoding="async" />
+                    <div class="xb-tarjeta-txt">
+                      <p class="xb-meta"><span class="xb-cat">{o.data.categoria}</span> · {o.data.lugar}</p>
+                      <h2>{o.data.titulo}</h2>
+                    </div>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <a href={BLOG[locale]} class="xa-ver-mas" style="align-self: flex-start">{t.todos}</a>
+          </div>
+        </section>
+      )
+    }
+  </div>
+</Base>

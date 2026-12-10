@@ -1,5 +1,5 @@
 /**
- * Esquemas del contenido de Argoz. Todo el texto del sitio que se repite por giro,
+ * Esquemas del contenido de Xolo App. Todo el texto del sitio que se repite por giro,
  * por función o por idioma vive en src/content como JSON o Markdown, y aquí se
  * valida su forma. Cada colección equivale a un tipo de contenido de un CMS:
  * si algún día se mueve a uno, basta con cambiar el `loader` de la colección y
@@ -22,9 +22,8 @@ const seo = z.object({
 });
 const imagen = z.object({ src: z.string(), alt: z.string() });
 const tituloTexto = z.object({ titulo: z.string(), texto: z.string() });
-const estado = z.enum(['pronto', 'personalizado']);
-/** Un punto de una lista; lo que todavía no está en la app lleva `pronto: true`. */
-const punto = z.union([z.string(), z.object({ texto: z.string(), pronto: z.literal(true) })]);
+/** Funciones que se venden aparte del plan base (por ahora, solo varias sucursales). */
+const estado = z.enum(['personalizado']);
 
 /** Página de un giro: /giros/<slug>/ y /en/industries/<slug>/. */
 const giros = defineCollection({
@@ -56,7 +55,7 @@ const giros = defineCollection({
       ),
     }),
     dolores: z.array(z.object({ etiqueta: z.string(), titulo: z.string(), texto: z.string() })),
-    funciones: z.array(z.object({ pill: z.string(), titulo: z.string(), texto: z.string(), puntos: z.array(punto), captura: imagen })),
+    funciones: z.array(z.object({ pill: z.string(), titulo: z.string(), texto: z.string(), puntos: z.array(z.string()), captura: imagen })),
     automaticos: z.object({
       titulo: z.string(),
       intro: z.string(),
@@ -66,7 +65,6 @@ const giros = defineCollection({
           titulo: z.string(),
           texto: z.string(),
           botones: z.array(z.string()).optional(),
-          pronto: z.literal(true).optional(),
         }),
       ),
     }),
@@ -142,6 +140,32 @@ const legal = defineCollection({
   }),
 });
 
+/**
+ * Artículos del blog en Markdown: src/content/blog/<idioma>/<clave>.md. La misma
+ * `clave` une un artículo con su traducción (para hreflang y el selector de idioma).
+ */
+const blog = defineCollection({
+  loader: porIdioma('blog', '**/*.md'),
+  schema: z.object({
+    clave: z.string(),
+    slug: z.string(),
+    titulo: z.string(),
+    /** Meta descripción y resumen de la tarjeta (máx. ~160 caracteres). */
+    descripcion: z.string().max(170),
+    fecha: z.coerce.date(),
+    actualizado: z.coerce.date().optional(),
+    categoria: z.string(),
+    /** Dónde aplica: México, Cancún, Mérida, Estados Unidos… */
+    lugar: z.string(),
+    imagen: imagen,
+    /** Ids de funciones relacionadas (colección funciones). */
+    funciones: z.array(z.string()).default([]),
+    /** Preguntas frecuentes al final (también van como FAQPage en JSON-LD). */
+    preguntas: z.array(z.object({ p: z.string(), r: z.string() })).default([]),
+    fuentes: z.array(z.object({ titulo: z.string(), url: z.url() })).default([]),
+  }),
+});
+
 const enlace = z.object({ label: z.string(), href: z.string() });
 
 /** Datos generales del sitio (un registro por idioma): menú, pie, contacto, textos fijos. */
@@ -158,7 +182,7 @@ const sitio = defineCollection({
     nav: z.array(z.object({ label: z.string(), ancla: z.string() })),
     menu: z.record(z.string(), z.string()),
     todoIncluido: z.record(z.string(), z.string()),
-    estados: z.object({ pronto: z.string(), personalizado: z.string() }),
+    estados: z.object({ personalizado: z.string() }),
     footer: z.object({
       producto: z.string(),
       funciones: z.string(),
@@ -171,9 +195,20 @@ const sitio = defineCollection({
       enlacesLegal: z.array(enlace),
     }),
     cookies: z.object({ texto: z.string(), aceptar: z.string(), rechazar: z.string(), mas: enlace }),
+    /** Los tres canales (WhatsApp, Instagram, Messenger): sección del inicio y franja de los giros. */
+    canales: z.object({
+      pill: z.string(),
+      titulo: z.string(),
+      lead: z.string(),
+      lista: z.array(z.object({ id: z.enum(['whatsapp', 'instagram', 'messenger']), nombre: z.string(), texto: z.string() })).length(3),
+      puntos: z.array(z.string()),
+      cta: z.string(),
+      franja: z.string(),
+    }),
+    blog: z.record(z.string(), z.string()),
     a11y: z.object({ saltar: z.string(), abrirMenu: z.string(), cerrarMenu: z.string(), navPrincipal: z.string(), cambiarIdioma: z.string() }),
     gtmId: z.string().nullable(),
   }),
 });
 
-export const collections = { giros, guias, 'grupos-funciones': gruposFunciones, funciones, legal, sitio };
+export const collections = { giros, guias, 'grupos-funciones': gruposFunciones, funciones, legal, blog, sitio };

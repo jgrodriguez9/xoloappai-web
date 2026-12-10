@@ -2,11 +2,11 @@
 /**
  * Encabezado del sitio: logotipo, «Funciones» con su panel (MenuFunciones), las
  * secciones del inicio, idioma, «Entrar» y el botón de prueba gratis.
- * El logotipo es provisional (src/assets/svg/logo-argoz.svg).
+ * El logotipo es provisional (src/assets/svg/logo-xolo-app.svg).
  */
 import type { Locale, Sitio } from '@/lib/tipos';
-import { ancla, INICIO, LOCALES, LOCALE_META } from '@/lib/i18n';
-import logo from '@/assets/svg/logo-argoz.svg?raw';
+import { ancla, BLOG, INICIO, LOCALES, LOCALE_META } from '@/lib/i18n';
+import logo from '@/assets/svg/logo-xolo-app.svg?raw';
 import MenuFunciones from './MenuFunciones.astro';
 import { fade } from 'astro:transitions';
 
@@ -24,6 +24,7 @@ const hrefDe = (id: string) => (enInicio ? `#${id}` : ancla(id, locale));
 const path = Astro.url.pathname.replace(/\/?$/, '/');
 const enFunciones = /^\/(en\/features|funciones)\//.test(path);
 const enGiros = /^\/(en\/industries|giros)\//.test(path);
+const enBlog = /^\/(en\/)?blog\//.test(path);
 ---
 
 <header class="site-header" data-header transition:name="site-header" transition:animate={fade({ duration: '0.25s' })}>
@@ -54,6 +55,11 @@ const enGiros = /^\/(en\/industries|giros)\//.test(path);
             </li>
           ))
         }
+        <li>
+          <a class:list={['nav-link', { 'is-active': enBlog }]} href={BLOG[locale]} aria-current={enBlog ? 'page' : undefined} data-text={sitio.blog.titulo}>
+            <span>{sitio.blog.titulo}</span>
+          </a>
+        </li>
       </ul>
       <div class="lado">
         <ul class="lang" aria-label={sitio.a11y.cambiarIdioma}>

@@ -2,14 +2,14 @@
   "clave": "hotel",
   "listo": {
     "titulo": "Tu hotel ya viene configurado.",
-    "intro": "Al darte de alta eliges «hotel» y Argoz arma todo con lo más común del giro. Tú solo revisas y cambias lo tuyo.",
+    "intro": "Al darte de alta eliges «hotel» y Xolo App arma todo con lo más común del giro. Tú solo revisas y cambias lo tuyo.",
     "viene": [
       "Tus habitaciones (101, 102…), para 1 a 2 personas cada una",
       "Entrada a las 3:00 pm y salida a las 12:00 pm",
       "Reservaciones por noches, hasta con un año de anticipación",
       "Cancelación hasta 7 días antes; después se cobra una noche",
       "Un asistente que revisa qué habitación está libre, da el total de la estancia y deja la reservación por confirmar para tu equipo",
-      "Avisos en inglés para quien escribe en inglés, ya escritos y aprobados por WhatsApp a través de Argoz"
+      "Avisos en inglés para quien escribe en inglés, ya escritos y aprobados por WhatsApp a través de Xolo App"
     ],
     "haces": [
       "Poner tus habitaciones, tipos y precio por noche",
@@ -21,10 +21,10 @@
   },
   "guia": {
     "seo": {
-      "metaTitle": "Primeros pasos con Argoz para hoteles",
-      "metaDescription": "Qué ya viene configurado para tu hotel, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+      "metaTitle": "Primeros pasos con Xolo App para hoteles",
+      "metaDescription": "Qué ya viene configurado para tu hotel, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Xolo App."
     },
-    "titulo": "Tu hotel en Argoz, paso a paso.",
+    "titulo": "Tu hotel en Xolo App, paso a paso.",
     "intro": "Casi todo ya viene listo para un hotel. Estos son los pasos para dejarlo a tu medida y empezar a recibir reservaciones directas por WhatsApp.",
     "pasos": [
       {
@@ -36,7 +36,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/hotel-alta.svg",
-          "alt": "Alta de un hotel en Argoz: nombre del negocio y giro"
+          "alt": "Alta de un hotel en Xolo App: nombre del negocio y giro"
         }
       },
       {
@@ -49,7 +49,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/hotel-negocio.svg",
-          "alt": "Mi negocio en Argoz: los tipos de habitación de un hotel, por noche"
+          "alt": "Mi negocio en Xolo App: los tipos de habitación de un hotel, por noche"
         }
       },
       {
@@ -69,24 +69,24 @@
         ],
         "captura": {
           "src": "/placeholders/giros/hotel-whatsapp.svg",
-          "alt": "Pantalla para conectar el WhatsApp del hotel en Argoz"
+          "alt": "Pantalla para conectar el WhatsApp del hotel en Xolo App"
         }
       },
       {
         "titulo": "Revisa tus mensajes automáticos",
         "texto": "En Mensajes están la confirmación, «te esperamos mañana», «¿todo bien?» y la reseña, en español y en inglés. Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
         "puntos": [
-          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "Al conectar tu WhatsApp, Xolo App los manda a aprobar solo",
           "También puedes crear los tuyos: «cuando un huésped pase a esta etapa, mándale esto»"
         ],
         "captura": {
           "src": "/placeholders/giros/hotel-mensajes.svg",
-          "alt": "Mensajes automáticos de un hotel en Argoz: «Te esperamos mañana» y «¿Todo bien?»"
+          "alt": "Mensajes automáticos de un hotel en Xolo App: «Te esperamos mañana» y «¿Todo bien?»"
         }
       },
       {
         "titulo": "Bloquea lo que vendes en otros lados",
-        "texto": "Argoz maneja las reservaciones directas que llegan por tu WhatsApp; no se conecta con Booking, Airbnb ni tu channel manager. Las noches que vendas ahí, bloquéalas en la Agenda para que el asistente no las ofrezca."
+        "texto": "Xolo App maneja las reservaciones directas que llegan por tu WhatsApp; no se conecta con Booking, Airbnb ni tu channel manager. Las noches que vendas ahí, bloquéalas en la Agenda para que el asistente no las ofrezca."
       },
       {
         "titulo": "Invita a tu equipo y pruébalo como huésped",
@@ -99,12 +99,12 @@
         "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
       },
       {
-        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "titulo": "Los mensajes los cobra Meta, aparte de Xolo App",
         "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
       },
       {
         "titulo": "WhatsApp revisa los textos automáticos",
-        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Xolo App hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
       },
       {
         "titulo": "Tu mismo número",

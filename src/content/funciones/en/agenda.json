@@ -1,6 +1,6 @@
 {
   "id": "agenda",
-  "orden": 6,
+  "orden": 7,
   "grupo": "organiza",
   "slug": "calendar",
   "icono": "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4",
@@ -10,7 +10,7 @@
   "anclaInicio": "como-agenda",
   "anclaTexto": "See the calendar",
   "seo": {
-    "metaTitle": "Calendar for your industry | Argoz",
+    "metaTitle": "Calendar for your industry | Xolo App",
     "metaDescription": "A calendar by team member, table, room or space, set up for your industry. You see who confirmed, who arrived and who didn’t. Start your free 14-day trial, no card needed."
   },
   "titular": "A calendar built for your industry, not a generic one.",
@@ -21,7 +21,7 @@
     },
     {
       "titulo": "Ready from sign-up",
-      "texto": "You pick your industry, answer one question and Argoz sets up your services, hours and rules. You only adjust what’s yours."
+      "texto": "You pick your industry, answer one question and Xolo App sets up your services, hours and rules. You only adjust what’s yours."
     },
     {
       "titulo": "You know who confirmed and who arrived",
@@ -37,7 +37,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/agenda.svg",
-    "alt": "Argoz screen: Calendar for your industry"
+    "alt": "Xolo App screen: Calendar for your industry"
   },
   "giros": [
     "salones",

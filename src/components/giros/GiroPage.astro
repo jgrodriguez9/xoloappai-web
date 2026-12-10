@@ -9,6 +9,7 @@ import type { Locale } from '@/lib/tipos';
 import { alternatesGiro, getGiro, getGuia, getSitio } from '@/lib/contenido';
 import { ancla, rutaGuia } from '@/lib/i18n';
 import Base from '@/layouts/Base.astro';
+import Canales from '@/components/Canales.astro';
 import '@/styles/landing.css';
 import '@/styles/giro.css';
 
@@ -28,7 +29,7 @@ const t = es
       escribenos: 'Escríbenos por WhatsApp',
       confianza: 'No te pedimos tarjeta para iniciar · Cancela cuando quieras · Listo en minutos',
       dia: 'El día a día',
-      asi: 'Así se ve en Argoz',
+      asi: 'Así se ve en Xolo App',
       solos: 'Mensajes automáticos',
       precio: 'Un solo plan',
       precioTitulo: '3,000 MXN al mes, más IVA.',
@@ -37,13 +38,13 @@ const t = es
       preguntas: 'Preguntas frecuentes',
       preguntasPill: 'Preguntas',
       crear: 'Crear mi cuenta',
-      otros: 'Argoz se adapta a todos los giros.',
+      otros: 'Xolo App se adapta a todos los giros.',
       verGiros: 'Ver todos los giros',
       ia: 'IA',
       ejemplo: 'Datos de ejemplo.',
       desliza: 'Desliza →',
       deslizaAria: 'Ver el siguiente mensaje',
-      enCel: 'Captura de Argoz en el celular',
+      enCel: 'Captura de Xolo App en el celular',
       listo: 'Listo para usar',
       viene: 'Ya viene listo',
       haces: 'Lo que haces tú',
@@ -55,7 +56,7 @@ const t = es
       escribenos: 'Message us on WhatsApp',
       confianza: 'No card needed to start · Cancel anytime · Ready in minutes',
       dia: 'Day to day',
-      asi: 'How it looks in Argoz',
+      asi: 'How it looks in Xolo App',
       solos: 'Automated messages',
       precio: 'One plan',
       precioTitulo: '3,000 MXN a month, plus VAT.',
@@ -64,13 +65,13 @@ const t = es
       preguntas: 'Frequently asked questions',
       preguntasPill: 'FAQ',
       crear: 'Create my account',
-      otros: 'Argoz adapts to every type of business.',
+      otros: 'Xolo App adapts to every type of business.',
       verGiros: 'See all business types',
       ia: 'AI',
       ejemplo: 'Sample data.',
       desliza: 'Swipe →',
       deslizaAria: 'Show the next message',
-      enCel: 'Argoz on a phone',
+      enCel: 'Xolo App on a phone',
       listo: 'Ready to use',
       viene: 'Already set up',
       haces: 'What you do',
@@ -134,6 +135,9 @@ const registro = sitio.enlaces.registro;
       </div>
     </section>
 
+    <!-- 1b. LOS TRES CANALES -->
+    <Canales locale={locale} variante="franja" />
+
     <!-- 2. EL DÍA A DÍA: lo que se pierde hoy -->
     <section class="xa-sec" style="padding-bottom: 0">
       <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 56px">
@@ -170,15 +174,9 @@ const registro = sitio.enlaces.registro;
                 <h3>{f.titulo}</h3>
                 <p class="xa-lead">{f.texto}</p>
                 <ul class="xa-checks">
-                  {f.puntos.map((p) =>
-                    typeof p === 'string' ? (
-                      <li>{p}</li>
-                    ) : (
-                      <li>
-                        {p.texto} <span class="xa-fn-estado xg-pronto">{sitio.estados.pronto}</span>
-                      </li>
-                    ),
-                  )}
+                  {f.puntos.map((p) => (
+                    <li>{p}</li>
+                  ))}
                 </ul>
               </div>
               <figure class="xg-captura">
@@ -208,7 +206,6 @@ const registro = sitio.enlaces.registro;
                 <li class="xg-aviso">
                   <p class="xa-label xg-aviso-cuando" style="color: #2e5076">
                     {a.cuando}
-                    {a.pronto && <span class="xa-fn-estado">{sitio.estados.pronto}</span>}
                   </p>
                   <p class="xg-aviso-titulo">{a.titulo}</p>
                   <div class="xg-burbuja">

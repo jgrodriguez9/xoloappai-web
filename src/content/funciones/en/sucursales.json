@@ -1,6 +1,6 @@
 {
   "id": "sucursales",
-  "orden": 14,
+  "orden": 16,
   "grupo": "crece",
   "slug": "multiple-locations",
   "icono": "M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18M9 20v-6h6v6",
@@ -9,7 +9,7 @@
   "corto": "Each location with its own calendar",
   "largo": "Each location sees its own calendar and chats; you see the whole business in one place.",
   "seo": {
-    "metaTitle": "Multiple locations | Argoz",
+    "metaTitle": "Multiple locations | Xolo App",
     "metaDescription": "Each location sees its own calendar and chats; you see the whole business in one place. Start your free 14-day trial, no card needed."
   },
   "titular": "Multiple locations, one place to see them all.",
@@ -35,7 +35,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/sucursales.svg",
-    "alt": "Argoz screen: Multiple locations"
+    "alt": "Xolo App screen: Multiple locations"
   },
   "giros": [
     "restaurante",

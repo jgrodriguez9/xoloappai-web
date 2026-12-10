@@ -18,12 +18,16 @@ const SECCION = {
 } satisfies Record<string, Record<Locale, string>>;
 const GUIA: Record<Locale, string> = { es: 'guia', en: 'guide' };
 
-/** Páginas legales: por ahora solo existen en español. */
+/** Páginas legales, en los dos idiomas. */
 export const LEGAL = {
-  privacidad: '/aviso-de-privacidad/',
-  terminos: '/terminos/',
-  'eliminar-datos': '/eliminar-datos/',
-} as const;
+  privacidad: { es: '/aviso-de-privacidad/', en: '/en/privacy-notice/' },
+  terminos: { es: '/terminos/', en: '/en/terms/' },
+  'eliminar-datos': { es: '/eliminar-datos/', en: '/en/data-deletion/' },
+} as const satisfies Record<string, Record<Locale, string>>;
+
+/** Blog: índice y artículos. */
+export const BLOG: Record<Locale, string> = { es: '/blog/', en: '/en/blog/' };
+export const rutaArticulo = (slug: string, locale: Locale) => `${BLOG[locale]}${slug}/`;
 
 export const rutaGiro = (slug: string, locale: Locale) => `${SECCION.giros[locale]}${slug}/`;
 export const rutaGuia = (slug: string, locale: Locale) => `${rutaGiro(slug, locale)}${GUIA[locale]}/`;

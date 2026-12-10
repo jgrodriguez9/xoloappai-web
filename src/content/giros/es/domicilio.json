@@ -4,14 +4,14 @@
   "slug": "servicio-a-domicilio",
   "nombreMenu": "Servicio a domicilio",
   "seo": {
-    "metaTitle": "Agenda de servicios a domicilio por WhatsApp con IA | Argoz",
-    "metaDescription": "Argoz agenda visitas a domicilio por WhatsApp con la dirección desde el primer mensaje, deja tiempo de traslado, avisa al cliente cuando el técnico va en camino y da seguimiento a la cotización. 14 días gratis."
+    "metaTitle": "Agenda de servicios a domicilio por WhatsApp con IA | Xolo App",
+    "metaDescription": "Xolo App agenda visitas a domicilio por WhatsApp, Instagram y Messenger con la dirección desde el primer mensaje, deja tiempo de traslado, avisa al cliente cuando el técnico va en camino y da seguimiento a la cotización. 14 días gratis."
   },
   "nombre": "Servicio a domicilio",
   "singular": "negocio",
   "titulo": "Tus técnicos llegan a la dirección correcta, a la hora acordada.",
-  "intro": "Argoz pide la dirección y lo que pasa desde el primer mensaje, propone la visita con tiempo de traslado entre una y otra, avisa al cliente cuando tu técnico va en camino y da seguimiento a la cotización.",
-  "whatsapp": "Hola, tengo un servicio a domicilio y quiero conocer Argoz.",
+  "intro": "Por WhatsApp, Instagram o Messenger, Xolo App pide la dirección y lo que pasa desde el primer mensaje, propone la visita con tiempo de traslado entre una y otra, avisa al cliente cuando tu técnico va en camino y da seguimiento a la cotización.",
+  "whatsapp": "Hola, tengo un servicio a domicilio y quiero conocer Xolo App.",
   "chat": {
     "negocio": "Frío Caribe",
     "iniciales": "FC",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/domicilio-agenda.svg",
-        "alt": "Agenda de Argoz de un servicio de aire acondicionado: las visitas del día con su técnico"
+        "alt": "Agenda de Xolo App de un servicio de aire acondicionado: las visitas del día con su técnico"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/domicilio-mensajes.svg",
-        "alt": "Mensaje automático «Ya va en camino» de un servicio a domicilio en Argoz"
+        "alt": "Mensaje automático «Ya va en camino» de un servicio a domicilio en Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/domicilio-ficha.svg",
-        "alt": "Visita a domicilio en Argoz con la dirección, el técnico y la nota del cliente"
+        "alt": "Visita a domicilio en Xolo App con la dirección, el técnico y la nota del cliente"
       }
     }
   ],
   "automaticos": {
     "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
-    "intro": "Textos reales de Argoz para servicios a domicilio. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "intro": "Textos reales de Xolo App para servicios a domicilio. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Xolo App hace ese trámite por ti.",
     "lista": [
       {
         "cuando": "24 horas antes",

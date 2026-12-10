@@ -1,15 +1,14 @@
 {
   "id": "google-calendar",
-  "orden": 9,
+  "orden": 10,
   "grupo": "organiza",
   "slug": "google-calendar",
   "icono": "M4 6h16v14H4zM4 10h16M9 15l2 2 4-4",
-  "estado": "pronto",
   "nombre": "Google Calendar",
   "corto": "Tus citas en tu calendario, al momento",
   "largo": "Tus citas aparecen solas en tu Google Calendar en segundos, sin copiarlas a mano.",
   "seo": {
-    "metaTitle": "Google Calendar | Argoz",
+    "metaTitle": "Google Calendar | Xolo App",
     "metaDescription": "Tus citas aparecen solas en tu Google Calendar en segundos, sin copiarlas a mano. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Tus citas en tu Google Calendar, al momento.",
@@ -30,11 +29,11 @@
   "incluye": [
     "Se conecta desde Mi negocio en un par de clics",
     "Lo desconectas cuando quieras",
-    "Se suma a tu plan sin costo extra"
+    "Incluido en tu plan, sin costo extra"
   ],
   "captura": {
     "src": "/placeholders/funciones/google-calendar.svg",
-    "alt": "Pantalla de Argoz: Google Calendar"
+    "alt": "Pantalla de Xolo App: Google Calendar"
   },
   "giros": [
     "consultorio",

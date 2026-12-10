@@ -5,8 +5,8 @@
  */
 import type { Locale, Sitio } from '@/lib/tipos';
 import { getFunciones, getGiros } from '@/lib/contenido';
-import { ancla, INICIO, rutaFuncion, rutaGiro } from '@/lib/i18n';
-import logo from '@/assets/svg/logo-argoz.svg?raw';
+import { ancla, BLOG, INICIO, rutaFuncion, rutaGiro } from '@/lib/i18n';
+import logo from '@/assets/svg/logo-xolo-app.svg?raw';
 
 interface Props {
   sitio: Sitio;
@@ -43,6 +43,7 @@ const waDigitos = sitio.contacto.whatsapp;
       <h2 id="ft-producto">{f.producto}</h2>
       <ul>
         {f.enlacesProducto.map((l) => <li><a href={ancla(l.ancla, locale)}>{l.label}</a></li>)}
+        <li><a href={BLOG[locale]}>{sitio.blog.titulo}</a></li>
       </ul>
     </nav>
     <div class="col">

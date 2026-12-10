@@ -2,14 +2,14 @@
   "clave": "restaurante",
   "listo": {
     "titulo": "Your restaurant comes already set up.",
-    "intro": "When you sign up you choose “restaurant” and Argoz sets everything up with what is most common for the business. You only review and change what is yours.",
+    "intro": "When you sign up you choose “restaurant” and Xolo App sets everything up with what is most common for the business. You only review and change what is yours.",
     "viene": [
       "Your tables, with seats for 2, 4 and 6",
       "Hours from 1:00 pm to 11:00 pm, every day",
       "Time at the table: 90 minutes for two, 105 up to six, 120 for groups",
       "Rules: 15-minute grace period and cancellations up to 2 hours before",
       "An assistant that books, moves and cancels on its own, and asks if they are celebrating or have allergies",
-      "The automated messages already written, and Argoz sends them to WhatsApp for approval for you"
+      "The automated messages already written, and Xolo App sends them to WhatsApp for approval for you"
     ],
     "haces": [
       "Adjust your tables and hours",
@@ -21,10 +21,10 @@
   },
   "guia": {
     "seo": {
-      "metaTitle": "Getting started with Argoz for restaurants",
-      "metaDescription": "What comes already set up for your restaurant, what you do after signing up and what to keep in mind with WhatsApp: a step-by-step Argoz guide."
+      "metaTitle": "Getting started with Xolo App for restaurants",
+      "metaDescription": "What comes already set up for your restaurant, what you do after signing up and what to keep in mind with WhatsApp: a step-by-step Xolo App guide."
     },
-    "titulo": "Your restaurant on Argoz, step by step.",
+    "titulo": "Your restaurant on Xolo App, step by step.",
     "intro": "Almost everything comes ready for a restaurant. These are the steps to make it yours and start taking reservations on WhatsApp.",
     "pasos": [
       {
@@ -37,7 +37,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/restaurante-alta.svg",
-          "alt": "Signing up a restaurant in Argoz: by table or by capacity, and how many tables"
+          "alt": "Signing up a restaurant in Xolo App: by table or by capacity, and how many tables"
         }
       },
       {
@@ -50,7 +50,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/restaurante-negocio.svg",
-          "alt": "My business in Argoz: a restaurant’s tables and how many people fit at each"
+          "alt": "My business in Xolo App: a restaurant’s tables and how many people fit at each"
         }
       },
       {
@@ -70,19 +70,19 @@
         ],
         "captura": {
           "src": "/placeholders/giros/restaurante-whatsapp.svg",
-          "alt": "Screen to connect the business WhatsApp in Argoz"
+          "alt": "Screen to connect the business WhatsApp in Xolo App"
         }
       },
       {
         "titulo": "Review your automated messages",
         "texto": "Under Messages you will find the confirmation, the reminder 3 hours before, “are you on your way?”, “no-show” and the review request. Read each one, edit the text if you want and turn on the ones you will use.",
         "puntos": [
-          "When you connect WhatsApp, Argoz sends them for approval on its own",
+          "When you connect WhatsApp, Xolo App sends them for approval on its own",
           "You can also create your own: “when a guest moves to this stage, send this”"
         ],
         "captura": {
           "src": "/placeholders/giros/restaurante-mensajes.svg",
-          "alt": "Automated messages for a restaurant in Argoz: the reminder with “Confirm” and “I need to change it” buttons"
+          "alt": "Automated messages for a restaurant in Xolo App: the reminder with “Confirm” and “I need to change it” buttons"
         }
       },
       {
@@ -100,12 +100,12 @@
         "texto": "When you connect your WhatsApp, Meta asks for a card on your WhatsApp Business account. Without it, reminders and updates don’t go out, and your assistant’s replies stop once the month’s 1,000 free messages are used."
       },
       {
-        "titulo": "Messages are charged by Meta, separately from Argoz",
+        "titulo": "Messages are charged by Meta, separately from Xolo App",
         "texto": "Anything you send to people who wrote to you in the last 24 hours (assistant and team replies, and automated messages) is covered by 1,000 free messages a month per number; after that, about $0.16 MXN each. Reminders and updates to people who haven’t written to you cost about $0.16 MXN, and promotions about $0.73 MXN. You see the monthly estimate under Subscription."
       },
       {
         "titulo": "WhatsApp reviews automated texts",
-        "texto": "Automated messages to people who haven’t written to you in the last 24 hours go out with a text WhatsApp reviews first. Argoz handles that for you and it can take from minutes to a day; if you edit a text, the previous one keeps going out until the new one is approved. People who wrote to you in the last 24 hours get them right away, with their buttons."
+        "texto": "Automated messages to people who haven’t written to you in the last 24 hours go out with a text WhatsApp reviews first. Xolo App handles that for you and it can take from minutes to a day; if you edit a text, the previous one keeps going out until the new one is approved. People who wrote to you in the last 24 hours get them right away, with their buttons."
       },
       {
         "titulo": "Your same number",

@@ -1,8 +1,8 @@
 {
-  "name": "argoz-web",
+  "name": "xoloapp-web",
   "private": true,
   "type": "module",
-  "description": "Sitio de Argoz (argoz.app): Astro estático, ES / EN, sin CMS. El contenido vive en src/content con esquemas.",
+  "description": "Sitio de Xolo App (xoloapp.ai): Astro estático, ES / EN, sin CMS. El contenido vive en src/content con esquemas.",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

@@ -1,19 +1,19 @@
 ---
 clave: terminos
-titulo: "Términos y condiciones de Argoz"
-intro: "Al crear una cuenta en Argoz aceptas estos términos. Argoz es un servicio de [RAZÓN SOCIAL]; contacto: hola@argoz.app y WhatsApp +52 000 000 0000."
-actualizado: 2026-11-29
+titulo: "Términos y condiciones de Xolo App"
+intro: "Al crear una cuenta en Xolo App aceptas estos términos. Xolo App es un servicio de Xolo Marketing; contacto: contact@xoloapp.ai y WhatsApp +52 999 136 3411."
+actualizado: 2026-12-04
 ---
 
 ## El servicio
 
-Argoz ayuda a los negocios a atender a sus clientes por WhatsApp con un asistente de inteligencia artificial, una agenda, mensajes automáticos y un CRM. Cada plan incluye 1,500 respuestas del asistente al mes, un negocio con una sucursal y hasta 5 personas por sucursal, salvo que se acuerde otra cosa.
+Xolo App ayuda a los negocios a atender a sus clientes por WhatsApp con un asistente de inteligencia artificial, una agenda, mensajes automáticos y un CRM. Cada plan incluye 1,500 respuestas del asistente al mes, un negocio con una sucursal y hasta 5 personas por sucursal, salvo que se acuerde otra cosa.
 
 ## Tu cuenta
 
 El dueño de la cuenta es responsable de lo que se haga con ella, de los datos que da y de las personas que invita a su equipo. Cuida tu contraseña y te recomendamos activar la verificación en dos pasos.
 
-Argoz es para negocios. Quien crea la cuenta debe ser mayor de edad y tener autorización para contratar a nombre del negocio.
+Xolo App es para negocios. Quien crea la cuenta debe ser mayor de edad y tener autorización para contratar a nombre del negocio.
 
 ## Prueba gratis, planes y precios
 
@@ -47,21 +47,27 @@ Tus datos fiscales deben coincidir con tu Constancia de Situación Fiscal; si no
 
 ## WhatsApp y Meta
 
-Para usar Argoz el negocio conecta su número de WhatsApp Business con Meta y debe cumplir las políticas de WhatsApp Business, incluido pedir permiso a sus clientes antes de mandarles mensajes y no mandar spam.
+Para usar Xolo App el negocio conecta su número de WhatsApp Business con Meta y debe cumplir las políticas de WhatsApp Business, incluido pedir permiso a sus clientes antes de mandarles mensajes y no mandar spam.
 
-Meta cobra al negocio, directo en su cuenta de WhatsApp Business, los mensajes que manda; ese cobro no está incluido en el plan de Argoz. Argoz no controla las decisiones de Meta (aprobación de plantillas, límites, calidad o bloqueos del número).
+Meta cobra al negocio, directo en su cuenta de WhatsApp Business, los mensajes que manda; ese cobro no está incluido en el plan de Xolo. Xolo no controla las decisiones de Meta (aprobación de plantillas, límites, calidad o bloqueos del número).
 
 ## Google Calendar (opcional)
 
 El negocio puede conectar su Google Calendar para ver ahí sus citas e invitar a sus clientes. Debe conectar una cuenta de Google propia del negocio y solo invitar a clientes que le dieron su correo para eso.
 
-Argoz solo escribe en los calendarios que crea; las citas se cambian en Argoz (lo que se cambie a mano en Google no cambia la cita). Argoz no controla las decisiones ni las interrupciones de Google.
+Xolo solo escribe en los calendarios que crea; las citas se cambian en Xolo App (lo que se cambie a mano en Google no cambia la cita). Xolo no controla las decisiones ni las interrupciones de Google.
 
 ## Instagram (opcional)
 
-El negocio puede conectar su cuenta profesional de Instagram para atender sus mensajes de Direct en Argoz. Debe cumplir las condiciones y políticas de Instagram y de Meta: no mandar spam y contestar solo a quien le escribió, dentro del tiempo que Instagram permite (24 horas desde su último mensaje).
+El negocio puede conectar su cuenta profesional de Instagram para atender sus mensajes de Direct en Xolo App. Debe cumplir las condiciones y políticas de Instagram y de Meta: no mandar spam y contestar solo a quien le escribió, dentro del tiempo que Instagram permite (24 horas desde su último mensaje).
 
-Instagram no tiene mensajes aprobados como WhatsApp: los recordatorios y avisos automáticos salen por WhatsApp, solo a quien dio su número. Argoz no controla las decisiones ni las interrupciones de Instagram.
+Instagram no tiene mensajes aprobados como WhatsApp: los recordatorios y avisos automáticos salen por WhatsApp, solo a quien dio su número. Xolo no controla las decisiones ni las interrupciones de Instagram.
+
+## Messenger (opcional)
+
+El negocio puede conectar la página de Facebook de su negocio para atender sus mensajes de Messenger en Xolo App. Debe cumplir las condiciones y políticas de Facebook, Messenger y Meta: no mandar spam y contestar solo a quien le escribió, dentro del tiempo que Messenger permite (24 horas desde su último mensaje; una persona del equipo puede contestar hasta 7 días después).
+
+Los recordatorios y avisos automáticos salen por WhatsApp o por correo, solo a quien dio su número o su correo. Xolo no controla las decisiones ni las interrupciones de Facebook o Messenger.
 
 ## El asistente de inteligencia artificial
 
@@ -69,17 +75,17 @@ El asistente contesta con la información y las reglas que el negocio le da. Pue
 
 ## Uso aceptable
 
-No se permite usar Argoz para spam, fraudes, contenido ilegal o engañoso, ni para molestar a personas que no quieren recibir mensajes. Podemos suspender una cuenta que lo haga.
+No se permite usar Xolo App para spam, fraudes, contenido ilegal o engañoso, ni para molestar a personas que no quieren recibir mensajes. Podemos suspender una cuenta que lo haga.
 
 ## Datos personales
 
-El negocio es responsable de los datos de sus clientes y Argoz los trata por su cuenta para prestarle el servicio, como explica el aviso de privacidad.
+El negocio es responsable de los datos de sus clientes y Xolo los trata por su cuenta para prestarle el servicio, como explica el aviso de privacidad.
 
 La información de tu negocio es tuya. Puedes pedirnos una copia de tus datos mientras tengas tu cuenta.
 
 ## Disponibilidad y responsabilidad
 
-Trabajamos para que Argoz funcione siempre, pero puede haber interrupciones, propias o de nuestros proveedores (como Meta). Nuestra responsabilidad se limita, como máximo, a lo que el negocio pagó en los últimos 3 meses, salvo lo que la ley no permita limitar.
+Trabajamos para que Xolo App funcione siempre, pero puede haber interrupciones, propias o de nuestros proveedores (como Meta). Nuestra responsabilidad se limita, como máximo, a lo que el negocio pagó en los últimos 3 meses, salvo lo que la ley no permita limitar.
 
 ## Cambios y ley aplicable
 
@@ -87,4 +93,4 @@ Si cambiamos estos términos lo publicamos aquí y lo avisamos por correo. Se ri
 
 ---
 
-¿Dudas? Escríbenos a hola@argoz.app o por WhatsApp al +52 000 000 0000.
+¿Dudas? Escríbenos a contact@xoloapp.ai o por WhatsApp al +52 999 136 3411.

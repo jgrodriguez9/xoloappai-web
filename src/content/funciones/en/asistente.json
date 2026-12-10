@@ -5,15 +5,15 @@
   "slug": "ai-assistant",
   "icono": "M12 3v3M7 9h10a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-4a3 3 0 0 1 3-3zM9 14h.01M15 14h.01",
   "nombre": "AI assistant",
-  "corto": "Replies and books on WhatsApp, 24/7",
-  "largo": "Replies in your brand’s voice with your business’s real information, understands voice notes and books on its own. If it doesn’t know something or there’s a complaint, it hands the chat to you.",
+  "corto": "Replies and books on WhatsApp, Instagram and Messenger, 24/7",
+  "largo": "Replies on WhatsApp, Instagram and Messenger in your brand’s voice with your business’s real information, understands voice notes and books on its own. If it doesn’t know something or there’s a complaint, it hands the chat to you.",
   "anclaInicio": "como-contesta",
   "anclaTexto": "See how it replies",
   "seo": {
-    "metaTitle": "AI assistant | Argoz",
+    "metaTitle": "AI assistant | Xolo App",
     "metaDescription": "Replies in your brand’s voice with your business’s real information, understands voice notes and books on its own. If it doesn’t know something or there’s a complaint, it hands the chat to you. Start your free 14-day trial, no card needed."
   },
-  "titular": "An AI assistant that replies and books on your WhatsApp, at any hour.",
+  "titular": "An AI assistant that replies and books on WhatsApp, Instagram and Messenger, at any hour.",
   "beneficios": [
     {
       "titulo": "Replies instantly",
@@ -38,7 +38,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/asistente.svg",
-    "alt": "Argoz screen: AI assistant"
+    "alt": "Xolo App screen: AI assistant"
   },
   "giros": [
     "salones",

@@ -4,14 +4,14 @@
   "slug": "home-services",
   "nombreMenu": "Home services",
   "seo": {
-    "metaTitle": "Home Service Scheduling on WhatsApp with AI | Argoz",
-    "metaDescription": "Argoz books home visits on WhatsApp with the address from the first message, leaves travel time, tells the client when the technician is on the way and follows up on quotes. 14 days free."
+    "metaTitle": "Home Service Scheduling on WhatsApp with AI | Xolo App",
+    "metaDescription": "Xolo App books home visits on WhatsApp, Instagram and Messenger with the address from the first message, leaves travel time, tells the client when the technician is on the way and follows up on quotes. 14 days free."
   },
   "nombre": "Home services",
   "singular": "business",
   "titulo": "Your technicians reach the right address at the agreed time.",
-  "intro": "Argoz asks for the address and what’s going on from the first message, proposes the visit with travel time in between, tells the client when your technician is on the way and follows up on the quote.",
-  "whatsapp": "Hi, I run a home service business and I want to learn about Argoz.",
+  "intro": "On WhatsApp, Instagram or Messenger, Xolo App asks for the address and what’s going on from the first message, proposes the visit with travel time in between, tells the client when your technician is on the way and follows up on the quote.",
+  "whatsapp": "Hi, I run a home service business and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Frío Caribe",
     "iniciales": "FC",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/domicilio-agenda.svg",
-        "alt": "Argoz calendar for an AC service: the day’s visits with their technician"
+        "alt": "Xolo App calendar for an AC service: the day’s visits with their technician"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/domicilio-mensajes.svg",
-        "alt": "Automatic “On the way” message for a home service in Argoz"
+        "alt": "Automatic “On the way” message for a home service in Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/domicilio-ficha.svg",
-        "alt": "A home visit in Argoz with the address, technician and the client’s note"
+        "alt": "A home visit in Xolo App with the address, technician and the client’s note"
       }
     }
   ],
   "automaticos": {
     "titulo": "What your client receives, without you lifting a finger.",
-    "intro": "Real Argoz texts for home services (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "intro": "Real Xolo App texts for home services (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Xolo App handles that for you.",
     "lista": [
       {
         "cuando": "24 hours before",

@@ -2,7 +2,7 @@
   "clave": "eventos",
   "listo": {
     "titulo": "Your event venue comes already set up.",
-    "intro": "When you sign up you tell us how many rooms or gardens you rent and Argoz sets everything up with what is most common. You only review and change what is yours.",
+    "intro": "When you sign up you tell us how many rooms or gardens you rent and Xolo App sets everything up with what is most common. You only review and change what is yours.",
     "viene": [
       "Events by the day: weddings, quinceañeras, kids’ parties, baptisms and company events",
       "Venue visits and menu tastings",
@@ -21,10 +21,10 @@
   },
   "guia": {
     "seo": {
-      "metaTitle": "Getting started with Argoz for event venues",
-      "metaDescription": "What comes already set up for your event venue, what you do after signing up and what to keep in mind with WhatsApp: a step-by-step Argoz guide."
+      "metaTitle": "Getting started with Xolo App for event venues",
+      "metaDescription": "What comes already set up for your event venue, what you do after signing up and what to keep in mind with WhatsApp: a step-by-step Xolo App guide."
     },
-    "titulo": "Your event venue on Argoz, step by step.",
+    "titulo": "Your event venue on Xolo App, step by step.",
     "intro": "Almost everything comes ready. These are the steps to make it yours and start holding dates on WhatsApp.",
     "pasos": [
       {
@@ -36,7 +36,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/eventos-alta.svg",
-          "alt": "Signing up an event venue in Argoz: how many rooms or spaces"
+          "alt": "Signing up an event venue in Xolo App: how many rooms or spaces"
         }
       },
       {
@@ -49,7 +49,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/eventos-negocio.svg",
-          "alt": "My business in Argoz: a garden’s event types"
+          "alt": "My business in Xolo App: a garden’s event types"
         }
       },
       {
@@ -68,19 +68,19 @@
         ],
         "captura": {
           "src": "/placeholders/giros/eventos-whatsapp.svg",
-          "alt": "Screen to connect the business WhatsApp in Argoz"
+          "alt": "Screen to connect the business WhatsApp in Xolo App"
         }
       },
       {
         "titulo": "Review your automated messages",
         "texto": "Under Messages you will find the quote and its follow-up, the deposit, “One month to go”, the payment reminder, the reminder and the review request. Read each one, edit the text if you want and turn on the ones you will use.",
         "puntos": [
-          "When you connect WhatsApp, Argoz sends them for approval on its own",
+          "When you connect WhatsApp, Xolo App sends them for approval on its own",
           "Clients who write in English get the confirmation, reminder and review request in English"
         ],
         "captura": {
           "src": "/placeholders/giros/eventos-mensajes.svg",
-          "alt": "Automatic “One month to go” message in Argoz"
+          "alt": "Automatic “One month to go” message in Xolo App"
         }
       },
       {
@@ -98,12 +98,12 @@
         "texto": "When you connect your WhatsApp, Meta asks for a card on your WhatsApp Business account. Without it, reminders and updates don’t go out, and your assistant’s replies stop once the month’s 1,000 free messages are used."
       },
       {
-        "titulo": "Messages are charged by Meta, separately from Argoz",
+        "titulo": "Messages are charged by Meta, separately from Xolo App",
         "texto": "Anything you send to people who wrote to you in the last 24 hours (assistant and team replies, and automated messages) is covered by 1,000 free messages a month per number; after that, about $0.16 MXN each. Reminders and updates to people who haven’t written to you cost about $0.16 MXN, and promotions about $0.73 MXN. You see the monthly estimate under Subscription."
       },
       {
         "titulo": "WhatsApp reviews automated texts",
-        "texto": "Automated messages to people who haven’t written to you in the last 24 hours go out with a text WhatsApp reviews first. Argoz handles that for you and it can take from minutes to a day; if you edit a text, the previous one keeps going out until the new one is approved. People who wrote to you in the last 24 hours get them right away, with their buttons."
+        "texto": "Automated messages to people who haven’t written to you in the last 24 hours go out with a text WhatsApp reviews first. Xolo App handles that for you and it can take from minutes to a day; if you edit a text, the previous one keeps going out until the new one is approved. People who wrote to you in the last 24 hours get them right away, with their buttons."
       },
       {
         "titulo": "Your same number",

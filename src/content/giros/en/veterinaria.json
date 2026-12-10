@@ -4,14 +4,14 @@
   "slug": "vets",
   "nombreMenu": "Vet clinics",
   "seo": {
-    "metaTitle": "Vet and Pet Grooming Appointments on WhatsApp with AI | Argoz",
-    "metaDescription": "Argoz books checkups, vaccines, baths and grooming on WhatsApp, keeps each pet’s profile, confirms the day before and lets the owner know when their pet is ready. 14 days free."
+    "metaTitle": "Vet and Pet Grooming Appointments on WhatsApp with AI | Xolo App",
+    "metaDescription": "Xolo App books checkups, vaccines, baths and grooming on WhatsApp, Instagram and Messenger, keeps each pet’s profile, confirms the day before and lets the owner know when their pet is ready. 14 days free."
   },
   "nombre": "Vet clinics",
   "singular": "vet clinic",
-  "titulo": "Your vet clinic books on WhatsApp and every appointment comes with the pet’s profile.",
-  "intro": "Argoz answers owners, books with the right vet or groomer, keeps each pet’s details and lets the owner know when they can pick their pet up.",
-  "whatsapp": "Hi, I have a vet clinic and I want to learn about Argoz.",
+  "titulo": "Your vet clinic books on WhatsApp, Instagram and Messenger, and every appointment comes with the pet’s profile.",
+  "intro": "Xolo App answers owners, books with the right vet or groomer, keeps each pet’s details and lets the owner know when they can pick their pet up.",
+  "whatsapp": "Hi, I have a vet clinic and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Veterinaria Huellitas",
     "iniciales": "VH",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/veterinaria-agenda.svg",
-        "alt": "Argoz calendar for a vet clinic: the day’s appointments with each owner and pet"
+        "alt": "Xolo App calendar for a vet clinic: the day’s appointments with each owner and pet"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/veterinaria-mensajes.svg",
-        "alt": "Automatic “Ready for pick-up” message for a vet clinic in Argoz"
+        "alt": "Automatic “Ready for pick-up” message for a vet clinic in Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/veterinaria-ficha.svg",
-        "alt": "A dog’s appointment in Argoz with species, breed, size and the fasting note"
+        "alt": "A dog’s appointment in Xolo App with species, breed, size and the fasting note"
       }
     }
   ],
   "automaticos": {
     "titulo": "What every owner receives, without you lifting a finger.",
-    "intro": "Real Argoz texts for vet clinics (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "intro": "Real Xolo App texts for vet clinics (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Xolo App handles that for you.",
     "lista": [
       {
         "cuando": "24 hours before",

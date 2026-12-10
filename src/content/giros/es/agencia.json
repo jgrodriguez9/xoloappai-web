@@ -4,14 +4,14 @@
   "slug": "agencias",
   "nombreMenu": "Agencias",
   "seo": {
-    "metaTitle": "Asesorías y cotizaciones por WhatsApp con IA para agencias y despachos | Argoz",
-    "metaDescription": "Argoz agenda asesorías por WhatsApp para agencias, despachos y estudios, manda la cotización por paquete con su vigencia, le da seguimiento y avisa cuando la entrega está lista. 14 días gratis."
+    "metaTitle": "Asesorías y cotizaciones por WhatsApp con IA para agencias y despachos | Xolo App",
+    "metaDescription": "Xolo App agenda asesorías por WhatsApp, Instagram y Messenger para agencias, despachos y estudios, manda la cotización por paquete con su vigencia, le da seguimiento y avisa cuando la entrega está lista. 14 días gratis."
   },
   "nombre": "Agencias",
   "singular": "agencia",
   "titulo": "Cada prospecto, de la primera asesoría a la propuesta aceptada.",
-  "intro": "Argoz contesta a quien te escribe, agenda la asesoría, manda la cotización por paquete con su vigencia, la sigue hasta que el cliente decide y le avisa cuando su entrega está lista.",
-  "whatsapp": "Hola, tengo una agencia y quiero conocer Argoz.",
+  "intro": "Xolo App contesta a quien te escribe por WhatsApp, Instagram o Messenger, agenda la asesoría, manda la cotización por paquete con su vigencia, la sigue hasta que el cliente decide y le avisa cuando su entrega está lista.",
+  "whatsapp": "Hola, tengo una agencia y quiero conocer Xolo App.",
   "chat": {
     "negocio": "Lumen Estudio",
     "iniciales": "LE",
@@ -77,13 +77,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/agencia-agenda.svg",
-        "alt": "Agenda de Argoz de un estudio de fotografía: asesorías y sesiones del día"
+        "alt": "Agenda de Xolo App de un estudio de fotografía: asesorías y sesiones del día"
       }
     },
     {
       "pill": "Cotiza",
       "titulo": "La propuesta sale y se sigue sola.",
-      "texto": "Armas la cotización por paquete y al cliente le llega con su total y su vigencia de 15 días. Si no contesta, Argoz le pregunta a los 3, 7 y 14 días.",
+      "texto": "Armas la cotización por paquete y al cliente le llega con su total y su vigencia de 15 días. Si no contesta, Xolo App le pregunta a los 3, 7 y 14 días.",
       "puntos": [
         "Paquetes con lo que incluye cada uno",
         "«La acepto» o «Tengo dudas» con un toque",
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/agencia-mensajes.svg",
-        "alt": "Mensaje automático «Tu cotización» de una agencia en Argoz"
+        "alt": "Mensaje automático «Tu cotización» de una agencia en Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/agencia-ficha.svg",
-        "alt": "Ficha de cliente de una agencia en Argoz con sus asesorías y su etapa"
+        "alt": "Ficha de cliente de una agencia en Xolo App con sus asesorías y su etapa"
       }
     }
   ],
   "automaticos": {
     "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
-    "intro": "Textos reales de Argoz para agencias y despachos. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "intro": "Textos reales de Xolo App para agencias y despachos. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Xolo App hace ese trámite por ti.",
     "lista": [
       {
         "cuando": "24 horas antes",

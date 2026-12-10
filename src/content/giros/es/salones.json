@@ -4,14 +4,14 @@
   "slug": "salones-y-spas",
   "nombreMenu": "Salones, barberías y spas",
   "seo": {
-    "metaTitle": "Citas de salón, barbería y spa por WhatsApp con IA | Argoz",
-    "metaDescription": "Argoz agenda citas de corte, color, uñas y masajes por WhatsApp, elige al profesional que quiere tu cliente, confirma un día antes y avisa cuando se libera un lugar. 14 días gratis."
+    "metaTitle": "Citas de salón, barbería y spa por WhatsApp con IA | Xolo App",
+    "metaDescription": "Xolo App agenda citas de corte, color, uñas y masajes por WhatsApp, Instagram y Messenger, elige al profesional que quiere tu cliente, confirma un día antes y avisa cuando se libera un lugar. 14 días gratis."
   },
   "nombre": "Salones y spas",
   "singular": "salón, barbería o spa",
-  "titulo": "Tu salón, barbería o spa agenda por WhatsApp mientras atiendes a quien está en la silla.",
-  "intro": "Argoz contesta cada mensaje, ofrece solo los horarios que le quedan a cada profesional, confirma un día antes y, si alguien cancela, le avisa a quien estaba en lista de espera.",
-  "whatsapp": "Hola, tengo un salón, barbería o spa y quiero conocer Argoz.",
+  "titulo": "Tu salón, barbería o spa agenda por WhatsApp, Instagram y Messenger mientras atiendes a quien está en la silla.",
+  "intro": "Xolo App contesta cada mensaje, ofrece solo los horarios que le quedan a cada profesional, confirma un día antes y, si alguien cancela, le avisa a quien estaba en lista de espera.",
+  "whatsapp": "Hola, tengo un salón, barbería o spa y quiero conocer Xolo App.",
   "chat": {
     "negocio": "Aluna Spa",
     "iniciales": "AS",
@@ -78,7 +78,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/salones-agenda.svg",
-        "alt": "Agenda de Argoz de un spa: las citas del día, cada una con su terapeuta"
+        "alt": "Agenda de Xolo App de un spa: las citas del día, cada una con su terapeuta"
       }
     },
     {
@@ -88,14 +88,11 @@
       "puntos": [
         "Recordatorio 24 horas antes, con tus indicaciones («Llega 10 minutos antes»)",
         "«Ya casi te toca» según cada servicio: corte cada 4 semanas, raíz cada 5",
-        {
-          "texto": "Paquetes de sesiones: le avisa cuántas le quedan y antes de que venzan",
-          "pronto": true
-        }
+        "Paquetes de sesiones: le avisa cuántas le quedan y antes de que venzan"
       ],
       "captura": {
         "src": "/placeholders/giros/salones-mensajes.svg",
-        "alt": "Recordatorio automático de un spa en Argoz con los botones «Confirmo» y «Necesito cambiarla»"
+        "alt": "Recordatorio automático de un spa en Xolo App con los botones «Confirmo» y «Necesito cambiarla»"
       }
     },
     {
@@ -109,13 +106,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/salones-ficha.svg",
-        "alt": "Ficha de una pareja en Argoz con su masaje en pareja, las dos terapeutas y su etapa"
+        "alt": "Ficha de una pareja en Xolo App con su masaje en pareja, las dos terapeutas y su etapa"
       }
     }
   ],
   "automaticos": {
     "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
-    "intro": "Textos reales de Argoz para salones y spas. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "intro": "Textos reales de Xolo App para salones y spas. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Xolo App hace ese trámite por ti.",
     "lista": [
       {
         "cuando": "24 horas antes",
@@ -138,7 +135,6 @@
       {
         "cuando": "Al registrar su visita",
         "titulo": "Te quedan 3 sesiones",
-        "pronto": true,
         "texto": "Hola Gabriela, registramos tu sesión del jueves 26 de noviembre en Aluna Spa. Tu paquete de 5 masajes: te quedan 3 sesiones.",
         "botones": [
           "Agendar la siguiente"
@@ -169,7 +165,7 @@
     },
     {
       "p": "¿Puedo cobrar anticipo o vender paquetes?",
-      "r": "Sí. Puedes pedir anticipo por servicio (la cita queda por confirmar hasta que marcas que llegó el pago). Los paquetes de sesiones llegan pronto: los vas a vender desde la ficha del cliente y cada «Llegó» descontará una."
+      "r": "Sí. Puedes pedir anticipo por servicio (la cita queda por confirmar hasta que marcas que llegó el pago) y vender paquetes de sesiones desde la ficha del cliente: cada «Llegó» descuenta una."
     },
     {
       "p": "¿Cuánto cuesta?",

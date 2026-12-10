@@ -3,8 +3,8 @@
  * necesitan; nadie más lee las colecciones. Si el contenido se mueve a un CMS,
  * este archivo y src/content.config.ts son los únicos que cambian.
  */
-import { getCollection, getEntry } from 'astro:content';
-import { rutaFuncion, rutaGiro, rutaGuia } from './i18n';
+import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
+import { rutaArticulo, rutaFuncion, rutaGiro, rutaGuia } from './i18n';
 import type { Funcion, Giro, GrupoFunciones, Guia, Locale, Sitio } from './tipos';
 
 const de = (locale: Locale) => (e: { id: string }) => e.id.startsWith(`${locale}/`);
@@ -68,4 +68,20 @@ export async function alternatesGuia(clave: string): Promise<Record<Locale, stri
 export async function alternatesFuncion(id: string): Promise<Record<Locale, string>> {
   const [es, en] = await Promise.all([getFuncion(id, 'es'), getFuncion(id, 'en')]);
   return { es: rutaFuncion(es.slug, 'es'), en: rutaFuncion(en.slug, 'en') };
+}
+
+export type Articulo = CollectionEntry<'blog'>;
+
+/** Artículos del blog de un idioma, del más nuevo al más viejo. */
+export async function getArticulos(locale: Locale): Promise<Articulo[]> {
+  return (await getCollection('blog', de(locale))).sort((a, b) => b.data.fecha.getTime() - a.data.fecha.getTime());
+}
+
+/** El mismo artículo en cada idioma en que existe. */
+export async function alternatesArticulo(clave: string): Promise<Partial<Record<Locale, string>>> {
+  const todos = await getCollection('blog', (e) => e.data.clave === clave);
+  return Object.fromEntries(todos.map((e) => {
+    const l = e.id.split('/')[0] as Locale;
+    return [l, rutaArticulo(e.data.slug, l)];
+  }));
 }

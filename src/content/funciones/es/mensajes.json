@@ -1,6 +1,6 @@
 {
   "id": "mensajes",
-  "orden": 3,
+  "orden": 4,
   "grupo": "atiende",
   "slug": "mensajes-automaticos",
   "icono": "M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4",
@@ -10,7 +10,7 @@
   "anclaInicio": "antes-y-despues",
   "anclaTexto": "Ver los mensajes",
   "seo": {
-    "metaTitle": "Mensajes automáticos | Argoz",
+    "metaTitle": "Mensajes automáticos | Xolo App",
     "metaDescription": "La confirmación, el recordatorio y el «gracias por venir» salen solos, a la hora correcta y nunca de noche. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Confirmaciones y recordatorios que salen solos.",
@@ -34,11 +34,11 @@
     "Aviso si no llegó, con opción de otro horario",
     "Gracias por venir",
     "«Te extrañamos» para quien hace tiempo no viene",
-    "Argoz tramita por ti la aprobación de los textos con WhatsApp"
+    "Xolo App tramita por ti la aprobación de los textos con WhatsApp"
   ],
   "captura": {
     "src": "/placeholders/funciones/mensajes.svg",
-    "alt": "Pantalla de Argoz: Mensajes automáticos"
+    "alt": "Pantalla de Xolo App: Mensajes automáticos"
   },
   "giros": [
     "consultorio",

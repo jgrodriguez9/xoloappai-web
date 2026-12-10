@@ -2,7 +2,7 @@
   "clave": "consultorio",
   "listo": {
     "titulo": "Tu consultorio ya viene configurado.",
-    "intro": "Al darte de alta eliges tu tipo de consultorio y Argoz arma todo con lo más común. Tú solo revisas y cambias lo tuyo.",
+    "intro": "Al darte de alta eliges tu tipo de consultorio y Xolo App arma todo con lo más común. Tú solo revisas y cambias lo tuyo.",
     "viene": [
       "Los servicios de tu especialidad, con su duración y tiempo de preparación",
       "Horario partido: 9:00 am a 2:00 pm y 4:00 a 7:00 pm, sábados de 9:00 am a 1:00 pm",
@@ -21,10 +21,10 @@
   },
   "guia": {
     "seo": {
-      "metaTitle": "Primeros pasos con Argoz para consultorios",
-      "metaDescription": "Qué ya viene configurado para tu consultorio, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+      "metaTitle": "Primeros pasos con Xolo App para consultorios",
+      "metaDescription": "Qué ya viene configurado para tu consultorio, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Xolo App."
     },
-    "titulo": "Tu consultorio en Argoz, paso a paso.",
+    "titulo": "Tu consultorio en Xolo App, paso a paso.",
     "intro": "Casi todo ya viene listo. Estos son los pasos para dejarlo a tu medida y empezar a recibir citas por WhatsApp.",
     "pasos": [
       {
@@ -37,7 +37,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/consultorio-alta.svg",
-          "alt": "Alta de un consultorio en Argoz: especialidad y cuántas personas atienden"
+          "alt": "Alta de un consultorio en Xolo App: especialidad y cuántas personas atienden"
         }
       },
       {
@@ -50,7 +50,7 @@
         ],
         "captura": {
           "src": "/placeholders/giros/consultorio-negocio.svg",
-          "alt": "Mi negocio en Argoz: los servicios de una clínica dental"
+          "alt": "Mi negocio en Xolo App: los servicios de una clínica dental"
         }
       },
       {
@@ -70,19 +70,19 @@
         ],
         "captura": {
           "src": "/placeholders/giros/consultorio-whatsapp.svg",
-          "alt": "Pantalla para conectar el WhatsApp del consultorio en Argoz"
+          "alt": "Pantalla para conectar el WhatsApp del consultorio en Xolo App"
         }
       },
       {
         "titulo": "Revisa tus mensajes automáticos",
         "texto": "En Mensajes están la confirmación, el recordatorio, «¿Cómo se ha sentido?», la reseña y «Ya casi le toca». Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
         "puntos": [
-          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "Al conectar tu WhatsApp, Xolo App los manda a aprobar solo",
           "También puedes crear los tuyos por etapa del paciente"
         ],
         "captura": {
           "src": "/placeholders/giros/consultorio-mensajes.svg",
-          "alt": "Mensaje automático «¿Cómo se ha sentido?» en Argoz"
+          "alt": "Mensaje automático «¿Cómo se ha sentido?» en Xolo App"
         }
       },
       {
@@ -100,12 +100,12 @@
         "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
       },
       {
-        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "titulo": "Los mensajes los cobra Meta, aparte de Xolo App",
         "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
       },
       {
         "titulo": "WhatsApp revisa los textos automáticos",
-        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Xolo App hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
       },
       {
         "titulo": "Tu mismo número",

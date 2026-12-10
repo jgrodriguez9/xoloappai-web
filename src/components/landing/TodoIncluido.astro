@@ -1,6 +1,6 @@
 ---
 /**
- * Sección «Todo lo que hace Argoz» del inicio: una tarjeta por función, con su
+ * Sección «Todo lo que hace Xolo App» del inicio: una tarjeta por función, con su
  * ancla (/#paquetes…) y el enlace a su página. Los datos salen de las colecciones
  * funciones y grupos-funciones. En celular, cada grupo es un carrusel como el de
  * los giros (el «Desliza →» lo maneja Inicio.astro).
@@ -94,6 +94,8 @@ const ultimo = grupos.length - 1;
   .xa-fn-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
   .xa-fn-grid > * { grid-column: span 2; }
   .xa-fn-grid > :nth-child(n + 4) { grid-column: span 3; }
+  /* Con 6 tarjetas: dos filas de 3. */
+  .xa-fn-grid:has(> :nth-child(6)) > * { grid-column: span 2; }
   .xa-fn-card { scroll-margin-top: calc(var(--header-h) + 24px); }
   .xa-fn-card:target { box-shadow: 0 0 0 3px #2e5076; }
   .xa-fn-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }

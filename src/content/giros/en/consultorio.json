@@ -4,14 +4,14 @@
   "slug": "clinics",
   "nombreMenu": "Clinics & practices",
   "seo": {
-    "metaTitle": "Clinic Appointments on WhatsApp with AI | Argoz",
-    "metaDescription": "Argoz books your patients on WhatsApp with the right professional and service, confirms the day before, asks how they feel after the visit and flags emergencies. 14 days free."
+    "metaTitle": "Clinic Appointments on WhatsApp with AI | Xolo App",
+    "metaDescription": "Xolo App books your patients on WhatsApp, Instagram and Messenger with the right professional and service, confirms the day before, asks how they feel after the visit and flags emergencies. 14 days free."
   },
   "nombre": "Clinics & practices",
   "singular": "clinic",
-  "titulo": "Your clinic books on WhatsApp while you see your patient.",
-  "intro": "Argoz replies politely, books with the right professional and service, confirms the day before and, if someone cancels, you find out in time to give the slot to another patient.",
-  "whatsapp": "Hi, I have a clinic and I want to learn about Argoz.",
+  "titulo": "Your clinic books on WhatsApp, Instagram and Messenger while you see your patient.",
+  "intro": "Xolo App replies politely, books with the right professional and service, confirms the day before and, if someone cancels, you find out in time to give the slot to another patient.",
+  "whatsapp": "Hi, I have a clinic and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Clínica Dental Sonrisa",
     "iniciales": "CD",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/consultorio-agenda.svg",
-        "alt": "Argoz calendar for a dental clinic: the day’s appointments with each dentist"
+        "alt": "Xolo App calendar for a dental clinic: the day’s appointments with each dentist"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/consultorio-mensajes.svg",
-        "alt": "Automatic “How have you been feeling?” message for a clinic in Argoz"
+        "alt": "Automatic “How have you been feeling?” message for a clinic in Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/consultorio-ficha.svg",
-        "alt": "A patient’s card in Argoz with their dental emergency appointment"
+        "alt": "A patient’s card in Xolo App with their dental emergency appointment"
       }
     }
   ],
   "automaticos": {
     "titulo": "What your patient receives, without you lifting a finger.",
-    "intro": "Real Argoz texts for clinics (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "intro": "Real Xolo App texts for clinics (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Xolo App handles that for you.",
     "lista": [
       {
         "cuando": "When booked in the app",

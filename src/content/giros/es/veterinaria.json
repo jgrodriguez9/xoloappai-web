@@ -4,14 +4,14 @@
   "slug": "veterinarias",
   "nombreMenu": "Veterinarias",
   "seo": {
-    "metaTitle": "Citas de veterinaria y estética canina por WhatsApp con IA | Argoz",
-    "metaDescription": "Argoz agenda consultas, vacunas, baños y cortes por WhatsApp, guarda la ficha de cada mascota, confirma un día antes y avisa al dueño cuando su mascota ya está lista. 14 días gratis."
+    "metaTitle": "Citas de veterinaria y estética canina por WhatsApp con IA | Xolo App",
+    "metaDescription": "Xolo App agenda consultas, vacunas, baños y cortes por WhatsApp, Instagram y Messenger, guarda la ficha de cada mascota, confirma un día antes y avisa al dueño cuando su mascota ya está lista. 14 días gratis."
   },
   "nombre": "Veterinarias",
   "singular": "veterinaria",
-  "titulo": "Tu veterinaria agenda por WhatsApp y cada cita llega con la ficha de la mascota.",
-  "intro": "Argoz contesta a los dueños, agenda con el veterinario o estilista que corresponde, guarda los datos de cada mascota y le avisa al dueño cuando ya puede pasar por ella.",
-  "whatsapp": "Hola, tengo una veterinaria y quiero conocer Argoz.",
+  "titulo": "Tu veterinaria agenda por WhatsApp, Instagram y Messenger, y cada cita llega con la ficha de la mascota.",
+  "intro": "Xolo App contesta a los dueños, agenda con el veterinario o estilista que corresponde, guarda los datos de cada mascota y le avisa al dueño cuando ya puede pasar por ella.",
+  "whatsapp": "Hola, tengo una veterinaria y quiero conocer Xolo App.",
   "chat": {
     "negocio": "Veterinaria Huellitas",
     "iniciales": "VH",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/veterinaria-agenda.svg",
-        "alt": "Agenda de Argoz de una veterinaria: las citas del día con el dueño y su mascota"
+        "alt": "Agenda de Xolo App de una veterinaria: las citas del día con el dueño y su mascota"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/veterinaria-mensajes.svg",
-        "alt": "Mensaje automático «Ya está listo» de una veterinaria en Argoz"
+        "alt": "Mensaje automático «Ya está listo» de una veterinaria en Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/veterinaria-ficha.svg",
-        "alt": "Cita de una perrita en Argoz con su especie, raza, tamaño y la nota de ayuno"
+        "alt": "Cita de una perrita en Xolo App con su especie, raza, tamaño y la nota de ayuno"
       }
     }
   ],
   "automaticos": {
     "titulo": "Lo que le llega a cada dueño, sin que muevas un dedo.",
-    "intro": "Textos reales de Argoz para veterinarias. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "intro": "Textos reales de Xolo App para veterinarias. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Xolo App hace ese trámite por ti.",
     "lista": [
       {
         "cuando": "24 horas antes",

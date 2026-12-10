@@ -1,0 +1,48 @@
+{
+  "id": "pagina-reservas",
+  "orden": 6,
+  "grupo": "atiende",
+  "slug": "booking-page",
+  "icono": "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18",
+  "nombre": "Booking page",
+  "corto": "Your link to book online",
+  "largo": "Your link for Instagram, Google Maps or your front desk: clients pick a service, day and time, and confirm with a WhatsApp message. No accounts needed.",
+  "seo": {
+    "metaTitle": "Booking page | Xolo App",
+    "metaDescription": "Your link for Instagram, Google Maps or your front desk: clients pick a service, day and time, and confirm with a WhatsApp message. No accounts needed. Start your free 14-day trial, no card needed."
+  },
+  "titular": "Your online booking page, finished on your WhatsApp.",
+  "beneficios": [
+    {
+      "titulo": "One link for everywhere",
+      "texto": "Put it in your Instagram bio, on your Google Maps profile or print it as a QR code for your front desk. It carries your business’s logo and color."
+    },
+    {
+      "titulo": "Clients book on their own",
+      "texto": "They pick a service, day and time from the slots you actually have open. The spot is held for 15 minutes while they confirm."
+    },
+    {
+      "titulo": "Confirmed on WhatsApp, no accounts",
+      "texto": "One tap opens WhatsApp with their code; once they send it, the booking lands on your calendar. If they don’t use WhatsApp, they confirm by email."
+    }
+  ],
+  "incluye": [
+    "Works for every industry: appointments, classes with spots, tables, hotel nights and home visits",
+    "Show or hide prices, your choice",
+    "Printable QR code and a link preview with your logo when shared",
+    "With several locations, clients pick theirs first",
+    "Bookings from your page are counted separately in Insights",
+    "Confirming doesn’t use your assistant’s replies"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/pagina-reservas.svg",
+    "alt": "Xolo App screen: Booking page"
+  },
+  "giros": [
+    "salones",
+    "consultorio",
+    "clases",
+    "restaurante",
+    "hotel"
+  ]
+}

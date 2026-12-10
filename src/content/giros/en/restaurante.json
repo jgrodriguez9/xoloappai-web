@@ -4,13 +4,13 @@
   "slug": "restaurant",
   "nombreMenu": "Restaurants",
   "seo": {
-    "metaTitle": "Restaurant Reservations on WhatsApp with AI | Argoz",
-    "metaDescription": "Argoz takes WhatsApp reservations even at peak hours, seats each party at the right table, confirms the same day and frees the tables of no-shows. 14-day free trial."
+    "metaTitle": "Restaurant Reservations on WhatsApp with AI | Xolo App",
+    "metaDescription": "Xolo App takes reservations on WhatsApp, Instagram and Messenger even at peak hours, seats each party at the right table, confirms the same day and frees the tables of no-shows. 14-day free trial."
   },
   "nombre": "Restaurants",
-  "titulo": "Your restaurant takes WhatsApp reservations, even at peak hours.",
-  "intro": "While your team works the floor, Argoz answers every message, holds the right table for each party, confirms the same day and tells you in time who is not coming.",
-  "whatsapp": "Hi, I own a restaurant and I want to learn about Argoz.",
+  "titulo": "Your restaurant takes reservations on WhatsApp, Instagram and Messenger, even at peak hours.",
+  "intro": "While your team works the floor, Xolo App answers every message, holds the right table for each party, confirms the same day and tells you in time who is not coming.",
+  "whatsapp": "Hi, I own a restaurant and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Casa Laurel",
     "iniciales": "CL",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-agenda.svg",
-        "alt": "Argoz calendar for a restaurant: the day’s reservations, each at its table"
+        "alt": "Xolo App calendar for a restaurant: the day’s reservations, each at its table"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-mensajes.svg",
-        "alt": "Automated messages for a restaurant in Argoz: the reminder with “Confirm” and “I need to change it” buttons"
+        "alt": "Automated messages for a restaurant in Xolo App: the reminder with “Confirm” and “I need to change it” buttons"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-ficha.svg",
-        "alt": "A group’s card in Argoz with their reservation for 6, allergies and a team note"
+        "alt": "A group’s card in Xolo App with their reservation for 6, allergies and a team note"
       }
     }
   ],
   "automaticos": {
     "titulo": "What your guests receive, without you lifting a finger.",
-    "intro": "Real Argoz texts for restaurants in Mexico (in Spanish). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "intro": "Real Xolo App texts for restaurants in Mexico (in Spanish). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Xolo App handles that for you.",
     "lista": [
       {
         "cuando": "When you book from the app",

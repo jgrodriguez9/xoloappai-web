@@ -1,4 +1,4 @@
-/* Páginas por giro y guías de Argoz (clases xg-, dentro de .xg). */
+/* Páginas por giro y guías de Xolo App (clases xg-, dentro de .xg). */
 .xg .xg-hero { padding: calc(var(--header-h) + 72px) 32px 112px; }
 .xg .xg-miga { font-size: 13px; letter-spacing: .08em; opacity: .9; }
 .xg .xg-miga a { color: #a0e2f9; text-decoration: none; font-weight: 600; }
@@ -72,9 +72,8 @@
   .xg .xg-pasos { gap: 64px; }
 }
 
-/* Etiqueta «Pronto»: lo que todavía no está en la app (igual que en «Todo incluido»). */
+/* Etiqueta de estado (por ejemplo «Plan personalizado»), igual que en «Todo incluido». */
 .xg .xa-fn-estado { font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; padding: 5px 12px 4px; border-radius: 999px; background: #a0e2f9; color: #000000; white-space: nowrap; line-height: 1; }
-.xg .xg-pronto { display: inline-block; margin-left: 6px; vertical-align: 2px; }
 .xg .xg-aviso-cuando { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 
 /* Los paneles celestes de las subpáginas y guías terminan contra fondo blanco:

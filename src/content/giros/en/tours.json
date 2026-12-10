@@ -4,14 +4,14 @@
   "slug": "tours",
   "nombreMenu": "Tours",
   "seo": {
-    "metaTitle": "Tour Bookings on WhatsApp with AI, in English and Spanish | Argoz",
-    "metaDescription": "Argoz books spots on your departures over WhatsApp, respects each tour’s capacity, replies in English and sends travelers the meeting point and what to bring the evening before. 14 days free."
+    "metaTitle": "Tour Bookings on WhatsApp with AI, in English and Spanish | Xolo App",
+    "metaDescription": "Xolo App books spots on your departures over WhatsApp, Instagram and Messenger, respects each tour’s capacity, replies in English and sends travelers the meeting point and what to bring the evening before. 14 days free."
   },
   "nombre": "Tours",
   "singular": "tour company",
-  "titulo": "Your travelers book their spot on WhatsApp, in English or in Spanish.",
-  "intro": "Argoz replies at any hour, books spots on each departure up to its capacity and, the evening before, sends every traveler the meeting point and what to bring, so your tours start on time.",
-  "whatsapp": "Hi, I run a tour company and I want to learn about Argoz.",
+  "titulo": "Your travelers book their spot on WhatsApp, Instagram or Messenger, in English or in Spanish.",
+  "intro": "Xolo App replies at any hour, books spots on each departure up to its capacity and, the evening before, sends every traveler the meeting point and what to bring, so your tours start on time.",
+  "whatsapp": "Hi, I run a tour company and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Ruta Maya Tours",
     "iniciales": "RM",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tours-agenda.svg",
-        "alt": "Argoz calendar for a tour company: the day’s departures with their spots taken"
+        "alt": "Xolo App calendar for a tour company: the day’s departures with their spots taken"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tours-mensajes.svg",
-        "alt": "Automatic “You leave tomorrow” message for a tour company in Argoz"
+        "alt": "Automatic “You leave tomorrow” message for a tour company in Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tours-ficha.svg",
-        "alt": "A traveler’s card in Argoz with her booking for 2 and messages in English"
+        "alt": "A traveler’s card in Xolo App with her booking for 2 and messages in English"
       }
     }
   ],
   "automaticos": {
     "titulo": "What your traveler receives, without you lifting a finger.",
-    "intro": "Real Argoz texts for tours. You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "intro": "Real Xolo App texts for tours. You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Xolo App handles that for you.",
     "lista": [
       {
         "cuando": "When booked in the app",
@@ -145,7 +145,7 @@
     },
     {
       "p": "Does it connect to platforms like Viator or GetYourGuide?",
-      "r": "No. Argoz handles the direct bookings that come through your WhatsApp. Whatever you sell elsewhere, you add on the calendar so capacity adds up."
+      "r": "No. Xolo App handles the direct bookings that come through your WhatsApp. Whatever you sell elsewhere, you add on the calendar so capacity adds up."
     },
     {
       "p": "Do I keep my same WhatsApp number?",

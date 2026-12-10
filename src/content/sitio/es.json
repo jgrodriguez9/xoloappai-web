@@ -1,20 +1,20 @@
 {
-  "nombre": "Argoz",
-  "lema": "Tu WhatsApp contesta, agenda y recuerda por ti",
-  "descripcion": "Argoz es el asistente con IA para WhatsApp que contesta, agenda y da seguimiento por tu negocio, a cualquier hora.",
+  "nombre": "Xolo App",
+  "lema": "Contesta y agenda en WhatsApp, Instagram y Messenger",
+  "descripcion": "Xolo App es el asistente con IA para WhatsApp, Instagram y Messenger que contesta, agenda y da seguimiento por tu negocio, a cualquier hora.",
   "seoInicio": {
-    "metaTitle": "Asistente con IA para WhatsApp que contesta y agenda por ti | Argoz",
-    "metaDescription": "Argoz responde al instante, agenda citas, envía recordatorios y da seguimiento en tu WhatsApp. Pruébalo gratis por 14 días, sin tarjeta."
+    "metaTitle": "Asistente con IA para WhatsApp, Instagram y Messenger | Xolo App",
+    "metaDescription": "Xolo App contesta al instante en WhatsApp, Instagram y Messenger, agenda citas, envía recordatorios y da seguimiento. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "enlaces": {
-    "app": "https://app.argoz.app/",
-    "registro": "https://app.argoz.app/registro",
-    "entrar": "https://app.argoz.app/entrar",
-    "whatsapp": "https://wa.me/520000000000"
+    "app": "https://app.xolomarketing.com/",
+    "registro": "https://app.xolomarketing.com/registro",
+    "entrar": "https://app.xolomarketing.com/entrar",
+    "whatsapp": "https://wa.me/529991363411"
   },
   "contacto": {
-    "email": "hola@argoz.app",
-    "whatsapp": "+52 000 000 0000"
+    "email": "contact@xoloapp.ai",
+    "whatsapp": "+52 999 136 3411"
   },
   "plan": {
     "costoMesConIva": 3480
@@ -41,9 +41,9 @@
     "funciones": "Funciones",
     "entrar": "Entrar",
     "pruebaCorta": "Prueba gratis",
-    "verFunciones": "Ver las funciones de Argoz",
+    "verFunciones": "Ver las funciones de Xolo App",
     "menu": "Menú",
-    "lema": "Tu WhatsApp contesta, agenda y recuerda por ti",
+    "lema": "Contesta y agenda en WhatsApp, Instagram y Messenger",
     "porGiro": "Por giro",
     "porGiroSub": "Ya viene armado para tu negocio",
     "plan": "Un solo plan:",
@@ -54,10 +54,10 @@
   },
   "todoIncluido": {
     "pill": "Todo incluido",
-    "titulo": "Todo lo que hace Argoz,<br>en un solo plan.",
+    "titulo": "Todo lo que hace Xolo App,<br>en un solo plan.",
     "lead": "Sin módulos extra ni cobros por función. Ya viene armado para tu giro: solo lo usas.",
     "ctaTitulo": "Todo esto, desde $3,000 + IVA al mes.",
-    "ctaTexto": "Lo marcado como «Pronto» se suma a tu plan sin costo extra. 14 días de prueba gratis, sin tarjeta.",
+    "ctaTexto": "Todo incluido en el mismo plan, sin módulos extra. 14 días de prueba gratis, sin tarjeta.",
     "ctaPrueba": "Prueba gratis",
     "verPrecios": "Ver precios",
     "desliza": "Desliza →",
@@ -66,7 +66,6 @@
     "conocer": "Conocer más"
   },
   "estados": {
-    "pronto": "Pronto",
     "personalizado": "Plan personalizado"
   },
   "footer": {
@@ -76,7 +75,7 @@
     "contacto": "Contacto",
     "cuenta": "Tu cuenta",
     "legal": "Legal",
-    "copy": "© 2026 Argoz. Todos los derechos reservados.",
+    "copy": "© 2026 Xolo App. Todos los derechos reservados.",
     "enlacesProducto": [
       {
         "label": "Cómo funciona",
@@ -126,5 +125,56 @@
     "navPrincipal": "Navegación principal",
     "cambiarIdioma": "Cambiar idioma"
   },
-  "gtmId": null
+  "gtmId": null,
+  "blog": {
+    "titulo": "Blog",
+    "pill": "Blog de Xolo App",
+    "h1": "Ideas para atender, agendar y crecer por WhatsApp, Instagram y Messenger.",
+    "intro": "Guías prácticas para negocios en México y Estados Unidos que atienden a sus clientes por WhatsApp, Instagram y Messenger: costos, recordatorios, reservas y cómo usar la IA sin perder el trato humano.",
+    "seoTitulo": "Blog de Xolo App: WhatsApp, citas y reservas para negocios",
+    "seoDescripcion": "Guías sobre WhatsApp, Instagram y Messenger para negocios: asistentes con IA, recordatorios y reservas en México, Cancún, Mérida y Estados Unidos.",
+    "leer": "Leer artículo",
+    "minutos": "min de lectura",
+    "actualizado": "Actualizado",
+    "relacionadas": "Funciones de Xolo App en este artículo",
+    "sigue": "Sigue leyendo",
+    "preguntas": "Preguntas frecuentes",
+    "fuentes": "Fuentes",
+    "ctaTitulo": "Pruébalo con tu propio WhatsApp.",
+    "ctaTexto": "14 días gratis, sin tarjeta. Tu asistente contesta, agenda y recuerda por ti desde el primer día.",
+    "ctaPrueba": "Pruébalo gratis por 14 días",
+    "ctaWhatsapp": "Escríbenos por WhatsApp",
+    "todos": "Todos los artículos",
+    "en": "en",
+    "textoWhatsapp": "Hola, leí su blog y quiero conocer Xolo App."
+  },
+  "canales": {
+    "pill": "Tres canales, una bandeja",
+    "titulo": "Tus clientes te escriben por WhatsApp, Instagram y Messenger. Tu asistente contesta en los tres.",
+    "lead": "No importa por dónde llegue el mensaje: el mismo asistente contesta, agenda y da seguimiento, y tu equipo ve todo en una sola bandeja.",
+    "lista": [
+      {
+        "id": "whatsapp",
+        "nombre": "WhatsApp",
+        "texto": "Donde te escribe casi todo México. Contesta, agenda y manda confirmaciones y recordatorios con botones para confirmar o cambiar."
+      },
+      {
+        "id": "instagram",
+        "nombre": "Instagram",
+        "texto": "Mensajes de Direct y comentarios en tus publicaciones. A quien comenta tu palabra clave le contestas por privado y, si quieres, también en público."
+      },
+      {
+        "id": "messenger",
+        "nombre": "Messenger",
+        "texto": "Los mensajes de tu página de Facebook, con las mismas respuestas, las mismas reglas y la misma agenda."
+      }
+    ],
+    "puntos": [
+      "Una sola ficha por cliente, aunque escriba por varios canales",
+      "Sabes por qué canal y por qué anuncio llegó cada cliente",
+      "Tu equipo contesta en los tres desde el mismo lugar"
+    ],
+    "cta": "Ver cómo funciona",
+    "franja": "Tu asistente atiende por WhatsApp, Instagram y Messenger, en una sola bandeja."
+  }
 }

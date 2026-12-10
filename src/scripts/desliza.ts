@@ -1,7 +1,7 @@
 /**
  * «Desliza →» en celular: avanza el carrusel una tarjeta; al final, regresa al
  * inicio. El botón va junto al carrusel (.xa-carousel), dentro del mismo contenedor.
- * Lo usan la landing de Argoz (giros y «Todo incluido») y las subpáginas por
+ * Lo usan la landing de Xolo App (giros y «Todo incluido») y las subpáginas por
  * giro («Lo que le llega a tu cliente»).
  */
 export function deslizar() {

@@ -1,6 +1,6 @@
 {
   "id": "agenda",
-  "orden": 6,
+  "orden": 7,
   "grupo": "organiza",
   "slug": "agenda",
   "icono": "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4",
@@ -10,7 +10,7 @@
   "anclaInicio": "como-agenda",
   "anclaTexto": "Ver la agenda",
   "seo": {
-    "metaTitle": "Agenda para tu giro | Argoz",
+    "metaTitle": "Agenda para tu giro | Xolo App",
     "metaDescription": "Una agenda por colaborador, mesa, habitación o espacio, armada según tu giro. Ves quién confirmó, quién llegó y quién no. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Una agenda armada para tu giro, no una genérica.",
@@ -21,7 +21,7 @@
     },
     {
       "titulo": "Lista desde el alta",
-      "texto": "Eliges tu giro, contestas una pregunta y Argoz arma tus servicios, tu horario y tus reglas. Tú solo ajustas lo tuyo."
+      "texto": "Eliges tu giro, contestas una pregunta y Xolo App arma tus servicios, tu horario y tus reglas. Tú solo ajustas lo tuyo."
     },
     {
       "titulo": "Sabes quién confirmó y quién llegó",
@@ -37,7 +37,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/agenda.svg",
-    "alt": "Pantalla de Argoz: Agenda para tu giro"
+    "alt": "Pantalla de Xolo App: Agenda para tu giro"
   },
   "giros": [
     "salones",

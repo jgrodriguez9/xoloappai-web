@@ -1,6 +1,6 @@
 {
   "id": "clases",
-  "orden": 7,
+  "orden": 8,
   "grupo": "organiza",
   "slug": "clases-y-tours-con-cupo",
   "icono": "M9 11a3 3 0 1 0 0-6a3 3 0 0 0 0 6zM3 20a6 6 0 0 1 12 0M17 11a3 3 0 1 0 0-6M21 20a6 6 0 0 0-4-5.6",
@@ -8,7 +8,7 @@
   "corto": "Cada quien aparta su lugar",
   "largo": "Tu horario fijo con cupo: cada cliente aparta su lugar por WhatsApp y tú ves la lista de cada clase o salida.",
   "seo": {
-    "metaTitle": "Clases y tours con cupo | Argoz",
+    "metaTitle": "Clases y tours con cupo | Xolo App",
     "metaDescription": "Tu horario fijo con cupo: cada cliente aparta su lugar por WhatsApp y tú ves la lista de cada clase o salida. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Clases y salidas con cupo: cada quien aparta su lugar.",
@@ -34,7 +34,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/clases.svg",
-    "alt": "Pantalla de Argoz: Clases y tours con cupo"
+    "alt": "Pantalla de Xolo App: Clases y tours con cupo"
   },
   "giros": [
     "clases",

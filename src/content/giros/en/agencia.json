@@ -4,14 +4,14 @@
   "slug": "agencies",
   "nombreMenu": "Agencies",
   "seo": {
-    "metaTitle": "Consultations and Quotes on WhatsApp with AI for Agencies and Firms | Argoz",
-    "metaDescription": "Argoz books consultations on WhatsApp for agencies, firms and studios, sends package quotes with their validity, follows up and tells the client when their delivery is ready. 14 days free."
+    "metaTitle": "Consultations and Quotes on WhatsApp with AI for Agencies and Firms | Xolo App",
+    "metaDescription": "Xolo App books consultations on WhatsApp, Instagram and Messenger for agencies, firms and studios, sends package quotes with their validity, follows up and tells the client when their delivery is ready. 14 days free."
   },
   "nombre": "Agencies",
   "singular": "agency",
   "titulo": "Every prospect, from the first consultation to the accepted proposal.",
-  "intro": "Argoz replies to whoever writes, books the consultation, sends the package quote with its validity, follows up until the client decides and tells them when their delivery is ready.",
-  "whatsapp": "Hi, I run an agency and I want to learn about Argoz.",
+  "intro": "Xolo App replies to whoever writes on WhatsApp, Instagram or Messenger, books the consultation, sends the package quote with its validity, follows up until the client decides and tells them when their delivery is ready.",
+  "whatsapp": "Hi, I run an agency and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Lumen Estudio",
     "iniciales": "LE",
@@ -77,13 +77,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/agencia-agenda.svg",
-        "alt": "Argoz calendar for a photography studio: the day’s consultations and sessions"
+        "alt": "Xolo App calendar for a photography studio: the day’s consultations and sessions"
       }
     },
     {
       "pill": "Quotes",
       "titulo": "The proposal goes out and follows up on its own.",
-      "texto": "You build the package quote and the client receives it with its total and 15-day validity. If they don’t reply, Argoz checks in at 3, 7 and 14 days.",
+      "texto": "You build the package quote and the client receives it with its total and 15-day validity. If they don’t reply, Xolo App checks in at 3, 7 and 14 days.",
       "puntos": [
         "Packages with what each one includes",
         "“I accept” or “I have questions” with one tap",
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/agencia-mensajes.svg",
-        "alt": "Automatic “Your quote” message for an agency in Argoz"
+        "alt": "Automatic “Your quote” message for an agency in Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/agencia-ficha.svg",
-        "alt": "An agency’s client card in Argoz with their consultations and stage"
+        "alt": "An agency’s client card in Xolo App with their consultations and stage"
       }
     }
   ],
   "automaticos": {
     "titulo": "What your client receives, without you lifting a finger.",
-    "intro": "Real Argoz texts for agencies and firms (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "intro": "Real Xolo App texts for agencies and firms (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Xolo App handles that for you.",
     "lista": [
       {
         "cuando": "24 hours before",

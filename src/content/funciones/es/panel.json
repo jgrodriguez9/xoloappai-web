@@ -1,6 +1,6 @@
 {
   "id": "panel",
-  "orden": 13,
+  "orden": 15,
   "grupo": "crece",
   "slug": "estadisticas",
   "icono": "M4 20V10M10 20V4M16 20v-8M22 20H2",
@@ -10,7 +10,7 @@
   "anclaInicio": "estadisticas",
   "anclaTexto": "Ver el panel",
   "seo": {
-    "metaTitle": "Estadísticas | Argoz",
+    "metaTitle": "Estadísticas | Xolo App",
     "metaDescription": "Ingresos por servicio y citas en un solo panel. El día 1 te llega el resumen del mes por correo. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Cómo va tu negocio, en un solo panel.",
@@ -36,7 +36,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/panel.svg",
-    "alt": "Pantalla de Argoz: Estadísticas"
+    "alt": "Pantalla de Xolo App: Estadísticas"
   },
   "giros": [
     "salones",

@@ -4,14 +4,14 @@
   "slug": "tiendas-e-inmobiliarias",
   "nombreMenu": "Tiendas e inmobiliarias",
   "seo": {
-    "metaTitle": "Pedidos y visitas a propiedades por WhatsApp con IA para tiendas e inmobiliarias | Argoz",
-    "metaDescription": "Argoz contesta por WhatsApp con tu catálogo: en tu tienda toma pedidos y avisa cuando están listos; en tu inmobiliaria recomienda propiedades, agenda visitas y pregunta qué le pareció. 14 días gratis."
+    "metaTitle": "Pedidos y visitas a propiedades por WhatsApp con IA para tiendas e inmobiliarias | Xolo App",
+    "metaDescription": "Xolo App contesta por WhatsApp, Instagram y Messenger con tu catálogo: en tu tienda toma pedidos y avisa cuando están listos; en tu inmobiliaria recomienda propiedades, agenda visitas y pregunta qué le pareció. 14 días gratis."
   },
   "nombre": "Tiendas e inmobiliarias",
   "singular": "negocio",
-  "titulo": "Tu catálogo contesta por WhatsApp, a cualquier hora.",
-  "intro": "Argoz contesta con lo que tienes: en tu tienda aparta pedidos y avisa cuando están listos o van en camino; en tu inmobiliaria pregunta qué busca cada prospecto, recomienda propiedades y agenda la visita.",
-  "whatsapp": "Hola, tengo una tienda o inmobiliaria y quiero conocer Argoz.",
+  "titulo": "Tu catálogo contesta por WhatsApp, Instagram y Messenger, a cualquier hora.",
+  "intro": "Xolo App contesta con lo que tienes: en tu tienda aparta pedidos y avisa cuando están listos o van en camino; en tu inmobiliaria pregunta qué busca cada prospecto, recomienda propiedades y agenda la visita.",
+  "whatsapp": "Hola, tengo una tienda o inmobiliaria y quiero conocer Xolo App.",
   "chat": {
     "negocio": "Lino & Barro",
     "iniciales": "LB",
@@ -77,7 +77,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tiendas-agenda.svg",
-        "alt": "Agenda de Argoz de una tienda: los pedidos para recoger del día"
+        "alt": "Agenda de Xolo App de una tienda: los pedidos para recoger del día"
       }
     },
     {
@@ -91,7 +91,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tiendas-mensajes.svg",
-        "alt": "Mensaje automático «Hoy es su visita» de una inmobiliaria en Argoz"
+        "alt": "Mensaje automático «Hoy es su visita» de una inmobiliaria en Xolo App"
       }
     },
     {
@@ -105,13 +105,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/tiendas-ficha.svg",
-        "alt": "Visita a una propiedad en Argoz con el asesor, la propiedad y las notas del prospecto"
+        "alt": "Visita a una propiedad en Xolo App con el asesor, la propiedad y las notas del prospecto"
       }
     }
   ],
   "automaticos": {
     "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
-    "intro": "Textos reales de Argoz para tiendas e inmobiliarias. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "intro": "Textos reales de Xolo App para tiendas e inmobiliarias. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Xolo App hace ese trámite por ti.",
     "lista": [
       {
         "cuando": "Cuando marcas que pagó",

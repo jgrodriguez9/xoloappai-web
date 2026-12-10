@@ -1,43 +1,44 @@
 {
   "id": "instagram",
-  "orden": 5,
+  "orden": 2,
   "grupo": "atiende",
-  "slug": "instagram",
-  "icono": "M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zM12 8a4 4 0 1 0 0 8a4 4 0 0 0 0-8zM17.5 6.5h.01",
-  "estado": "pronto",
-  "nombre": "Instagram",
-  "corto": "Tus mensajes de Direct, en la misma bandeja",
-  "largo": "Los mensajes de Direct llegan a la misma bandeja, y el asistente pide el WhatsApp para mandar los recordatorios.",
+  "slug": "whatsapp-instagram-y-messenger",
+  "icono": "M8 9h8M8 13h5M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z",
+  "nombre": "WhatsApp, Instagram y Messenger",
+  "corto": "Tres canales, una sola bandeja",
+  "largo": "WhatsApp, Instagram y tu página de Facebook en una sola bandeja, con una conversación por cliente. El mismo asistente contesta y agenda en los tres.",
   "seo": {
-    "metaTitle": "Instagram | Argoz",
-    "metaDescription": "Los mensajes de Direct llegan a la misma bandeja, y el asistente pide el WhatsApp para mandar los recordatorios. Pruébalo gratis por 14 días, sin tarjeta."
+    "metaTitle": "WhatsApp, Instagram y Messenger | Xolo App",
+    "metaDescription": "Los mensajes de Instagram y de tu página de Facebook llegan a la misma bandeja, en una sola conversación por cliente. El asistente pide el WhatsApp para los recordatorios. Pruébalo gratis por 14 días, sin tarjeta."
   },
-  "titular": "Tus mensajes de Instagram, en la misma bandeja.",
+  "titular": "WhatsApp, Instagram y Messenger: tres canales, una sola bandeja.",
   "beneficios": [
     {
-      "titulo": "Una sola bandeja",
-      "texto": "Los mensajes de Direct llegan junto a los de WhatsApp, cada uno con el ícono de su canal."
+      "titulo": "El asistente contesta en los tres",
+      "texto": "Responde y agenda en WhatsApp, Instagram y Messenger con la misma información de tu negocio y los mismos permisos."
     },
     {
-      "titulo": "El asistente también contesta ahí",
-      "texto": "Responde las dudas con la misma información de tu negocio y con los mismos permisos."
+      "titulo": "Una conversación por cliente",
+      "texto": "Cada mensaje llega con el ícono de su canal. Si la misma persona te escribe por dos lados, juntas sus fichas en una sola."
     },
     {
-      "titulo": "Los recordatorios, por WhatsApp",
-      "texto": "El asistente le pide su WhatsApp al cliente para mandarle la confirmación y el recordatorio."
+      "titulo": "Comentarios que se vuelven citas",
+      "texto": "Cuando alguien comenta una palabra clave en tus publicaciones de Instagram o Facebook, le contestas por privado y, si quieres, también en público."
     }
   ],
   "incluye": [
-    "Mismo equipo, mismas notas y etiquetas",
-    "Sabes por qué canal llegó cada cliente",
-    "Se suma a tu plan sin costo extra cuando esté disponible"
+    "Mismo equipo, mismas notas y etiquetas en los tres canales",
+    "Sabes por qué canal y por qué anuncio llegó cada cliente",
+    "Confirmaciones y recordatorios por WhatsApp, con botones",
+    "Se conectan desde la app, sin compartir contraseñas"
   ],
   "captura": {
     "src": "/placeholders/funciones/instagram.svg",
-    "alt": "Pantalla de Argoz: Instagram"
+    "alt": "Pantalla de Xolo App: WhatsApp, Instagram y Messenger"
   },
   "giros": [
     "salones",
+    "restaurante",
     "tiendas",
     "clases",
     "eventos"

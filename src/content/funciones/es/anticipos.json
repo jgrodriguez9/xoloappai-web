@@ -1,0 +1,46 @@
+{
+  "id": "anticipos",
+  "orden": 12,
+  "grupo": "organiza",
+  "slug": "anticipos",
+  "icono": "M3 7h18v10H3zM12 9.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 0 0 0-5zM6 10v4M18 10v4",
+  "nombre": "Anticipos",
+  "corto": "Aparta la cita hasta que llegue el pago",
+  "largo": "En los servicios que lo piden, el asistente aparta la cita y manda tus datos de pago. Cuando tu equipo marca el anticipo como recibido, la cita queda confirmada.",
+  "seo": {
+    "metaTitle": "Anticipos | Xolo App",
+    "metaDescription": "En los servicios que lo piden, el asistente aparta la cita y manda tus datos de pago. Cuando tu equipo marca el anticipo como recibido, la cita queda confirmada. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Anticipos que se piden solos, con el dinero directo a tu cuenta.",
+  "beneficios": [
+    {
+      "titulo": "Lo decides por servicio",
+      "texto": "Pides anticipo solo donde lo necesitas: un color, una noche de hotel, un evento o un tour. El resto se agenda normal."
+    },
+    {
+      "titulo": "El asistente manda tus datos",
+      "texto": "Aparta la cita y le manda al cliente tu cuenta o tu enlace de pago. El cliente te manda su comprobante por el mismo chat."
+    },
+    {
+      "titulo": "Un clic y queda confirmada",
+      "texto": "Tu equipo marca «Anticipo recibido» y la cita pasa a confirmada. El dinero llega directo a tu cuenta: Xolo App nunca lo toca."
+    }
+  ],
+  "incluye": [
+    "Monto del anticipo por servicio",
+    "Tus datos de pago: CLABE o tu propio enlace de pago",
+    "Citas por confirmar a la vista en tu agenda",
+    "También en las reservas que llegan por tu página"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/anticipos.svg",
+    "alt": "Pantalla de Xolo App: Anticipos"
+  },
+  "giros": [
+    "salones",
+    "eventos",
+    "tours",
+    "hotel",
+    "consultorio"
+  ]
+}

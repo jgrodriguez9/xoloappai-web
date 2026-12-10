@@ -6,7 +6,7 @@ import sitemap from '@astrojs/sitemap';
 const env = { ...loadEnv(process.env.NODE_ENV ?? 'production', process.cwd(), ''), ...process.env };
 
 // Dominio de producción. Se puede sobreescribir con SITE_URL (por ejemplo, en una vista previa).
-const site = env.SITE_URL || 'https://argoz.app';
+const site = env.SITE_URL || 'https://xoloapp.ai';
 
 export default defineConfig({
   site,

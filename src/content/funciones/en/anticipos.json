@@ -1,0 +1,46 @@
+{
+  "id": "anticipos",
+  "orden": 12,
+  "grupo": "organiza",
+  "slug": "deposits",
+  "icono": "M3 7h18v10H3zM12 9.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 0 0 0-5zM6 10v4M18 10v4",
+  "nombre": "Deposits",
+  "corto": "Holds the booking until the payment arrives",
+  "largo": "For services that require one, the assistant holds the booking and sends your payment details. Once your team marks the deposit as received, the booking is confirmed.",
+  "seo": {
+    "metaTitle": "Deposits | Xolo App",
+    "metaDescription": "For services that require one, the assistant holds the booking and sends your payment details. Once your team marks the deposit as received, the booking is confirmed. Start your free 14-day trial, no card needed."
+  },
+  "titular": "Deposits that ask for themselves, paid straight to your account.",
+  "beneficios": [
+    {
+      "titulo": "Set per service",
+      "texto": "Ask for a deposit only where you need it: a color treatment, a hotel night, an event or a tour. Everything else books as usual."
+    },
+    {
+      "titulo": "The assistant sends your details",
+      "texto": "It holds the booking and sends the client your bank details or payment link. The client sends the receipt in the same chat."
+    },
+    {
+      "titulo": "One click and it’s confirmed",
+      "texto": "Your team marks “Deposit received” and the booking is confirmed. The money goes straight to your account: Xolo App never touches it."
+    }
+  ],
+  "incluye": [
+    "Deposit amount per service",
+    "Your payment details: bank account or your own payment link",
+    "Bookings pending confirmation visible on your calendar",
+    "Also for bookings that come from your page"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/anticipos.svg",
+    "alt": "Xolo App screen: Deposits"
+  },
+  "giros": [
+    "salones",
+    "eventos",
+    "tours",
+    "hotel",
+    "consultorio"
+  ]
+}

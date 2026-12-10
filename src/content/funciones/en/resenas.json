@@ -1,6 +1,6 @@
 {
   "id": "resenas",
-  "orden": 4,
+  "orden": 5,
   "grupo": "atiende",
   "slug": "google-reviews",
   "icono": "M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z",
@@ -8,7 +8,7 @@
   "corto": "Asks for them after the visit",
   "largo": "After the visit, the assistant asks the client for a review with a direct link to your business.",
   "seo": {
-    "metaTitle": "Google reviews | Argoz",
+    "metaTitle": "Google reviews | Xolo App",
     "metaDescription": "After the visit, the assistant asks the client for a review with a direct link to your business. Start your free 14-day trial, no card needed."
   },
   "titular": "More Google reviews, without having to ask for them yourself.",
@@ -34,7 +34,7 @@
   ],
   "captura": {
     "src": "/placeholders/funciones/resenas.svg",
-    "alt": "Argoz screen: Google reviews"
+    "alt": "Xolo App screen: Google reviews"
   },
   "giros": [
     "restaurante",

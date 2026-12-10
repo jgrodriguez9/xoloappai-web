@@ -4,13 +4,13 @@
   "slug": "hotel",
   "nombreMenu": "Hotels",
   "seo": {
-    "metaTitle": "Direct Hotel Bookings on WhatsApp with AI | Argoz",
-    "metaDescription": "Argoz replies to guests in English and Spanish at any hour, checks availability by night and turns questions into direct bookings, with no platform commission. 14-day free trial."
+    "metaTitle": "Direct Hotel Bookings on WhatsApp with AI | Xolo App",
+    "metaDescription": "Xolo App replies to guests on WhatsApp, Instagram and Messenger in English and Spanish at any hour, checks availability by night and turns questions into direct bookings, with no platform commission. 14-day free trial."
   },
   "nombre": "Hotels",
   "titulo": "Your hotel answers guests from any country, at any hour.",
-  "intro": "Argoz replies in each guest’s language, checks which room is free for those nights and books the direct reservation on your WhatsApp, with no platform commission.",
-  "whatsapp": "Hi, I own a hotel and I want to learn about Argoz.",
+  "intro": "Xolo App replies in each guest’s language on WhatsApp, Instagram and Messenger, checks which room is free for those nights and books the direct reservation, with no platform commission.",
+  "whatsapp": "Hi, I own a hotel and I want to learn about Xolo App.",
   "chat": {
     "negocio": "Hotel Sendero",
     "iniciales": "HS",
@@ -76,7 +76,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/hotel-agenda.svg",
-        "alt": "Argoz calendar for a hotel: the week’s stays by room"
+        "alt": "Xolo App calendar for a hotel: the week’s stays by room"
       }
     },
     {
@@ -90,7 +90,7 @@
       ],
       "captura": {
         "src": "/placeholders/giros/hotel-ficha.svg",
-        "alt": "A guest card in Argoz with their stay and English as the language for their messages"
+        "alt": "A guest card in Xolo App with their stay and English as the language for their messages"
       }
     },
     {
@@ -104,13 +104,13 @@
       ],
       "captura": {
         "src": "/placeholders/giros/hotel-mensajes.svg",
-        "alt": "Automated messages for a hotel in Argoz: “See you tomorrow” and “Is everything fine?”"
+        "alt": "Automated messages for a hotel in Xolo App: “See you tomorrow” and “Is everything fine?”"
       }
     }
   ],
   "automaticos": {
     "titulo": "What your guests receive, without you lifting a finger.",
-    "intro": "Real Argoz texts for hotels: in English for guests who write in English, and in Spanish for everyone else. You can edit them or turn them off. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "intro": "Real Xolo App texts for hotels: in English for guests who write in English, and in Spanish for everyone else. You can edit them or turn them off. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Xolo App handles that for you.",
     "lista": [
       {
         "cuando": "When you book from the app",
@@ -141,7 +141,7 @@
   "preguntas": [
     {
       "p": "Does it connect to Booking, Airbnb or my channel manager?",
-      "r": "No. Argoz handles the direct bookings that come through your WhatsApp. Nights you sell elsewhere you block on the calendar so the assistant does not offer them."
+      "r": "No. Xolo App handles the direct bookings that come through your WhatsApp. Nights you sell elsewhere you block on the calendar so the assistant does not offer them."
     },
     {
       "p": "Does it really reply in English?",

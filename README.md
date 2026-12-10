@@ -1,7 +1,7 @@
-# argoz-web
+# xoloapp-web
 
-Sitio de **Argoz** (argoz.app). Astro estático, ES / EN, sin CMS: el contenido vive en `src/content` con esquemas.
-Parte de la landing `/xolo-app` de xolo-web, con otra marca y otras rutas.
+Sitio de **Xolo App** (xoloapp.ai). Astro estático, ES / EN, sin CMS: el contenido vive en `src/content` con esquemas.
+Parte de la landing `/xolo-app` de xolo-web (xolomarketing.com/xolo-app), con dominio y rutas propias.
 
 ## Desarrollo
 
@@ -18,10 +18,11 @@ npm run check      # verificación de tipos y de contenido
 | ES | EN |
 |---|---|
 | `/` | `/en/` |
-| `/funciones/<funcion>/` (14) | `/en/features/<feature>/` |
+| `/funciones/<funcion>/` (16) | `/en/features/<feature>/` |
 | `/giros/<giro>/` (13) | `/en/industries/<industry>/` |
 | `/giros/<giro>/guia/` | `/en/industries/<industry>/guide/` |
-| `/aviso-de-privacidad/`, `/terminos/`, `/eliminar-datos/` | solo en español por ahora |
+| `/blog/` y `/blog/<articulo>/` | `/en/blog/` y `/en/blog/<article>/` |
+| `/aviso-de-privacidad/`, `/terminos/`, `/eliminar-datos/` | `/en/privacy-notice/`, `/en/terms/`, `/en/data-deletion/` |
 
 ## Contenido (`src/content`)
 
@@ -35,7 +36,8 @@ si falta un campo o sobra uno mal escrito, `npm run build` falla y dice cuál.
 | `grupos-funciones` | Atiende, Organiza, Crece |
 | `giros` | Página de cada giro |
 | `guias` | «Ya viene listo» y guía de primeros pasos de cada giro |
-| `legal` | Aviso de privacidad, términos y eliminación de datos (Markdown) |
+| `legal` | Aviso de privacidad, términos y eliminación de datos (Markdown, ES y EN; copia de los de la app del 4 dic 2026) |
+| `blog` | Artículos en Markdown; la misma `clave` une un artículo con su traducción |
 
 Las páginas leen todo por `src/lib/contenido.ts`. Para pasar a un CMS se cambia el `loader` de cada colección
 en `content.config.ts`; las páginas no cambian.
@@ -43,14 +45,14 @@ en `content.config.ts`; las páginas no cambian.
 **Todavía no está en colecciones:** el cuerpo del inicio (`src/components/landing/CuerpoEs.astro` y `CuerpoEn.astro`)
 y los textos fijos de las páginas de giro, guía y función (el bloque `t` de cada componente).
 
-## Pendientes de marca (todo es provisional)
+## Pendientes
 
-- **Logotipo y favicon:** `src/assets/svg/logo-argoz.svg`, `public/favicon.svg` (+ `.png` y `apple-touch-icon.png`).
-- **Imágenes:** todo `public/placeholders/` se genera con `python3 tools/placeholders.py`. Para poner la real,
+- **Imágenes:** todo `public/placeholders/` es provisional y se genera con `python3 tools/placeholders.py`. Para poner la real,
   se guarda con el mismo nombre o se cambia la ruta en el contenido.
-- **Contacto:** WhatsApp `+52 000 000 0000` y `hola@argoz.app` en `src/content/sitio/*.json` y en los legales.
-- **Legales:** dicen `[RAZÓN SOCIAL]` donde va el responsable; falta la versión en inglés.
-- **App:** los botones apuntan a `https://app.argoz.app` (aún no existe).
+- **Enlaces a la app:** apuntan a `https://app.xolomarketing.com` (la app en producción). Si la app se muda a `xoloapp.ai`,
+  se cambian en `src/content/sitio/*.json`.
+- **Contacto:** WhatsApp `+52 999 136 3411` y `contact@xoloapp.ai` en `src/content/sitio/*.json` y en los legales.
+- **Legales:** al cambiar los de la app (`packages/textos/src/es/legal.json` en xolo-atiende), hay que actualizar los de aquí y su traducción.
 
 ## Buscadores
 
