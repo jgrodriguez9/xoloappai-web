@@ -1,5 +1,5 @@
 {
-  "name": "xoloapp-web",
+  "name": "xoloappai-web",
   "private": true,
   "type": "module",
   "description": "Sitio de Xolo App (xoloapp.ai): Astro estático, ES / EN, sin CMS. El contenido vive en src/content con esquemas.",
