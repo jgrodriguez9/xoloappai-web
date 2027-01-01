@@ -1,0 +1,46 @@
+{
+  "id": "enlaces",
+  "orden": 15,
+  "grupo": "crece",
+  "slug": "enlaces-para-influencers",
+  "icono": "M10 14a4 4 0 0 0 6 .4l3-3a4 4 0 0 0-5.7-5.7l-1.3 1.3M14 10a4 4 0 0 0-6-.4l-3 3a4 4 0 0 0 5.7 5.7l1.3-1.3",
+  "nombre": "Enlaces para influencers",
+  "corto": "Quién te trae reservas y su comisión",
+  "largo": "Un enlace para cada influencer o aliado. Ves cuántos lo abrieron, reservaron y llegaron, cuánto dejaron y, si pagas comisión, la cuenta ya hecha.",
+  "seo": {
+    "metaTitle": "Enlaces para influencers | Xolo App",
+    "metaDescription": "Un enlace para cada influencer o aliado. Ves cuántos lo abrieron, reservaron y llegaron, cuánto dejaron y, si pagas comisión, la cuenta ya hecha. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Sabe qué influencer te trae clientes que sí llegan.",
+  "beneficios": [
+    {
+      "titulo": "Un enlace para cada quien",
+      "texto": "Lo creas con su nombre y se lo mandas para su perfil o sus historias. Abre tu página de reservas o tu WhatsApp."
+    },
+    {
+      "titulo": "Resultados, no vistas",
+      "texto": "Por cada enlace: cuántos lo abrieron, cuántos reservaron, cuántos sí llegaron y cuánto dejaron."
+    },
+    {
+      "titulo": "La comisión, ya calculada",
+      "texto": "Un porcentaje o un monto por reserva, solo con quienes sí llegaron. El pago lo haces tú por fuera."
+    }
+  ],
+  "incluye": [
+    "Los enlaces que necesites: influencers, hoteles, aliados o tu propia campaña",
+    "Comisión opcional, por porcentaje o por reserva",
+    "Si alguien llegó por dos enlaces, cuenta el último antes de reservar",
+    "Resultados por las fechas que elijas",
+    "Cada enlace con su código QR"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/enlaces.svg",
+    "alt": "Pantalla de Xolo App: Enlaces para influencers"
+  },
+  "giros": [
+    "restaurante",
+    "salones",
+    "hotel",
+    "tours"
+  ]
+}

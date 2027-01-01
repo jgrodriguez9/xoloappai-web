@@ -2,12 +2,18 @@
 clave: eliminar-datos
 titulo: "Eliminación de datos"
 intro: "Así puedes pedir que borremos tus datos de Xolo App."
-actualizado: 2026-12-04
+actualizado: 2026-12-30
 ---
+
+## Eliminar tu cuenta de Xolo App
+
+En la app del celular o en la web: Mi perfil → Eliminar mi cuenta, y confirma con tu contraseña. También puedes pedirlo a contact@xoloapp.ai desde el correo de tu cuenta.
+
+Lo atendemos en un máximo de 30 días. Borramos tu usuario (nombre, correo, contraseña, sesiones y celulares para avisos) y tu lugar en los equipos de los negocios donde estás. Lo que escribiste en esos negocios se queda sin tu nombre. Si eres dueño de un negocio, también borramos el negocio, como se explica abajo.
 
 ## Si tienes un negocio en Xolo App
 
-Escribe a contact@xoloapp.ai desde el correo de tu cuenta pidiendo que borremos tu negocio. Borramos conversaciones, clientes, agenda, configuración y archivos, y te confirmamos por correo. Los pagos y facturas se guardan solo el tiempo que pide la ley fiscal.
+Pide «Eliminar mi cuenta» (en Mi perfil) o escribe a contact@xoloapp.ai desde el correo de tu cuenta pidiendo que borremos tu negocio. Borramos conversaciones, clientes, agenda, configuración y archivos, y te confirmamos por correo. Los pagos y facturas se guardan solo el tiempo que pide la ley fiscal.
 
 Si cancelas tu plan o dejas de pagar, los datos se borran solos 37 días después de que vence (7 días en solo lectura y 30 en pausa).
 

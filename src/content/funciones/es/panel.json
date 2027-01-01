@@ -1,38 +1,41 @@
 {
   "id": "panel",
-  "orden": 15,
+  "orden": 16,
   "grupo": "crece",
   "slug": "estadisticas",
   "icono": "M4 20V10M10 20V4M16 20v-8M22 20H2",
   "nombre": "Estadísticas",
-  "corto": "Ingresos, citas y resumen del mes",
-  "largo": "Ingresos por servicio y citas en un solo panel. El día 1 te llega el resumen del mes por correo.",
+  "corto": "Ingresos por día, horas llenas y resumen del mes",
+  "largo": "Cuánto deja cada día y cada servicio, a qué horas te llenas y quiénes son tus mejores clientes. El día 1 te llega el resumen del mes por correo.",
   "anclaInicio": "estadisticas",
   "anclaTexto": "Ver el panel",
   "seo": {
     "metaTitle": "Estadísticas | Xolo App",
-    "metaDescription": "Ingresos por servicio y citas en un solo panel. El día 1 te llega el resumen del mes por correo. Pruébalo gratis por 14 días, sin tarjeta."
+    "metaDescription": "Cuánto deja cada día y cada servicio, a qué horas te llenas y quiénes son tus mejores clientes. El día 1 te llega el resumen del mes por correo. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Cómo va tu negocio, en un solo panel.",
   "beneficios": [
     {
-      "titulo": "Ingresos por servicio",
-      "texto": "Ves qué servicios dejan más y cuáles casi no se piden."
+      "titulo": "Cuánto deja cada día",
+      "texto": "Una gráfica con los ingresos por día y cuál fue el mejor. En Hoy ves cuánto llevas y cuánto falta por venir."
     },
     {
-      "titulo": "Lo que hizo tu asistente",
-      "texto": "Cuántas citas agendó y cuántos mensajes contestó por ti."
+      "titulo": "Cuándo te llenas y cuándo no",
+      "texto": "Tus horas más llenas y las más vacías, para acomodar a tu equipo y poner promociones donde hacen falta."
     },
     {
-      "titulo": "Resumen del mes en tu correo",
-      "texto": "El día 1 recibes el resumen del mes anterior, sin entrar a la app."
+      "titulo": "Qué te preguntan",
+      "texto": "Los temas que más le preguntan a tu asistente, con un consejo de qué revisar en tus redes o en tu perfil."
     }
   ],
   "incluye": [
+    "Ingresos por servicio",
+    "Ticket promedio estimado para lo que no tiene precio fijo, como una mesa a la carta",
     "Citas atendidas e inasistencias",
-    "Clientes nuevos",
-    "Actividad: quién hizo qué en tu equipo",
-    "Estimado del mes de tus mensajes de WhatsApp"
+    "Tus mejores clientes, por visitas o por dinero",
+    "Citas que agendó tu asistente",
+    "Cada número comparado con el periodo anterior",
+    "Actividad: quién hizo qué en tu equipo"
   ],
   "captura": {
     "src": "/placeholders/funciones/panel.svg",

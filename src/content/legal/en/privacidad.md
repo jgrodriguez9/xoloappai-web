@@ -2,7 +2,7 @@
 clave: privacidad
 titulo: "Xolo App Privacy Notice"
 intro: "Xolo App is a Xolo Marketing service that helps businesses serve their customers on WhatsApp with an artificial intelligence assistant, a calendar and a CRM. This notice explains what data we process, why, and how to exercise your rights, under Mexico’s Federal Law on the Protection of Personal Data Held by Private Parties. This English version is provided for convenience; if there is any difference, the Spanish version prevails."
-actualizado: 2026-12-04
+actualizado: 2026-12-30
 ---
 
 ## Who is responsible
@@ -37,7 +37,7 @@ We do not sell personal data or use it for advertising. Customers’ messages ar
 
 Only with providers that need it to deliver the service (processors), who handle it under contract and cannot use it for anything else:
 
-Meta Platforms (WhatsApp Business Platform): sending and receiving messages. OpenAI: drafts the assistant’s replies (without storing the data or using it for training). Groq: transcribes voice notes. Amazon Web Services: servers and storage. Stripe: card payments. Resend: platform emails. Factura.com: invoices (CFDI).
+Meta Platforms (WhatsApp Business Platform): sending and receiving messages. OpenAI: drafts the assistant’s replies (without storing the data or using it for training). Groq: transcribes voice notes. Amazon Web Services: servers and storage. Stripe: card payments. Resend: platform emails. Factura.com: invoices (CFDI). Expo, Apple and Google: deliver notifications to the mobile app.
 
 Some of them are in the United States, so data is processed outside Mexico with the same safeguards. These communications to processors do not require your consent.
 
@@ -72,6 +72,16 @@ If the business connects its business’s Facebook Page to handle Messenger, Xol
 What Xolo App keeps from Messenger: the Page’s ID and name, the access permission (token), stored encrypted, and for each person who messages the Page: their ID for that Page, their name if Facebook shares it, and the messages and files of the conversation. For the comments the business decides to answer: the comment, who made it and on which post.
 
 We do not use this information for advertising, we do not sell it and nobody at Xolo reads it, except with the business’s permission to give it support, for security, or because the law requires it. The business can disconnect Messenger whenever it wants; when it does, Xolo deletes the stored permission and stops receiving its messages. To delete a person’s data, follow what is described under “Your rights” and on the data deletion page.
+
+## Mobile app (iPhone and Android)
+
+Notifications: if you turn them on, we store your phone’s notification identifier (provided by Apple or Google) to send you message and appointment alerts. The alert carries the customer’s name and the text of the message, and goes through Expo, Apple or Google to reach your phone. You can turn them off in the app (More → Notifications) or in your phone’s settings; when you sign out, we stop sending them to that phone.
+
+Camera, microphone and photos: the app only uses them when you choose to take a photo, record a voice note or send an image or document to a customer. What you send is stored like the rest of the conversation.
+
+Face ID or fingerprint: if you turn on “Open with Face ID or fingerprint”, the phone checks your face or fingerprint. Xolo never receives or stores that data; it only knows whether the phone said yes.
+
+Your session is stored encrypted in the phone’s keychain. The app has no advertising, does not track you across apps or sites and does not share data with third parties for that purpose.
 
 ## Requests from authorities
 

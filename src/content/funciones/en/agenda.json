@@ -33,7 +33,8 @@
     "Book a phone or walk-in appointment in seconds",
     "Blocked times and special days",
     "Filters by person or space",
-    "Arrival tolerance and cancellation rules"
+    "Arrival tolerance and cancellation rules",
+    "Edit a booking’s day, time, party size and deposit in one place"
   ],
   "captura": {
     "src": "/placeholders/funciones/agenda.svg",

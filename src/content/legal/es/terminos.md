@@ -2,7 +2,7 @@
 clave: terminos
 titulo: "Términos y condiciones de Xolo App"
 intro: "Al crear una cuenta en Xolo App aceptas estos términos. Xolo App es un servicio de Xolo Marketing; contacto: contact@xoloapp.ai y WhatsApp +52 999 136 3411."
-actualizado: 2026-12-04
+actualizado: 2026-12-30
 ---
 
 ## El servicio
@@ -19,7 +19,7 @@ Xolo App es para negocios. Quien crea la cuenta debe ser mayor de edad y tener a
 
 Cada cuenta nueva tiene 14 días de prueba gratis, sin tarjeta.
 
-Planes: mensual $3,000, semestral $16,200 y anual $30,000, en pesos mexicanos más IVA. Con tarjeta, el semestral se puede pagar a 3 meses sin intereses y el anual a 3 o 6, si tu banco lo permite. Por transferencia desde México hay 5% de descuento.
+Planes: mensual $3,000, semestral $16,200 y anual $30,000, en pesos mexicanos más IVA. Con tarjeta, el semestral se puede pagar a 3 meses sin intereses y el anual a 3 o 6, si tu banco lo permite. Por transferencia desde México hay 5% de descuento, también más IVA.
 
 Si cambiamos los precios te avisamos con 30 días de anticipación; el cambio no afecta lo que ya pagaste.
 
@@ -39,7 +39,7 @@ Si el plan vence sin pago, la cuenta queda 7 días en solo lectura (el asistente
 
 ## Facturas
 
-Si guardas tus datos para facturar, cada pago se factura solo (CFDI 4.0) y te llega por correo; sin ellos, el pago entra en la factura global del mes a público en general.
+Todos los pagos llevan IVA y se facturan. Si guardas tus datos para facturar, cada factura (CFDI 4.0) sale a tu nombre y te llega por correo; sin ellos, el pago entra en la factura global del mes a público en general.
 
 Puedes pedir la factura de un pago o corregir una factura (si tus datos estaban mal) dentro del mismo mes del pago. Las cancelaciones siguen las reglas del SAT: a veces tienes que aceptarlas en tu buzón tributario.
 

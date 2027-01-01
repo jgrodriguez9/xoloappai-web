@@ -1,37 +1,39 @@
 {
   "id": "sucursales",
-  "orden": 16,
+  "orden": 17,
   "grupo": "crece",
   "slug": "varias-sucursales",
   "icono": "M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18M9 20v-6h6v6",
   "estado": "personalizado",
   "nombre": "Varias sucursales",
-  "corto": "Cada sucursal con su agenda",
-  "largo": "Cada sucursal ve su agenda y sus chats; tú ves todo el negocio desde un solo lugar.",
+  "corto": "Agenda, precios y WhatsApp por sucursal",
+  "largo": "Cada sucursal con su agenda, su equipo, sus precios y, si quieres, su propio WhatsApp. Tu asistente pregunta a cuál quiere ir el cliente y le da los precios de esa sucursal. Tú ves todo el negocio desde un solo lugar.",
   "seo": {
     "metaTitle": "Varias sucursales | Xolo App",
-    "metaDescription": "Cada sucursal ve su agenda y sus chats; tú ves todo el negocio desde un solo lugar. Pruébalo gratis por 14 días, sin tarjeta."
+    "metaDescription": "Cada sucursal con su agenda, su equipo, sus precios y, si quieres, su propio WhatsApp. Tu asistente pregunta a cuál quiere ir el cliente y le da los precios de esa sucursal. Tú ves todo el negocio desde un solo lugar. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Varias sucursales, un solo lugar para verlas.",
   "beneficios": [
     {
       "titulo": "Cada sucursal con lo suyo",
-      "texto": "Su agenda, sus chats, su horario y su equipo, sin mezclarse con las demás."
+      "texto": "Su horario, su equipo, sus reglas y sus precios. Un servicio puede costar distinto en cada una, o no ofrecerse en alguna."
     },
     {
-      "titulo": "Tú ves todo",
-      "texto": "Como dueño ves el negocio completo y cambias de sucursal con un clic."
+      "titulo": "El asistente sabe de cuál se trata",
+      "texto": "Si el número de WhatsApp es de una sucursal, ya lo sabe. Si es para todas, lo pregunta una vez y da los horarios y precios de esa."
     },
     {
-      "titulo": "A tu medida",
-      "texto": "Va en un plan personalizado: nos escribes, vemos cuántas sucursales y personas son y lo dejamos listo."
+      "titulo": "Cada quien ve lo que le toca",
+      "texto": "Eliges qué sucursales ve cada persona de tu equipo. Tú, como dueño, ves el negocio completo."
     }
   ],
   "incluye": [
-    "Una sola bandeja, filtrada por sucursal",
-    "Respuestas rápidas por sucursal",
-    "Horario y reglas propias en cada una",
-    "La sucursal nueva copia la configuración de la primera"
+    "Un número de WhatsApp por sucursal, o uno para todas",
+    "Precios, anticipos y servicios propios en cada sucursal",
+    "Recordatorios desde el número de la sucursal de la cita",
+    "Paquetes que se usan en todas o solo donde tú digas",
+    "Permisos por sucursal para administradores y agentes",
+    "Va en un plan personalizado: nos escribes y lo dejamos listo"
   ],
   "captura": {
     "src": "/placeholders/funciones/sucursales.svg",

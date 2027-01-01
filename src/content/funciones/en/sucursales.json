@@ -1,37 +1,39 @@
 {
   "id": "sucursales",
-  "orden": 16,
+  "orden": 17,
   "grupo": "crece",
   "slug": "multiple-locations",
   "icono": "M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18M9 20v-6h6v6",
   "estado": "personalizado",
   "nombre": "Multiple locations",
-  "corto": "Each location with its own calendar",
-  "largo": "Each location sees its own calendar and chats; you see the whole business in one place.",
+  "corto": "Calendar, prices and WhatsApp per location",
+  "largo": "Each location with its own calendar, team, prices and, if you like, its own WhatsApp number. Your assistant asks which location the customer wants and quotes that location’s prices. You see the whole business in one place.",
   "seo": {
     "metaTitle": "Multiple locations | Xolo App",
-    "metaDescription": "Each location sees its own calendar and chats; you see the whole business in one place. Start your free 14-day trial, no card needed."
+    "metaDescription": "Each location with its own calendar, team, prices and, if you like, its own WhatsApp number. Your assistant asks which location the customer wants and quotes that location’s prices. You see the whole business in one place. Start your free 14-day trial, no card needed."
   },
   "titular": "Multiple locations, one place to see them all.",
   "beneficios": [
     {
       "titulo": "Each location on its own",
-      "texto": "Its calendar, chats, hours and team, without mixing with the others."
+      "texto": "Its own hours, team, rules and prices. A service can cost differently at each one, or not be offered at some."
     },
     {
-      "titulo": "You see everything",
-      "texto": "As the owner you see the whole business and switch locations with one click."
+      "titulo": "The assistant knows which one it is",
+      "texto": "If the WhatsApp number belongs to one location, it already knows. If it’s shared, it asks once and gives that location’s times and prices."
     },
     {
-      "titulo": "Made to fit",
-      "texto": "It comes in a custom plan: you message us, we look at how many locations and people there are, and we set it up."
+      "titulo": "Everyone sees what they should",
+      "texto": "You choose which locations each team member sees. As the owner, you see the whole business."
     }
   ],
   "incluye": [
-    "One inbox, filtered by location",
-    "Quick replies per location",
-    "Each one with its own hours and rules",
-    "A new location copies the setup of the first one"
+    "One WhatsApp number per location, or one for all",
+    "Each location’s own prices, deposits and services",
+    "Reminders sent from the number of the appointment’s location",
+    "Packages valid everywhere or only where you say",
+    "Per-location permissions for admins and agents",
+    "Comes in a custom plan: message us and we set it up"
   ],
   "captura": {
     "src": "/placeholders/funciones/sucursales.svg",

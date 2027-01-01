@@ -33,7 +33,8 @@
     "Apartas una cita por teléfono o en persona en segundos",
     "Bloqueo de horarios y días especiales",
     "Filtros por persona o por espacio",
-    "Tolerancia de llegada y reglas de cancelación"
+    "Tolerancia de llegada y reglas de cancelación",
+    "Editas día, hora, personas y anticipo de una reserva en un solo lugar"
   ],
   "captura": {
     "src": "/placeholders/funciones/agenda.svg",

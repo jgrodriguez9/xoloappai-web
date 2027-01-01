@@ -1,38 +1,41 @@
 {
   "id": "panel",
-  "orden": 15,
+  "orden": 16,
   "grupo": "crece",
   "slug": "insights",
   "icono": "M4 20V10M10 20V4M16 20v-8M22 20H2",
   "nombre": "Insights",
-  "corto": "Revenue, appointments and a monthly summary",
-  "largo": "Revenue by service and appointments in a single dashboard. On the 1st you get the month’s summary by email.",
+  "corto": "Daily revenue, busy hours and a monthly summary",
+  "largo": "What each day and each service brings in, which hours fill up and who your best clients are. On the 1st you get the month’s summary by email.",
   "anclaInicio": "estadisticas",
   "anclaTexto": "See the dashboard",
   "seo": {
     "metaTitle": "Insights | Xolo App",
-    "metaDescription": "Revenue by service and appointments in a single dashboard. On the 1st you get the month’s summary by email. Start your free 14-day trial, no card needed."
+    "metaDescription": "What each day and each service brings in, which hours fill up and who your best clients are. On the 1st you get the month’s summary by email. Start your free 14-day trial, no card needed."
   },
   "titular": "How your business is doing, in a single dashboard.",
   "beneficios": [
     {
-      "titulo": "Revenue by service",
-      "texto": "You see which services bring in the most and which are barely requested."
+      "titulo": "What each day brings in",
+      "texto": "A chart with daily revenue and your best day. Today shows how much you’ve made and how much is still to come."
     },
     {
-      "titulo": "What your assistant did",
-      "texto": "How many appointments it booked and how many messages it answered for you."
+      "titulo": "When you’re full and when you’re not",
+      "texto": "Your busiest and emptiest hours, so you can plan your team and run promotions where they’re needed."
     },
     {
-      "titulo": "Monthly summary by email",
-      "texto": "On the 1st you get last month’s summary, without opening the app."
+      "titulo": "What people ask you",
+      "texto": "The topics your assistant gets asked about most, with a tip on what to check on your social media or profile."
     }
   ],
   "incluye": [
+    "Revenue by service",
+    "Estimated average ticket for things without a fixed price, like an à la carte table",
     "Appointments attended and no-shows",
-    "New clients",
-    "Activity: who did what on your team",
-    "Monthly estimate of your WhatsApp messages"
+    "Your best clients, by visits or by money",
+    "Appointments booked by your assistant",
+    "Every number compared with the previous period",
+    "Activity: who did what on your team"
   ],
   "captura": {
     "src": "/placeholders/funciones/panel.svg",

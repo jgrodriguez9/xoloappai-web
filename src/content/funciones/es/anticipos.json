@@ -5,31 +5,32 @@
   "slug": "anticipos",
   "icono": "M3 7h18v10H3zM12 9.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 0 0 0-5zM6 10v4M18 10v4",
   "nombre": "Anticipos",
-  "corto": "Aparta la cita hasta que llegue el pago",
-  "largo": "En los servicios que lo piden, el asistente aparta la cita y manda tus datos de pago. Cuando tu equipo marca el anticipo como recibido, la cita queda confirmada.",
+  "corto": "Pide el anticipo y lee el comprobante",
+  "largo": "En los servicios que lo piden, el asistente aparta la cita y manda tus datos de pago. Cuando llega el comprobante, Xolo App lo lee y te dice si coincide. Tú lo aceptas y la cita queda confirmada.",
   "seo": {
     "metaTitle": "Anticipos | Xolo App",
-    "metaDescription": "En los servicios que lo piden, el asistente aparta la cita y manda tus datos de pago. Cuando tu equipo marca el anticipo como recibido, la cita queda confirmada. Pruébalo gratis por 14 días, sin tarjeta."
+    "metaDescription": "En los servicios que lo piden, el asistente aparta la cita y manda tus datos de pago. Cuando llega el comprobante, Xolo App lo lee y te dice si coincide. Tú lo aceptas y la cita queda confirmada. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Anticipos que se piden solos, con el dinero directo a tu cuenta.",
   "beneficios": [
     {
       "titulo": "Lo decides por servicio",
-      "texto": "Pides anticipo solo donde lo necesitas: un color, una noche de hotel, un evento o un tour. El resto se agenda normal."
+      "texto": "Pides anticipo solo donde lo necesitas: un color, una noche de hotel, un evento o un tour. En reservas por persona puedes pedirlo solo a grupos."
     },
     {
-      "titulo": "El asistente manda tus datos",
-      "texto": "Aparta la cita y le manda al cliente tu cuenta o tu enlace de pago. El cliente te manda su comprobante por el mismo chat."
+      "titulo": "El comprobante se lee solo",
+      "texto": "El cliente manda la foto o el PDF por el chat. Xolo App lee el monto, el banco y la fecha, y te avisa si algo no cuadra o si el comprobante ya se usó."
     },
     {
-      "titulo": "Un clic y queda confirmada",
-      "texto": "Tu equipo marca «Anticipo recibido» y la cita pasa a confirmada. El dinero llega directo a tu cuenta: Xolo App nunca lo toca."
+      "titulo": "Tú revisas y aceptas",
+      "texto": "Confirmas en tu banco y marcas «Anticipo recibido». El dinero llega directo a tu cuenta: Xolo App nunca lo toca."
     }
   ],
   "incluye": [
-    "Monto del anticipo por servicio",
+    "Monto del anticipo por servicio, y por sucursal si tienes varias",
     "Tus datos de pago: CLABE o tu propio enlace de pago",
-    "Citas por confirmar a la vista en tu agenda",
+    "Comprobantes por revisar en Hoy, en el chat y en la cita",
+    "El lugar no se libera mientras revisas un comprobante",
     "También en las reservas que llegan por tu página"
   ],
   "captura": {

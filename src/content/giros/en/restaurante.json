@@ -73,7 +73,9 @@
       "puntos": [
         "By table or by capacity: “up to 30 guests every half hour”, no table assigned",
         "90 minutes for two, 105 up to six, 120 for groups (you change it in My business)",
-        "See the day by table and add a phone reservation in seconds"
+        "See the day by table and add a phone reservation in seconds",
+        "Areas (dining room, terrace, bar): the assistant asks which one they prefer and books there",
+        "Large groups: it takes the request and you pick one or several tables"
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-agenda.svg",
@@ -87,7 +89,8 @@
       "puntos": [
         "“Are you on your way?” within your arrival tolerance (15 minutes)",
         "When you mark “No-show”, it offers them another time",
-        "If the day is full, it adds them to a waitlist and lets them know if a table opens up"
+        "If the day is full, it adds them to a waitlist and lets them know if a table opens up",
+        "If guests write in English, the confirmation and reminder go out in English too"
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-mensajes.svg",
@@ -100,8 +103,8 @@
       "texto": "The assistant asks what matters (celebrations, allergies, high chair, terrace) and saves it on the guest card. Your team sees it before they arrive.",
       "puntos": [
         "Visits, no-shows and the next reservation of each guest",
-        "Large groups go to your team, with the day and time already asked",
-        "Deposit only for parties of 8 or more, with your payment details"
+        "Experiences priced per person, with a child price and babies free",
+        "Deposits on the services you choose, from the party size you decide"
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-ficha.svg",
@@ -154,7 +157,11 @@
     },
     {
       "p": "What about large groups?",
-      "r": "The assistant only books up to the group size you decide. For larger groups it asks for the day and time and hands the conversation to you. If you take deposits, you can ask for them only from a certain party size."
+      "r": "The assistant takes the request with the day, time and party size, and lets you know. On the calendar you pick one or several tables and the guest gets their confirmation. You decide from how many people it counts as a large group and whether you ask for a deposit."
+    },
+    {
+      "p": "Can I close the restaurant for an event?",
+      "r": "Yes. You create a service that takes the whole restaurant: when someone books it, that time is closed for every other table."
     },
     {
       "p": "Do I keep my WhatsApp number?",

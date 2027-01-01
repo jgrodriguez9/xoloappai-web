@@ -6,12 +6,12 @@
   "icono": "M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4",
   "nombre": "Mensajes automáticos",
   "corto": "Confirma, recuerda y da las gracias",
-  "largo": "La confirmación, el recordatorio y el «gracias por venir» salen solos, a la hora correcta y nunca de noche.",
+  "largo": "La confirmación, el recordatorio y el «gracias por venir» salen solos por WhatsApp y por correo, a la hora correcta y nunca de noche.",
   "anclaInicio": "antes-y-despues",
   "anclaTexto": "Ver los mensajes",
   "seo": {
     "metaTitle": "Mensajes automáticos | Xolo App",
-    "metaDescription": "La confirmación, el recordatorio y el «gracias por venir» salen solos, a la hora correcta y nunca de noche. Pruébalo gratis por 14 días, sin tarjeta."
+    "metaDescription": "La confirmación, el recordatorio y el «gracias por venir» salen solos por WhatsApp y por correo, a la hora correcta y nunca de noche. Pruébalo gratis por 14 días, sin tarjeta."
   },
   "titular": "Confirmaciones y recordatorios que salen solos.",
   "beneficios": [
@@ -34,6 +34,7 @@
     "Aviso si no llegó, con opción de otro horario",
     "Gracias por venir",
     "«Te extrañamos» para quien hace tiempo no viene",
+    "También por correo, con tu logo y tu color",
     "Xolo App tramita por ti la aprobación de los textos con WhatsApp"
   ],
   "captura": {

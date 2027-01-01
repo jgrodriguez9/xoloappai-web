@@ -32,7 +32,9 @@
     "Printable QR code and a link preview with your logo when shared",
     "With several locations, clients pick theirs first",
     "Bookings from your page are counted separately in Insights",
-    "Confirming doesn’t use your assistant’s replies"
+    "Confirming doesn’t use your assistant’s replies",
+    "A link for each influencer or partner, so you know who brings you bookings",
+    "Optional WhatsApp button for people who’d rather write"
   ],
   "captura": {
     "src": "/placeholders/funciones/pagina-reservas.svg",

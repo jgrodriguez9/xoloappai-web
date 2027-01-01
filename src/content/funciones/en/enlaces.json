@@ -1,0 +1,46 @@
+{
+  "id": "enlaces",
+  "orden": 15,
+  "grupo": "crece",
+  "slug": "influencer-links",
+  "icono": "M10 14a4 4 0 0 0 6 .4l3-3a4 4 0 0 0-5.7-5.7l-1.3 1.3M14 10a4 4 0 0 0-6-.4l-3 3a4 4 0 0 0 5.7 5.7l1.3-1.3",
+  "nombre": "Influencer links",
+  "corto": "Who brings you bookings, and their commission",
+  "largo": "A link for each influencer or partner. See how many people opened it, booked and showed up, how much they spent and, if you pay commission, the total already worked out.",
+  "seo": {
+    "metaTitle": "Influencer links | Xolo App",
+    "metaDescription": "A link for each influencer or partner. See how many people opened it, booked and showed up, how much they spent and, if you pay commission, the total already worked out. Start your free 14-day trial, no card needed."
+  },
+  "titular": "Know which influencer brings customers who actually show up.",
+  "beneficios": [
+    {
+      "titulo": "A link for each one",
+      "texto": "Create it with their name and send it for their profile or stories. It opens your booking page or your WhatsApp."
+    },
+    {
+      "titulo": "Results, not views",
+      "texto": "For each link: how many opened it, how many booked, how many showed up and how much they spent."
+    },
+    {
+      "titulo": "The commission, already worked out",
+      "texto": "A percentage or an amount per booking, only for people who showed up. You make the payment yourself."
+    }
+  ],
+  "incluye": [
+    "As many links as you need: influencers, hotels, partners or your own campaign",
+    "Optional commission, by percentage or per booking",
+    "If someone came through two links, the last one before booking counts",
+    "Results for the dates you choose",
+    "Each link with its own QR code"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/enlaces.svg",
+    "alt": "Xolo App screen: Influencer links"
+  },
+  "giros": [
+    "restaurante",
+    "salones",
+    "hotel",
+    "tours"
+  ]
+}

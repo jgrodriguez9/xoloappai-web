@@ -2,7 +2,7 @@
 clave: terminos
 titulo: "Xolo App Terms and Conditions"
 intro: "By creating an account on Xolo App you accept these terms. Xolo App is a Xolo Marketing service; contact: contact@xoloapp.ai and WhatsApp +52 999 136 3411. This English version is provided for convenience; if there is any difference, the Spanish version prevails."
-actualizado: 2026-12-04
+actualizado: 2026-12-30
 ---
 
 ## The service
@@ -19,7 +19,7 @@ Xolo App is for businesses. Whoever creates the account must be of legal age and
 
 Every new account gets a 14-day free trial, with no card.
 
-Plans: monthly $3,000, six-month $16,200 and yearly $30,000, in Mexican pesos plus VAT. By card, the six-month plan can be paid in 3 interest-free installments and the yearly plan in 3 or 6, if your bank allows it. Bank transfers from Mexico get a 5% discount.
+Plans: monthly $3,000, six-month $16,200 and yearly $30,000, in Mexican pesos plus VAT. By card, the six-month plan can be paid in 3 interest-free installments and the yearly plan in 3 or 6, if your bank allows it. Bank transfers from Mexico get a 5% discount, also plus VAT.
 
 If we change prices, we give you 30 days’ notice; the change does not affect what you already paid.
 
@@ -39,7 +39,7 @@ If the plan expires without payment, the account stays read-only for 7 days (the
 
 ## Invoices
 
-If you save your billing details, each payment is invoiced automatically (CFDI 4.0) and sent to you by email; without them, the payment goes into the month’s global invoice to the general public.
+Every payment includes VAT and is invoiced. If you save your billing details, each invoice (CFDI 4.0) is issued in your name and sent to you by email; without them, the payment goes into the month’s global invoice to the general public.
 
 You can ask for the invoice of a payment or correct an invoice (if your details were wrong) within the same month as the payment. Cancellations follow SAT rules: sometimes you have to accept them in your tax mailbox.
 

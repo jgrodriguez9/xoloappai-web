@@ -73,7 +73,9 @@
       "puntos": [
         "Por mesa o por cupo: «hasta 30 personas cada media hora», sin asignar mesa",
         "90 minutos para dos, 105 hasta seis, 120 para grupos (lo cambias en Mi negocio)",
-        "Tú ves el día por mesa y apartas una reserva por teléfono en segundos"
+        "Tú ves el día por mesa y apartas una reserva por teléfono en segundos",
+        "Áreas (salón, terraza, barra): el asistente pregunta cuál prefieren y aparta ahí",
+        "Grupos grandes: toma la solicitud y tú eliges una o varias mesas"
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-agenda.svg",
@@ -87,7 +89,8 @@
       "puntos": [
         "«¿Vienes en camino?» dentro de tu tolerancia de llegada (15 minutos)",
         "Si marcas «No llegó», le ofrece otro horario",
-        "Si el día está lleno, lo anota en lista de espera y le avisa si se libera lugar"
+        "Si el día está lleno, lo anota en lista de espera y le avisa si se libera lugar",
+        "Si te escriben en inglés, la confirmación y el recordatorio también van en inglés"
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-mensajes.svg",
@@ -100,8 +103,8 @@
       "texto": "El asistente pregunta lo que importa (si celebran algo, alergias, silla para bebé, terraza) y lo deja en la ficha. Tu equipo lo ve antes de que lleguen.",
       "puntos": [
         "Visitas, no llegadas y la siguiente reserva de cada comensal",
-        "Los grupos grandes los pasa a tu equipo, con el día y la hora ya preguntados",
-        "Anticipo solo para grupos de 8 o más, con tus datos de pago"
+        "Experiencias con precio por persona, precio de niño y bebés sin costo",
+        "Anticipo en los servicios que elijas, desde el tamaño de grupo que tú decidas"
       ],
       "captura": {
         "src": "/placeholders/giros/restaurante-ficha.svg",
@@ -154,7 +157,11 @@
     },
     {
       "p": "¿Qué pasa con los grupos grandes?",
-      "r": "El asistente aparta solo hasta el tamaño de grupo que tú decidas. Para grupos más grandes pregunta el día y la hora y te pasa la conversación. Si cobras anticipo, puedes pedirlo solo a partir de cierto número de personas."
+      "r": "El asistente toma la solicitud con el día, la hora y cuántos son, y te avisa. En la Agenda le eliges una o varias mesas y al cliente le llega su confirmación. Tú decides desde cuántas personas es grupo grande y si pides anticipo."
+    },
+    {
+      "p": "¿Puedo cerrar el restaurante para un evento?",
+      "r": "Sí. Creas un servicio que ocupa todo el restaurante: cuando alguien lo reserva, ese horario queda cerrado para las demás mesas."
     },
     {
       "p": "¿Sigo usando mi mismo número de WhatsApp?",

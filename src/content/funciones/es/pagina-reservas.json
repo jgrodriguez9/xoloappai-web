@@ -32,7 +32,9 @@
     "QR para imprimir y vista previa con tu logo al compartir el enlace",
     "Si tienes varias sucursales, el cliente elige primero la suya",
     "Las reservas de tu página se cuentan aparte en Estadísticas",
-    "Confirmar no gasta respuestas de tu asistente"
+    "Confirmar no gasta respuestas de tu asistente",
+    "Un enlace para cada influencer o aliado, para saber quién te trae reservas",
+    "Botón de WhatsApp opcional para quien prefiere escribir"
   ],
   "captura": {
     "src": "/placeholders/funciones/pagina-reservas.svg",

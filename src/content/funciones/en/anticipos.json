@@ -5,31 +5,32 @@
   "slug": "deposits",
   "icono": "M3 7h18v10H3zM12 9.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 0 0 0-5zM6 10v4M18 10v4",
   "nombre": "Deposits",
-  "corto": "Holds the booking until the payment arrives",
-  "largo": "For services that require one, the assistant holds the booking and sends your payment details. Once your team marks the deposit as received, the booking is confirmed.",
+  "corto": "Asks for the deposit and reads the receipt",
+  "largo": "For services that require one, the assistant holds the booking and sends your payment details. When the receipt arrives, Xolo App reads it and tells you whether it matches. You accept it and the booking is confirmed.",
   "seo": {
     "metaTitle": "Deposits | Xolo App",
-    "metaDescription": "For services that require one, the assistant holds the booking and sends your payment details. Once your team marks the deposit as received, the booking is confirmed. Start your free 14-day trial, no card needed."
+    "metaDescription": "For services that require one, the assistant holds the booking and sends your payment details. When the receipt arrives, Xolo App reads it and tells you whether it matches. You accept it and the booking is confirmed. Start your free 14-day trial, no card needed."
   },
   "titular": "Deposits that ask for themselves, paid straight to your account.",
   "beneficios": [
     {
       "titulo": "Set per service",
-      "texto": "Ask for a deposit only where you need it: a color treatment, a hotel night, an event or a tour. Everything else books as usual."
+      "texto": "Ask for a deposit only where you need it: a color treatment, a hotel night, an event or a tour. For per-person bookings you can ask only groups."
     },
     {
-      "titulo": "The assistant sends your details",
-      "texto": "It holds the booking and sends the client your bank details or payment link. The client sends the receipt in the same chat."
+      "titulo": "The receipt reads itself",
+      "texto": "The client sends the photo or PDF in the chat. Xolo App reads the amount, bank and date, and warns you if something doesn’t match or the receipt was already used."
     },
     {
-      "titulo": "One click and it’s confirmed",
-      "texto": "Your team marks “Deposit received” and the booking is confirmed. The money goes straight to your account: Xolo App never touches it."
+      "titulo": "You check and accept",
+      "texto": "Confirm it in your bank and mark “Deposit received”. The money goes straight to your account: Xolo App never touches it."
     }
   ],
   "incluye": [
-    "Deposit amount per service",
+    "Deposit amount per service, and per location if you have several",
     "Your payment details: bank account or your own payment link",
-    "Bookings pending confirmation visible on your calendar",
+    "Receipts to review in Today, in the chat and on the booking",
+    "The spot isn’t released while you review a receipt",
     "Also for bookings that come from your page"
   ],
   "captura": {

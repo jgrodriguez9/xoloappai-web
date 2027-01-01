@@ -113,7 +113,7 @@
       },
       {
         "titulo": "Large groups",
-        "texto": "The assistant only books up to the party size you decide (10 people to start). For larger groups it asks for the day and time and hands you the conversation."
+        "texto": "The assistant only books up to the group size you decide (10 people to start). For larger groups it takes the request and lets you know: you pick one or several tables for them on the calendar."
       },
       {
         "titulo": "Promotions only to those who opted in",
