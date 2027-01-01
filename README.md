@@ -57,4 +57,6 @@ y los textos fijos de las páginas de giro, guía y función (el bloque `t` de c
 ## Buscadores
 
 Mientras `PUBLIC_INDEXAR` no valga `si`, todas las páginas llevan `noindex` y `robots.txt` bloquea todo.
+
+Se aloja en **Vercel** (`vercel.json`): cada push a `main` publica. En Vercel, `PUBLIC_INDEXAR=si` va solo en el entorno Production, para que las vistas previas nunca se indexen. Al agregar o cambiar la variable hay que volver a publicar.
 Ver `.env.example`.
