@@ -49,8 +49,7 @@ y los textos fijos de las páginas de giro, guía y función (el bloque `t` de c
 
 - **Imágenes:** todo `public/placeholders/` es provisional y se genera con `python3 tools/placeholders.py`. Para poner la real,
   se guarda con el mismo nombre o se cambia la ruta en el contenido.
-- **Enlaces a la app:** apuntan a `https://app.xolomarketing.com` (la app en producción). Si la app se muda a `xoloapp.ai`,
-  se cambian en `src/content/sitio/*.json`.
+- **Enlaces a la app:** apuntan a `https://app.xoloapp.ai` (la app en producción). Están en `src/content/sitio/es.json` y `en.json`.
 - **Contacto:** WhatsApp `+52 999 136 3411` y `contact@xoloapp.ai` en `src/content/sitio/*.json` y en los legales.
 - **Legales:** al cambiar los de la app (`packages/textos/src/es/legal.json` en xolo-atiende), hay que actualizar los de aquí y su traducción.
 
